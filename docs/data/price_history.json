@@ -1,0 +1,110 @@
+[
+  {
+    "id": "hist-weifeng",
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandName": "微风网络",
+    "type": "summary-conflict",
+    "historicalValue": "7元/月 50GB（旧摘要）",
+    "currentRecord": "清风 ¥137/年（100GB/月，折合约 ¥11.42/月）；乘风 ¥27/月（200GB/月）",
+    "status": "Historical",
+    "recordedAt": "2026-12-02",
+    "note": "旧摘要作为历史记录保留，不覆盖最新详细套餐表。"
+  },
+  {
+    "id": "hist-yinxingren",
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "type": "summary-conflict",
+    "historicalValue": "100GB/月（旧摘要）；优惠码候选 yxr888 / moon80",
+    "currentRecord": "白银纪元 ¥24/月（144GB/月）；星耀风暴 ¥109/年（80GB/月）",
+    "status": "Conflicted",
+    "recordedAt": "2026-12-02",
+    "note": "旧摘要流量与详细表不同，优惠码适用范围待进一步核实。"
+  },
+  {
+    "id": "hist-u1s1",
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "type": "package-removed",
+    "historicalValue": "1000GB 一次性套餐（旧介绍提及）",
+    "currentRecord": "详细套餐表无对应记录（仅记录4档月付及1档年付）",
+    "status": "Historical",
+    "recordedAt": "2026-12-02",
+    "note": "暂不作为在售套餐展示。"
+  },
+  {
+    "id": "hist-lingmao",
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandName": "灵猫网络",
+    "type": "summary-conflict",
+    "historicalValue": "19元/月（旧摘要）",
+    "currentRecord": "灵猫·月付Small ¥25/月（150GB/月）；年付小包 ¥85/年（45GB/月）",
+    "status": "Historical",
+    "recordedAt": "2026-12-02",
+    "note": "旧摘要作为历史记录保留。"
+  },
+  {
+    "id": "hist-firefly",
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "type": "historical-cycles",
+    "historicalValue": "2026-08-09 季付/半年付/年付/两年付/三年付多周期表 + 候选链接B",
+    "currentRecord": "Lite ¥25/月起，年付版 ¥96/年（60GB/月）",
+    "status": "Historical",
+    "recordedAt": "2026-08-09",
+    "note": "多周期历史表保留供查验，不默认作为当前在售。"
+  },
+  {
+    "id": "hist-yuzhouyun",
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "type": "historical-brand",
+    "historicalValue": "¥96/年起（2026-08-09 历史记录，月流量未确定）",
+    "currentRecord": "档案状态：historical",
+    "status": "Historical",
+    "recordedAt": "2026-08-09",
+    "note": "不以历史起价参与当前价格排行榜。"
+  },
+  {
+    "id": "hist-lingdongyun",
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "type": "historical-brand",
+    "historicalValue": "2026-08-09 历史档案（月付¥20起及多周期/一次性包）+ 2026-07-20/21 第三方摘要",
+    "currentRecord": "档案状态：historical",
+    "status": "Historical",
+    "recordedAt": "2026-08-09",
+    "note": "历史推广入口与价格不得默认当前有效。"
+  },
+  {
+    "id": "hist-langwang",
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "type": "historical-brand",
+    "historicalValue": "2026-08-09 历史档案（进阶¥70/月起，入门档流量缺失）",
+    "currentRecord": "档案状态：historical",
+    "status": "Historical",
+    "recordedAt": "2026-08-09",
+    "note": "历史档案保留，不可伪装成在售服务。"
+  },
+  {
+    "id": "hist-edgenova",
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "type": "historical-brand",
+    "historicalValue": "2026-08-09 历史档案（限时月付¥15/72GB起）",
+    "currentRecord": "档案状态：historical",
+    "status": "Historical",
+    "recordedAt": "2026-08-09",
+    "note": "历史档案保留，不纳入当前商业推荐。"
+  }
+]

@@ -1,0 +1,116 @@
+{
+  "auditedAt": "2026-12-05T07:52:50.411Z",
+  "phase4Regressions": [],
+  "level1PillarBacklog": [
+    {
+      "url": "/clients/",
+      "priority": "S",
+      "status": "已验收"
+    },
+    {
+      "url": "/reviews/",
+      "priority": "A",
+      "status": "已验收"
+    },
+    {
+      "url": "/guides/",
+      "priority": "A",
+      "status": "已验收"
+    },
+    {
+      "url": "/network/",
+      "priority": "A",
+      "status": "已验收"
+    },
+    {
+      "url": "/ai/",
+      "priority": "A",
+      "status": "已验收"
+    },
+    {
+      "url": "/risk/",
+      "priority": "B",
+      "status": "已验收"
+    },
+    {
+      "url": "/troubleshooting/",
+      "priority": "B",
+      "status": "已验收"
+    }
+  ],
+  "level2SecondaryBacklog": [
+    {
+      "id": "sec-03",
+      "url": "/reviews/speedtest-batch-2026-08-11/",
+      "priority": "S",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-04",
+      "url": "/guides/subscription-setup/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-05",
+      "url": "/clients/clash-verge-rev/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-06",
+      "url": "/clients/shadowrocket/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-07",
+      "url": "/clients/v2rayn/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-08",
+      "url": "/clients/v2rayng/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-09",
+      "url": "/clients/sing-box/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-10",
+      "url": "/clients/openclash/",
+      "priority": "A",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-11",
+      "url": "/clients/flclash/",
+      "priority": "B",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-12",
+      "url": "/clients/hiddify/",
+      "priority": "B",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-13",
+      "url": "/clients/karing/",
+      "priority": "B",
+      "status": "已通过验收"
+    },
+    {
+      "id": "sec-14",
+      "url": "/clients/stash/",
+      "priority": "B",
+      "status": "已通过验收"
+    }
+  ],
+  "level3TertiaryBacklog": []
+}

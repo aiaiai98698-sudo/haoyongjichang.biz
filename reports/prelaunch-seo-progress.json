@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "5.0",
+  "project": "GOOD AIRPORT V2.0 (haoyongjichang.biz)",
+  "formalDomain": "https://haoyongjichang.biz",
+  "domainSource": "docs/.vitepress/config.mts (SITE_URL) + User Confirmation",
+  "hostingTarget": "Cloudflare Pages",
+  "stage": "awaiting-deployment",
+  "localGateStatus": "PASS",
+  "updatedAt": "2026-12-05T07:52:50.987Z",
+  "gates": {
+    "A": "pass",
+    "B": "pass",
+    "C": "pass",
+    "D": "local-ready (awaiting-deployment)"
+  },
+  "platformStatus": {
+    "googleSearchConsole": "not-configured (verification env slot ready; submit after online HTTP check)",
+    "bingWebmasterTools": "not-configured (verification env slot ready; submit after online HTTP check)",
+    "baiduZiyuan": "not-configured (verification env slot ready; submit after online HTTP check)",
+    "shenmaUcQuark": "not-configured (shenma verification slot conditional/optional; online check pending)"
+  },
+  "pendingManualSteps": [
+    "Deploy docs/.vitepress/dist to Cloudflare Pages and bind custom domain haoyongjichang.biz + www.haoyongjichang.biz redirect",
+    "Verify live HTTPS HTTP 200 on /, /sitemap.xml, /robots.txt, /sitemap/, and HTTP 404 on /non-existent-probe",
+    "Supply verification tokens via VITE_*_VERIFICATION env vars or Cloudflare Pages DNS TXT and rebuild before submitting sitemap.xml"
+  ]
+}

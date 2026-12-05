@@ -1,0 +1,1105 @@
+{
+  "auditedAt": "2026-12-05T07:52:49.243Z",
+  "minHanChars": 10000,
+  "countMethod": "HTML <div data-content-body> -> strip script/style/noscript/table/pre/code/button/svg/nav/header/footer/h1-h6/.ga-observatory/.ga-card/hidden/aria-hidden/display:none -> deduplicate <p>/<li>/<blockquote> -> Unicode Script=Han",
+  "totalTargets": 14,
+  "passedCount": 14,
+  "results": [
+    {
+      "id": "art-gsy-04",
+      "url": "/compare/gsy-vs-muguang/",
+      "parent": "/compare/",
+      "priority": "S",
+      "title": "光速云 vs 暮光加速：20-25元专线机场、订阅政策与一次包对比",
+      "keyword": "光速云和暮光加速哪个好",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10711,
+      "effectiveHan": 10711,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么把光速云与暮光加速放在同一桌面横向对照",
+          "rawHan": 872,
+          "effectiveHan": 872
+        },
+        {
+          "heading": "二、两家品牌背景、运营年份与资料公开度核验",
+          "rawHan": 786,
+          "effectiveHan": 786
+        },
+        {
+          "heading": "三、全部套餐结构与实际付款周期逐档拆解",
+          "rawHan": 1006,
+          "effectiveHan": 1006
+        },
+        {
+          "heading": "四、每 GB 单位流量成本与年付折扣模型精细对比",
+          "rawHan": 1132,
+          "effectiveHan": 1132
+        },
+        {
+          "heading": "五、一次性流量包深度对比：147 元 247GB 与 219/529/959 元档位差异",
+          "rawHan": 1006,
+          "effectiveHan": 1006
+        },
+        {
+          "heading": "六、协议架构、传输专线声明与未知边界对照",
+          "rawHan": 801,
+          "effectiveHan": 801
+        },
+        {
+          "heading": "七、客户端兼容性、自研应用与第三方订阅政策差异",
+          "rawHan": 703,
+          "effectiveHan": 703
+        },
+        {
+          "heading": "八、2026-10-19 非晚高峰文字测速与 2026-08-11 截图库证据权重对比",
+          "rawHan": 1037,
+          "effectiveHan": 1037
+        },
+        {
+          "heading": "九、AI 工具（ChatGPT / Claude / Gemini）与流媒体可用性边界",
+          "rawHan": 695,
+          "effectiveHan": 695
+        },
+        {
+          "heading": "十、设备限制、并发连接、多端协同与售后运维能力评估",
+          "rawHan": 760,
+          "effectiveHan": 760
+        },
+        {
+          "heading": "十一、优惠码规则、支付方式与资金止损试错顺序",
+          "rawHan": 967,
+          "effectiveHan": 967
+        },
+        {
+          "heading": "十二、不同画像用户的最终决策矩阵与替代延伸路径",
+          "rawHan": 946,
+          "effectiveHan": 946
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/compare/gsy-vs-muguang/index.html"
+    },
+    {
+      "id": "art-gsy-01",
+      "url": "/reviews/gsy-99-vs-147/",
+      "parent": "/reviews/",
+      "priority": "S",
+      "title": "光速云99元轻量版 vs 147元永久套餐：低频用户买哪个更省",
+      "keyword": "光速云99元轻量版值得买吗",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 11881,
+      "effectiveHan": 11881,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么“99 元轻量版 vs 147 元一次包”是最高频的购买犹豫点",
+          "rawHan": 815,
+          "effectiveHan": 815
+        },
+        {
+          "heading": "二、两款套餐的原始条款与刚性边界逐项对照",
+          "rawHan": 900,
+          "effectiveHan": 900
+        },
+        {
+          "heading": "三、12 个月、24 个月与 36 个月三维现金流与累计可用流量曲线",
+          "rawHan": 1416,
+          "effectiveHan": 1416
+        },
+        {
+          "heading": "四、月均实际消费量盈亏平衡线与突发峰值承受力分析",
+          "rawHan": 922,
+          "effectiveHan": 922
+        },
+        {
+          "heading": "五、流量重置规则、浪费率计算与防“年付折算幻觉”警示",
+          "rawHan": 780,
+          "effectiveHan": 780
+        },
+        {
+          "heading": "六、全站 33 家品牌小包生态横向参照：99 元与 147 元在市场中的真实坐标",
+          "rawHan": 1021,
+          "effectiveHan": 1021
+        },
+        {
+          "heading": "七、作为“主力机场断网应急备用气囊”的场景深挖：为什么多数人更该选 147 一次包",
+          "rawHan": 887,
+          "effectiveHan": 887
+        },
+        {
+          "heading": "八、作为“轻度日常长期主力”的场景深挖：为什么轻量版 99 元更有安全边际",
+          "rawHan": 819,
+          "effectiveHan": 819
+        },
+        {
+          "heading": "九、与极速版（25 元/月）及流光版（34 元/月）的阶梯切换与优惠码 AMM 适用盲区",
+          "rawHan": 982,
+          "effectiveHan": 982
+        },
+        {
+          "heading": "十、不限设备政策、客户端兼容（自研 / Clash / Shadowrocket）与分流实操差异",
+          "rawHan": 938,
+          "effectiveHan": 938
+        },
+        {
+          "heading": "十一、实测证据复核边界、退款未知项与常见踩坑问答",
+          "rawHan": 1525,
+          "effectiveHan": 1525
+        },
+        {
+          "heading": "十二、终极选购决策树与立即落地建议",
+          "rawHan": 876,
+          "effectiveHan": 876
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/gsy-99-vs-147/index.html"
+    },
+    {
+      "id": "art-gsy-02",
+      "url": "/reviews/gsy-jisu-vs-liuguang/",
+      "parent": "/reviews/",
+      "priority": "P1",
+      "title": "光速云极速版25元月付与流光版34元套餐性价比与周期折扣实算",
+      "keyword": "光速云极速版和流光版区别",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10303,
+      "effectiveHan": 10303,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么“25 元极速版 vs 34 元流光版”是光速云月付主力用户的第一道分水岭",
+          "rawHan": 836,
+          "effectiveHan": 836
+        },
+        {
+          "heading": "二、极速版与流光版原始档案字段逐条核对（严格区分已核实与未注明）",
+          "rawHan": 892,
+          "effectiveHan": 892
+        },
+        {
+          "heading": "三、月付原价维度实算：9 元差价换取的 100GB 到底值不值？",
+          "rawHan": 1222,
+          "effectiveHan": 1222
+        },
+        {
+          "heading": "四、引入“周期折扣杠杆”后的惊人反转：极速版年付 vs 流光版月付对比",
+          "rawHan": 1131,
+          "effectiveHan": 1131
+        },
+        {
+          "heading": "五、放在光速云完整 7 档产品矩阵中的上下阶梯衔接定位",
+          "rawHan": 880,
+          "effectiveHan": 880
+        },
+        {
+          "heading": "六、多设备并发、全节点倍率与线路属性的实际使用差异核查",
+          "rawHan": 1035,
+          "effectiveHan": 1035
+        },
+        {
+          "heading": "七、新人优惠码 AMM 与周期折扣叠加时的购前实测动作规范",
+          "rawHan": 964,
+          "effectiveHan": 964
+        },
+        {
+          "heading": "八、四类典型消费者对号入座实操决策矩阵",
+          "rawHan": 937,
+          "effectiveHan": 937
+        },
+        {
+          "heading": "九、从 25 元到 34 元再到更高档位的常见误区与核验红线",
+          "rawHan": 1216,
+          "effectiveHan": 1216
+        },
+        {
+          "heading": "十、结语与最终下单核对清单（十秒确认不纠结）",
+          "rawHan": 537,
+          "effectiveHan": 537
+        },
+        {
+          "heading": "十一、从实测体验过渡到跨季度续费预算控制的两条老手经验补充",
+          "rawHan": 653,
+          "effectiveHan": 653
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/gsy-jisu-vs-liuguang/index.html"
+    },
+    {
+      "id": "art-gsy-03",
+      "url": "/reviews/gsy-coupon-amm-guide/",
+      "parent": "/reviews/",
+      "priority": "P1",
+      "title": "光速云新人优惠码 AMM 适用范围与不打折套餐明细核对",
+      "keyword": "光速云优惠码AMM怎么用",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10256,
+      "effectiveHan": 10256,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么一篇专门讲清楚优惠码 AMM 的核对指南比单纯“复制粘贴代码”更重要",
+          "rawHan": 798,
+          "effectiveHan": 798
+        },
+        {
+          "heading": "二、数据库对 AMM 与光速云全系折扣规则的原始档案界定",
+          "rawHan": 920,
+          "effectiveHan": 920
+        },
+        {
+          "heading": "三、全 7 档套餐逐一核查清单：哪些不打折、哪些可验码、哪些自带周期折",
+          "rawHan": 1130,
+          "effectiveHan": 1130
+        },
+        {
+          "heading": "四、在光速云官网面板填写 AMM 的五步安全核对实操流程",
+          "rawHan": 1159,
+          "effectiveHan": 1159
+        },
+        {
+          "heading": "五、“长周期阶梯折扣（半年9折至三年7折）”与“新人码 AMM”能否同时叠加的财务真相",
+          "rawHan": 1053,
+          "effectiveHan": 1053
+        },
+        {
+          "heading": "六、为什么轻量版（¥99/年）与 147 一次包（¥147）不打折，依然处于高性价比区间？",
+          "rawHan": 1050,
+          "effectiveHan": 1050
+        },
+        {
+          "heading": "七、跨品牌优惠码核对延伸参考：如何看待站内其他梯队的折扣宣传",
+          "rawHan": 717,
+          "effectiveHan": 717
+        },
+        {
+          "heading": "八、使用优惠码遇到常见异常报错时的五步快速排障自查表",
+          "rawHan": 784,
+          "effectiveHan": 784
+        },
+        {
+          "heading": "九、从首单使用 AMM 试水到长期用网闭环的终极省钱路线建议",
+          "rawHan": 662,
+          "effectiveHan": 662
+        },
+        {
+          "heading": "十、围绕 AMM 优惠码与多周期结算机制的常见疑难问答（12 问快速对号）",
+          "rawHan": 1983,
+          "effectiveHan": 1983
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/gsy-coupon-amm-guide/index.html"
+    },
+    {
+      "id": "art-gsy-05",
+      "url": "/compare/gsy-vs-xingdaomeng/",
+      "parent": "/compare/",
+      "priority": "P2",
+      "title": "光速云 vs 星岛梦：同为2020年老牌25元150G+档位怎么选",
+      "keyword": "光速云对比星岛梦",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10034,
+      "effectiveHan": 10034,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么把“光速云 vs 星岛梦”放在一起做深度平行对比",
+          "rawHan": 640,
+          "effectiveHan": 640
+        },
+        {
+          "heading": "二、基础设施背景、运营时长与关键技术字段披露对比",
+          "rawHan": 839,
+          "effectiveHan": 839
+        },
+        {
+          "heading": "三、9 档 vs 7 档完整价格矩阵逐行对撞：入场月付、轻度年付、大流量与企业定制",
+          "rawHan": 946,
+          "effectiveHan": 946
+        },
+        {
+          "heading": "四、一次性不限时永久流量包专项 PK：光速云单个“147” vs 星岛梦三连发阵营",
+          "rawHan": 1063,
+          "effectiveHan": 1063
+        },
+        {
+          "heading": "五、历史测速数据与证据厚度严密交叉对比：08-11 与 10-19",
+          "rawHan": 791,
+          "effectiveHan": 791
+        },
+        {
+          "heading": "六、客户端兼容确定性、AI 与流媒体状态边界的全面对比",
+          "rawHan": 832,
+          "effectiveHan": 832
+        },
+        {
+          "heading": "七、长周期折扣政策、优惠码机制与购买确定性风险对比",
+          "rawHan": 613,
+          "effectiveHan": 613
+        },
+        {
+          "heading": "八、如果两家都想买，什么人群适合选光速云？什么人群适合选星岛梦？",
+          "rawHan": 1096,
+          "effectiveHan": 1096
+        },
+        {
+          "heading": "九、选购与实测避坑实操：如果拿不准，按这四步标准闭环验证不花一分冤枉钱",
+          "rawHan": 1055,
+          "effectiveHan": 1055
+        },
+        {
+          "heading": "十、星岛梦档案“待核实字段”深度实地核验作业单：买前用五分钟自己拍板",
+          "rawHan": 736,
+          "effectiveHan": 736
+        },
+        {
+          "heading": "十一、同样作为六年老牌，为什么老用户的“实际消费容错逻辑”依然偏向先测后锁？",
+          "rawHan": 629,
+          "effectiveHan": 629
+        },
+        {
+          "heading": "十二、总结合照与快速直达核查通道",
+          "rawHan": 794,
+          "effectiveHan": 794
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/compare/gsy-vs-xingdaomeng/index.html"
+    },
+    {
+      "id": "art-gsy-06",
+      "url": "/guides/gsy-ai-split-rules/",
+      "parent": "/guides/",
+      "priority": "P1",
+      "title": "光速云如何配置 Clash Verge Rev 与 Shadowrocket 分流 ChatGPT/Claude",
+      "keyword": "光速云怎么用ChatGPT",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10073,
+      "effectiveHan": 10073,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么同一条光速云订阅，有人能顺畅写代码问 AI，有人刚打开页面就封号弹窗？",
+          "rawHan": 1161,
+          "effectiveHan": 1161
+        },
+        {
+          "heading": "二、配置前的三大硬前提核查：订阅模式、区域名单与浏览器无痕隔离",
+          "rawHan": 727,
+          "effectiveHan": 727
+        },
+        {
+          "heading": "三、桌面端实操核心：Clash Verge Rev 如何通过“全局扩展脚本（Merge / Script）”永久锁死 AI 分流",
+          "rawHan": 1174,
+          "effectiveHan": 1174
+        },
+        {
+          "heading": "四、苹果移动端实操核心：Shadowrocket（小火箭）如何配置分流规则与固定 AI 组",
+          "rawHan": 1115,
+          "effectiveHan": 1115
+        },
+        {
+          "heading": "五、另一条极简省心全端通杀方案：如果觉得配脚本和写小火箭规则麻烦怎么办？",
+          "rawHan": 504,
+          "effectiveHan": 504
+        },
+        {
+          "heading": "六、如何借助光速云“不限设备”特性实现“主用极速节点 ＋ 独立 AI 稳态出口”双机并行防风控",
+          "rawHan": 619,
+          "effectiveHan": 619
+        },
+        {
+          "heading": "七、分流配完却依然连不上或报错？五步系统化精准排错手册",
+          "rawHan": 1028,
+          "effectiveHan": 1028
+        },
+        {
+          "heading": "八、如果连共享节点切来切去都满足不了严苛跨境风控业务，边界在哪里？",
+          "rawHan": 618,
+          "effectiveHan": 618
+        },
+        {
+          "heading": "九、部署完成后必查的六项安全与长效运维收尾动作",
+          "rawHan": 652,
+          "effectiveHan": 652
+        },
+        {
+          "heading": "十、延伸实战：VS Code / Cursor / Python 终端编程调用 AI API 的代理穿透细则",
+          "rawHan": 689,
+          "effectiveHan": 689
+        },
+        {
+          "heading": "十一、多媒体流媒体与学术库顺便一并优雅分流：别让 AI 专用节点白白背负高清影视流量",
+          "rawHan": 522,
+          "effectiveHan": 522
+        },
+        {
+          "heading": "十二、多机场协同防失联下的 AI 高可用备用方案与安全合规提醒",
+          "rawHan": 779,
+          "effectiveHan": 779
+        },
+        {
+          "heading": "十三、真实使用场景下的月度流量消耗预估与套餐选择联动参考",
+          "rawHan": 485,
+          "effectiveHan": 485
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/gsy-ai-split-rules/index.html"
+    },
+    {
+      "id": "art-gsy-07",
+      "url": "/guides/gsy-client-vs-sub/",
+      "parent": "/guides/",
+      "priority": "P2",
+      "title": "光速云自研客户端与第三方订阅切换边界及多设备使用限制解读",
+      "keyword": "光速云自研客户端怎么样",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10120,
+      "effectiveHan": 10120,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么“能同时提供自研客户端 + 开放第三方订阅”是买前最被低估的硬实力？",
+          "rawHan": 802,
+          "effectiveHan": 802
+        },
+        {
+          "heading": "二、光速云自研客户端 vs 第三方开源工具：五维实际差异透明拆解",
+          "rawHan": 1037,
+          "effectiveHan": 1037
+        },
+        {
+          "heading": "三、深度读懂光速云 7 档套餐的“设备并发限制”真实文本边界",
+          "rawHan": 833,
+          "effectiveHan": 833
+        },
+        {
+          "heading": "四、同台对比：自研端切换到第三方订阅的完整无痛实操步骤",
+          "rawHan": 1019,
+          "effectiveHan": 1019
+        },
+        {
+          "heading": "五、单人多终端同时在线下的正确用法与安全防线（绝不等于允许公开泄露共享）",
+          "rawHan": 1001,
+          "effectiveHan": 1001
+        },
+        {
+          "heading": "六、横向对照：哪些品牌跟光速云一样支持双轨自由切，哪些品牌则死卡封闭？",
+          "rawHan": 817,
+          "effectiveHan": 817
+        },
+        {
+          "heading": "七、不同终端组合用户的实际最优搭配方案推荐（桌面 + 移动 + 路由）",
+          "rawHan": 858,
+          "effectiveHan": 858
+        },
+        {
+          "heading": "八、如果遇到“自研能连但第三方导不进、或第三方端节点全超时”怎么五分钟定位？",
+          "rawHan": 861,
+          "effectiveHan": 861
+        },
+        {
+          "heading": "九、更换新设备或重装系统时，如何安全备份与无缝迁移光速云客户端生态",
+          "rawHan": 729,
+          "effectiveHan": 729
+        },
+        {
+          "heading": "十、围绕“自研 vs 第三方”以及“不限设备边界”的高频疑难问答汇总",
+          "rawHan": 875,
+          "effectiveHan": 875
+        },
+        {
+          "heading": "十一、为什么在未来几年里，“支持开放标准第三方订阅”依然是选择机场的核心保底指标？",
+          "rawHan": 475,
+          "effectiveHan": 475
+        },
+        {
+          "heading": "十二、购前确认支持第三方订阅后，第一次上线运行的三分钟安全验收闭环",
+          "rawHan": 813,
+          "effectiveHan": 813
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/gsy-client-vs-sub/index.html"
+    },
+    {
+      "id": "art-gsy-08",
+      "url": "/reviews/gsy-custom-680/",
+      "parent": "/reviews/",
+      "priority": "P2",
+      "title": "光速云680元定制版500GB独立原生IP跨境业务沟通前置清单",
+      "keyword": "光速云定制版适合什么业务",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10123,
+      "effectiveHan": 10123,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、看清 ¥680 定制版与 ¥68 量子版的本质代差：同样给约 500GB，为什么价格差了整整十倍？",
+          "rawHan": 1024,
+          "effectiveHan": 1024
+        },
+        {
+          "heading": "二、哪些真实商业和工作场景才真正跨过了“需要定制版”的门槛？",
+          "rawHan": 1135,
+          "effectiveHan": 1135
+        },
+        {
+          "heading": "三、全站唯一对标参照：光速云 vs 星岛梦 vs 飞猫云高阶定制档横评事实",
+          "rawHan": 690,
+          "effectiveHan": 690
+        },
+        {
+          "heading": "四、核心干货：下单 ¥680 定制版前必须与官方逐字核清的 12 项沟通前置清单",
+          "rawHan": 1899,
+          "effectiveHan": 1899
+        },
+        {
+          "heading": "五、五项极高频高额踩坑警示：企业与工作室采购定制版前务必先排的雷",
+          "rawHan": 1353,
+          "effectiveHan": 1353
+        },
+        {
+          "heading": "六、个人重度发烧友 vs 跨境工作室：究竟该止步量子/无界版，还是迈向定制版？",
+          "rawHan": 494,
+          "effectiveHan": 494
+        },
+        {
+          "heading": "七、下单交付上线后的七天“验收体检与防火墙隔离”实操指南",
+          "rawHan": 803,
+          "effectiveHan": 803
+        },
+        {
+          "heading": "八、如果 ¥680 定制版某天因业务升级不够用或需退档，如何构建最稳妥的跨周期预算弹性",
+          "rawHan": 438,
+          "effectiveHan": 438
+        },
+        {
+          "heading": "九、高客单价商务采购常见十问与最终签约前底线检查表",
+          "rawHan": 1292,
+          "effectiveHan": 1292
+        },
+        {
+          "heading": "十、给企业采购决策者看的终极边界对照：什么时候干脆自己租机房专线，什么时候买现成定制版更值？",
+          "rawHan": 995,
+          "effectiveHan": 995
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/gsy-custom-680/index.html"
+    },
+    {
+      "id": "art-beg-01",
+      "url": "/guides/annual-vs-monthly-trap/",
+      "parent": "/guides/",
+      "priority": "P1",
+      "title": "2026年第一次买机场怎么看“年付折算”和“全年总流量包”陷阱",
+      "keyword": "年付机场和月付机场区别",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10236,
+      "effectiveHan": 10236,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么新手买第一单最容易倒在“折算价”和“周期文字游戏”里？",
+          "rawHan": 683,
+          "effectiveHan": 683
+        },
+        {
+          "heading": "二、撕开第一层伪装：“年付折算月均 ¥8/月”绝不等于“每月只要 ¥8”",
+          "rawHan": 1026,
+          "effectiveHan": 1026
+        },
+        {
+          "heading": "三、撕开第二层伪装：“按月重置年付” vs “365天全年总流量池” vs “一次性不过期”",
+          "rawHan": 1067,
+          "effectiveHan": 1067
+        },
+        {
+          "heading": "四、撕开第三层伪装：“低价月付 5 元” vs “25 元标准专线月付”之间不可忽视的成本规律",
+          "rawHan": 982,
+          "effectiveHan": 982
+        },
+        {
+          "heading": "五、新人面对“年付小包诱惑”时必算的一套三维现金流自查模型",
+          "rawHan": 1107,
+          "effectiveHan": 1107
+        },
+        {
+          "heading": "六、2026 年首次购买机场必须执行的“四步防踩坑下单黄金纪律”",
+          "rawHan": 982,
+          "effectiveHan": 982
+        },
+        {
+          "heading": "七、快速复盘自检：买前花十秒再问自己这五个问题",
+          "rawHan": 451,
+          "effectiveHan": 451
+        },
+        {
+          "heading": "八、横向大盘点：全站 33 家档案中各类低价小包、年付档与缺表条款的深层对照样本",
+          "rawHan": 1282,
+          "effectiveHan": 1282
+        },
+        {
+          "heading": "九、从“月付首测”平滑升级到“最省钱长期配置”的实操时间轴路线图（30 天至 365 天）",
+          "rawHan": 768,
+          "effectiveHan": 768
+        },
+        {
+          "heading": "十、围绕“年付折算”与“全年流量陷阱”的高频疑难 8 问快速答疑",
+          "rawHan": 1227,
+          "effectiveHan": 1227
+        },
+        {
+          "heading": "十一、额外防坑核查：面对“免费试用三小时”或“限时节日翻倍返现”活动时的真实算账方式",
+          "rawHan": 661,
+          "effectiveHan": 661
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/annual-vs-monthly-trap/index.html"
+    },
+    {
+      "id": "art-beg-02",
+      "url": "/guides/exclusive-vs-thirdparty/",
+      "parent": "/guides/",
+      "priority": "P1",
+      "title": "专属客户端机场和开放 Clash 订阅机场，纯新手到底怎么选",
+      "keyword": "专属客户端机场好用吗",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10039,
+      "effectiveHan": 10039,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、纯新手买完第一家机场后，最崩溃的不是速度慢，而是“买完才发现装不上自己想要的软件”",
+          "rawHan": 643,
+          "effectiveHan": 643
+        },
+        {
+          "heading": "二、先把数据库摊平：33 家机场在客户端策略上究竟分成了哪四类阵营？",
+          "rawHan": 735,
+          "effectiveHan": 735
+        },
+        {
+          "heading": "三、深度对比一：专属客户端机场的真实优点与三大被刻意淡化的隐性代价",
+          "rawHan": 1177,
+          "effectiveHan": 1177
+        },
+        {
+          "heading": "四、深度对比二：开放 Clash / 第三方标准订阅生态的“先苦后甜”护城河",
+          "rawHan": 848,
+          "effectiveHan": 848
+        },
+        {
+          "heading": "五、五分钟对号入座选型决策树：五类真实消费者各自该选哪一边",
+          "rawHan": 856,
+          "effectiveHan": 856
+        },
+        {
+          "heading": "六、买开放订阅机场后，纯新手从零装上第一款第三方开源软件的极简 4 步路径",
+          "rawHan": 853,
+          "effectiveHan": 853
+        },
+        {
+          "heading": "七、如果是看重专属客户端品牌的价格才心动（比如 ¥24 隐形人 或 ¥25 灵猫），下单前必须过一遍的 3 条自审",
+          "rawHan": 728,
+          "effectiveHan": 728
+        },
+        {
+          "heading": "八、新手消费终极决策清单：按三句话三步锁定第一单",
+          "rawHan": 312,
+          "effectiveHan": 312
+        },
+        {
+          "heading": "九、深入底层原理：为什么第三方开放订阅能够跨平台无缝适配，而专属端常常“一换系统或一更新就卡脖子”？",
+          "rawHan": 945,
+          "effectiveHan": 945
+        },
+        {
+          "heading": "十、针对“半开放 / 条件限制型”与“尚待核实型（unknown）”品牌的具体排雷实操",
+          "rawHan": 560,
+          "effectiveHan": 560
+        },
+        {
+          "heading": "十一、不同场景下从“专属端体验者”顺利升级迁移到“开放订阅体系”的四步软着陆方案",
+          "rawHan": 584,
+          "effectiveHan": 584
+        },
+        {
+          "heading": "十二、高阶客户端功能对比表（白话解读）：到底哪些操作只有开放订阅客户端才做得到？",
+          "rawHan": 628,
+          "effectiveHan": 628
+        },
+        {
+          "heading": "十三、购买前快速判断目标官网客户端政策的三句“客服提问标准话术”",
+          "rawHan": 316,
+          "effectiveHan": 316
+        },
+        {
+          "heading": "十四、总结对比：给不同预算与硬件组合人群的最终客户端决策备忘录",
+          "rawHan": 505,
+          "effectiveHan": 505
+        },
+        {
+          "heading": "十五、如果已经购买了半年付专属端才后悔怎么办：最体面低损耗的平稳撤离策略",
+          "rawHan": 349,
+          "effectiveHan": 349
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/exclusive-vs-thirdparty/index.html"
+    },
+    {
+      "id": "art-beg-03",
+      "url": "/guides/isp-route-matching/",
+      "parent": "/guides/",
+      "priority": "P2",
+      "title": "校园网、移动宽带与电信联通选机场线路有哪些真实差异",
+      "keyword": "移动宽带用什么机场线路",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10133,
+      "effectiveHan": 10133,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么同一个机场同一条香港节点，有人测出来延迟二十毫秒跑五百兆，换个人在隔壁宿舍却卡到转圈？",
+          "rawHan": 731,
+          "effectiveHan": 731
+        },
+        {
+          "heading": "二、先读懂三条跨境连接“真路径”：海外直连、多线 BGP 公网中转与 IEPL / IPLC 专线资料",
+          "rawHan": 988,
+          "effectiveHan": 988
+        },
+        {
+          "heading": "三、中国电信、中国联通与中国移动家庭宽带的真实跨境性格对照",
+          "rawHan": 1281,
+          "effectiveHan": 1281
+        },
+        {
+          "heading": "四、高校校园网（CERNET 教育网 ＋ 校外商业宽带出口）与企业政企内网：最特殊的隐形拦路虎",
+          "rawHan": 1111,
+          "effectiveHan": 1111
+        },
+        {
+          "heading": "五、二级小宽带（广电宽带、长城宽带、鹏博士及各地社区私有共享宽带）的特殊警告",
+          "rawHan": 471,
+          "effectiveHan": 471
+        },
+        {
+          "heading": "六、看懂线路名称里的文字陷阱：哪些词值得信一半，哪些营销词必须立刻警惕？",
+          "rawHan": 878,
+          "effectiveHan": 878
+        },
+        {
+          "heading": "七、为什么看“别人写的测评表格”只能做初筛，唯有按本地宽带跑“三晚测试法”才能定生死？",
+          "rawHan": 1069,
+          "effectiveHan": 1069
+        },
+        {
+          "heading": "八、电信 / 联通 / 移动 / 校园网用户的差异化应急容灾备胎思路",
+          "rawHan": 486,
+          "effectiveHan": 486
+        },
+        {
+          "heading": "九、跨网络接入场景实战排障手册：遇到“在公司快、在宿舍慢，或者连 Wi-Fi 慢、用 5G 快”怎么办？",
+          "rawHan": 1355,
+          "effectiveHan": 1355
+        },
+        {
+          "heading": "十、三网与校园网选型终极对照口诀（十秒快速确认不迷路）",
+          "rawHan": 471,
+          "effectiveHan": 471
+        },
+        {
+          "heading": "十一、各宽带环境用户在第三方客户端内必调的三项针对性优化细则",
+          "rawHan": 637,
+          "effectiveHan": 637
+        },
+        {
+          "heading": "十二、结语：用“科学实测 ＋ 开放兼容”取代玄学跟风",
+          "rawHan": 655,
+          "effectiveHan": 655
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/isp-route-matching/index.html"
+    },
+    {
+      "id": "art-beg-04",
+      "url": "/guides/first-week-testing/",
+      "parent": "/guides/",
+      "priority": "P1",
+      "title": "买完机场第一周晚高峰怎么测：RTT、丢包、4K起播与AI验证五步法",
+      "keyword": "机场买回来怎么测试好坏",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10063,
+      "effectiveHan": 10063,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么绝大多数人买完机场“测了等于白测”，第一周没测出隐患第二周崩盘？",
+          "rawHan": 901,
+          "effectiveHan": 901
+        },
+        {
+          "heading": "二、准备动作：测试前花两分钟统一清零基准变量（别让本地配置背锅）",
+          "rawHan": 350,
+          "effectiveHan": 350
+        },
+        {
+          "heading": "三、正式开测五步法：RTT 延迟稳定性、连续丢包、4K 秒拖动、稳态下载与 AI 校验",
+          "rawHan": 2166,
+          "effectiveHan": 2166
+        },
+        {
+          "heading": "四、实用免费记录模板：用一张 7 天首周自测记账表代替模糊记忆",
+          "rawHan": 518,
+          "effectiveHan": 518
+        },
+        {
+          "heading": "五、七天测试结束后，不同成绩单对应的果断决策树（不拖泥带水）",
+          "rawHan": 804,
+          "effectiveHan": 804
+        },
+        {
+          "heading": "六、首周实测千万别踩的五项低级动作失误",
+          "rawHan": 459,
+          "effectiveHan": 459
+        },
+        {
+          "heading": "七、深入进阶：如何用浏览器开发者工具和开源客户端连接面板做“免盲猜级微观排错验证”？",
+          "rawHan": 718,
+          "effectiveHan": 718
+        },
+        {
+          "heading": "八、首周跨平台双机同步实测 checklist：手机端千万别漏掉这四项真实日常场景考题！",
+          "rawHan": 1081,
+          "effectiveHan": 1081
+        },
+        {
+          "heading": "九、做完七天实测后写给数据控的长期留档归因习惯：建立属于自己的“个人小黑板”",
+          "rawHan": 471,
+          "effectiveHan": 471
+        },
+        {
+          "heading": "十、为什么我们在全站档案里严禁仅靠“一张单日绿色测速截图”直接给品牌排一二三名？",
+          "rawHan": 530,
+          "effectiveHan": 530
+        },
+        {
+          "heading": "十一、拿到第 7 天优异实测成绩后，从第 8 天到第 30 天“稳态转长周期”的最后三道安全核门",
+          "rawHan": 521,
+          "effectiveHan": 521
+        },
+        {
+          "heading": "十二、买完首周实测“各地区节点怎么打分筛选”以及最终精简主力节点池技巧",
+          "rawHan": 984,
+          "effectiveHan": 984
+        },
+        {
+          "heading": "十三、如果第一周测试发现“白天特别好、唯独周末晚上卡得受不了”，怎么判断能不能挽救？",
+          "rawHan": 560,
+          "effectiveHan": 560
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/first-week-testing/index.html"
+    },
+    {
+      "id": "art-beg-05",
+      "url": "/guides/backup-onetime-airport/",
+      "parent": "/guides/",
+      "priority": "P1",
+      "title": "备用一次性不过期机场怎么搭：主备切换与防失联气囊预算指南",
+      "keyword": "备用机场买什么合适",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10035,
+      "effectiveHan": 10035,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、为什么每个依赖网络干正事的人，最后都会主动给主力机场配一套“防失联备胎”？",
+          "rawHan": 759,
+          "effectiveHan": 759
+        },
+        {
+          "heading": "二、全站 33 家在售“一次性不限时流量包”透明大横评与客户端硬筛选门槛",
+          "rawHan": 1189,
+          "effectiveHan": 1189
+        },
+        {
+          "heading": "三、“主月付 ＋ 备一次包”高可用组合到底该怎么按预算科学配比？",
+          "rawHan": 914,
+          "effectiveHan": 914
+        },
+        {
+          "heading": "四、手把手实战教学：在 Karing 与 Clash Verge Rev 中搭建真正无缝切换的双机场容灾架构",
+          "rawHan": 1065,
+          "effectiveHan": 1065
+        },
+        {
+          "heading": "五、平时怎么验证和保养“躺了半年没用过”的备用一次包，避免关键时刻它先失效？",
+          "rawHan": 652,
+          "effectiveHan": 652
+        },
+        {
+          "heading": "六、纯避坑提醒：挑选“备用一次性包”绝不能碰的四颗隐形毒雷",
+          "rawHan": 646,
+          "effectiveHan": 646
+        },
+        {
+          "heading": "七、三类典型用户的“主备容灾搭配抄作业清单”",
+          "rawHan": 529,
+          "effectiveHan": 529
+        },
+        {
+          "heading": "八、实战配置细节与避雷补充：Clash 配置中 fallback 与 url-test 到底差在哪，为什么用错会一天烧光备胎包？",
+          "rawHan": 992,
+          "effectiveHan": 992
+        },
+        {
+          "heading": "九、如果平时每月真耗不到几 GB，“直接把不过期一次包当唯一主力”能到底省下多少预算？",
+          "rawHan": 723,
+          "effectiveHan": 723
+        },
+        {
+          "heading": "十、围绕“不过期一次性流量包”与“双机场主备共存”的常见 7 大实操疑问解答",
+          "rawHan": 1433,
+          "effectiveHan": 1433
+        },
+        {
+          "heading": "十一、从“单纯应急备胎”升级成“按业务场景各行其道”的高阶分流架构玩法",
+          "rawHan": 1133,
+          "effectiveHan": 1133
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/backup-onetime-airport/index.html"
+    },
+    {
+      "id": "art-beg-06",
+      "url": "/risk/airport-exit-signals/",
+      "parent": "/risk/",
+      "priority": "P2",
+      "title": "机场买完连不上或怀疑要跑路时，如何保存凭证与快速迁移备用节点",
+      "keyword": "机场跑路前兆有哪些",
+      "hasContentBody": true,
+      "contentSelector": "div[data-content-body]",
+      "rawHan": 10048,
+      "effectiveHan": 10048,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "sections": [
+        {
+          "heading": "一、先别慌着骂“跑路”：九成突发“连不上 ＋ 官网打不开”其实是这三种常见非跑路状态",
+          "rawHan": 1048,
+          "effectiveHan": 1048
+        },
+        {
+          "heading": "二、三分钟交叉定位实操：三招分清到底是“本地抽风”、“域名被墙”还是“真停服跑路”",
+          "rawHan": 694,
+          "effectiveHan": 694
+        },
+        {
+          "heading": "三、深度盘点：真实发生过的机场“跑路前兆信号清单”与 4 家历史归档警示",
+          "rawHan": 981,
+          "effectiveHan": 981
+        },
+        {
+          "heading": "四、一旦确认高概率停摆跑路，黄金 15 分钟内必须抢做的“凭证留存与全网安全隔离 4 件事”",
+          "rawHan": 1221,
+          "effectiveHan": 1221
+        },
+        {
+          "heading": "五、无缝迁移防失联实操：如何用早已配好的备用气囊 30 秒内接管恢复网络？",
+          "rawHan": 1077,
+          "effectiveHan": 1077
+        },
+        {
+          "heading": "六、事后重建防线：如何从此彻底告别“被单一机场拿捏断网”的被动消费体质？",
+          "rawHan": 987,
+          "effectiveHan": 987
+        },
+        {
+          "heading": "七、深入核对：如何利用本站“历史归档库”与“品牌更新时间戳”做买前最后一秒排雷",
+          "rawHan": 1029,
+          "effectiveHan": 1029
+        },
+        {
+          "heading": "八、突发应急排查 6 问极速检索卡（断网慌乱时刻 30 秒对照用）",
+          "rawHan": 536,
+          "effectiveHan": 536
+        },
+        {
+          "heading": "九、深入剖析“机场行业为何容易产生新旧信息差陷阱”，以及消费者应有的长期心智防线",
+          "rawHan": 498,
+          "effectiveHan": 498
+        },
+        {
+          "heading": "十、总结核验清单：给每位读者的 5 项日常风控自查行动",
+          "rawHan": 393,
+          "effectiveHan": 393
+        },
+        {
+          "heading": "十一、万一已经错付了长周期大包且网站暂时打不开：还能尝试挽回或验证的最后三个客观排查路径",
+          "rawHan": 767,
+          "effectiveHan": 767
+        },
+        {
+          "heading": "十二、结语：做“有退路、敢验证、看证据”的理性网络消费者",
+          "rawHan": 817,
+          "effectiveHan": 817
+        }
+      ],
+      "exists": true,
+      "buildArtifact": "docs/.vitepress/dist/risk/airport-exit-signals/index.html"
+    }
+  ]
+}

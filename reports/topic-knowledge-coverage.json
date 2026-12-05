@@ -1,0 +1,62 @@
+{
+  "auditedAt": "2026-12-05T07:52:50.411Z",
+  "protected10kCompleted": [
+    {
+      "url": "/recommend/",
+      "effectiveHan": 10932,
+      "chapters": 13,
+      "inboundCount": 82,
+      "bodyInboundCount": 21
+    },
+    {
+      "url": "/pricing/",
+      "effectiveHan": 10716,
+      "chapters": 13,
+      "inboundCount": 82,
+      "bodyInboundCount": 56
+    },
+    {
+      "url": "/brands/",
+      "effectiveHan": 10289,
+      "chapters": 17,
+      "inboundCount": 82,
+      "bodyInboundCount": 69
+    },
+    {
+      "url": "/reviews/guangsuyun-deep-review/",
+      "effectiveHan": 10022,
+      "chapters": 15,
+      "inboundCount": 82,
+      "bodyInboundCount": 20
+    },
+    {
+      "url": "/guides/beginner-buying-guide/",
+      "effectiveHan": 10156,
+      "chapters": 14,
+      "inboundCount": 18,
+      "bodyInboundCount": 16
+    },
+    {
+      "url": "/compare/gsy-vs-muguang/",
+      "effectiveHan": 10711,
+      "chapters": 12,
+      "inboundCount": 13,
+      "bodyInboundCount": 13
+    },
+    {
+      "url": "/reviews/gsy-99-vs-147/",
+      "effectiveHan": 11881,
+      "chapters": 12,
+      "inboundCount": 32,
+      "bodyInboundCount": 31
+    }
+  ],
+  "summary": {
+    "pillarPassed": 3,
+    "pillarPending": 7,
+    "secondaryPassed": 2,
+    "secondaryPending": 12,
+    "thirdLevelPassed": 2,
+    "thirdLevelPlanned": 0
+  }
+}

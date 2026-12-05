@@ -1,0 +1,1784 @@
+[
+  {
+    "brandId": "brand-01",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-02",
+    "brandSlug": "muguangjiasu",
+    "brandName": "暮光加速",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-03",
+    "brandSlug": "feimaoyun",
+    "brandName": "飞猫云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandName": "微风网络",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-05",
+    "brandSlug": "dalaoyun",
+    "brandName": "大佬云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-06",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-07",
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-10",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-11",
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-12",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-13",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-14",
+    "brandSlug": "wuyoulianjie",
+    "brandName": "无忧链接",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-08-09"
+  },
+  {
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandName": "灵猫网络",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-18",
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-19",
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-20",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-21",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-22",
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-23",
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-24",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Claude",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Gemini",
+        "status": "Partial",
+        "note": "资料记载视节点与地区而定"
+      },
+      {
+        "service": "Netflix",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Disney+",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "YouTube",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "TikTok",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      },
+      {
+        "service": "Spotify",
+        "status": "Vendor Data",
+        "note": "档案文字记载支持（非本站独立机器实测）"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-25",
+    "brandSlug": "shandianshu",
+    "brandName": "闪电鼠",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-26",
+    "brandSlug": "yunjiexian",
+    "brandName": "云界线",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-27",
+    "brandSlug": "liulianyun",
+    "brandName": "榴莲云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-28",
+    "brandSlug": "shenxingjiasu",
+    "brandName": "神行加速",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-29",
+    "brandSlug": "huanqiuti",
+    "brandName": "环球梯",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-30",
+    "brandSlug": "tiziyun",
+    "brandName": "梯子云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Not Tested",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-12-02"
+  },
+  {
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-08-09"
+  },
+  {
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-08-09"
+  },
+  {
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "services": [
+      {
+        "service": "ChatGPT",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Claude",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Gemini",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Netflix",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Disney+",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "YouTube",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "HBO Max",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "TikTok",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      },
+      {
+        "service": "Spotify",
+        "status": "Historical",
+        "note": "未提供逐项测试数据"
+      }
+    ],
+    "source": "推广机场品牌清单.txt",
+    "recordedAt": "2026-08-09"
+  }
+]

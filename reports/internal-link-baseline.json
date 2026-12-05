@@ -1,0 +1,530 @@
+{
+  "capturedAt": "2026-12-05T06:32:25.487Z",
+  "totalNon404Pages": 67,
+  "totalEdgeCount": 3838,
+  "brokenInternalLinksCount": 4,
+  "nonCanonicalLinksCount": 0,
+  "invalidFragmentLinksCount": 0,
+  "missingAffiliateRelCount": 0,
+  "orphanPagesCount": 3,
+  "unreachablePagesCount": 3,
+  "bodyOrphanPagesCount": 6,
+  "medianDepth": 2,
+  "p90Depth": 2,
+  "duplicateTitlesCount": 0,
+  "duplicateH1sCount": 0,
+  "brokenInternalLinks": [
+    {
+      "srcUrl": "/reports/build-and-acceptance-report",
+      "rawHref": "/reports/",
+      "resolved": "/reports/",
+      "placement": "breadcrumb",
+      "anchorText": "工程报告"
+    },
+    {
+      "srcUrl": "/reports/data-audit-and-diff",
+      "rawHref": "/reports/",
+      "resolved": "/reports/",
+      "placement": "breadcrumb",
+      "anchorText": "工程报告"
+    },
+    {
+      "srcUrl": "/reports/qa-report",
+      "rawHref": "/reports/",
+      "resolved": "/reports/",
+      "placement": "breadcrumb",
+      "anchorText": "工程报告"
+    },
+    {
+      "srcUrl": "/reports/seo-audit-report",
+      "rawHref": "/reports/",
+      "resolved": "/reports/",
+      "placement": "breadcrumb",
+      "anchorText": "工程报告"
+    }
+  ],
+  "unreachablePages": [
+    "/reports/build-and-acceptance-report",
+    "/reports/qa-report",
+    "/reports/seo-audit-report"
+  ],
+  "bodyOrphanPages": [
+    "/guides/",
+    "/reports/build-and-acceptance-report",
+    "/reports/qa-report",
+    "/reports/seo-audit-report",
+    "/reviews/",
+    "/search/"
+  ],
+  "pages": {
+    "/": {
+      "effectiveHan": 0,
+      "rawHan": 0,
+      "inbound": 66,
+      "bodyInbound": 0,
+      "depth": 0
+    },
+    "/ai/": {
+      "effectiveHan": 464,
+      "rawHan": 464,
+      "inbound": 66,
+      "bodyInbound": 2,
+      "depth": 1
+    },
+    "/brands/": {
+      "effectiveHan": 10289,
+      "rawHan": 10289,
+      "inbound": 66,
+      "bodyInbound": 7,
+      "depth": 1
+    },
+    "/brands/dalaoyun/": {
+      "effectiveHan": 569,
+      "rawHan": 569,
+      "inbound": 16,
+      "bodyInbound": 16,
+      "depth": 2
+    },
+    "/brands/edgenova/": {
+      "effectiveHan": 618,
+      "rawHan": 618,
+      "inbound": 2,
+      "bodyInbound": 2,
+      "depth": 2
+    },
+    "/brands/ermaoyun/": {
+      "effectiveHan": 510,
+      "rawHan": 510,
+      "inbound": 6,
+      "bodyInbound": 6,
+      "depth": 2
+    },
+    "/brands/feimaoyun/": {
+      "effectiveHan": 540,
+      "rawHan": 540,
+      "inbound": 39,
+      "bodyInbound": 39,
+      "depth": 2
+    },
+    "/brands/firefly/": {
+      "effectiveHan": 614,
+      "rawHan": 614,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/brands/guangnianti/": {
+      "effectiveHan": 584,
+      "rawHan": 584,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/brands/guangsuyun/": {
+      "effectiveHan": 761,
+      "rawHan": 761,
+      "inbound": 51,
+      "bodyInbound": 51,
+      "depth": 2
+    },
+    "/brands/huanqiuti/": {
+      "effectiveHan": 532,
+      "rawHan": 532,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/jilianyun/": {
+      "effectiveHan": 573,
+      "rawHan": 573,
+      "inbound": 13,
+      "bodyInbound": 13,
+      "depth": 2
+    },
+    "/brands/kexinyun/": {
+      "effectiveHan": 590,
+      "rawHan": 590,
+      "inbound": 2,
+      "bodyInbound": 2,
+      "depth": 2
+    },
+    "/brands/kuaili/": {
+      "effectiveHan": 598,
+      "rawHan": 598,
+      "inbound": 16,
+      "bodyInbound": 16,
+      "depth": 2
+    },
+    "/brands/langwang/": {
+      "effectiveHan": 669,
+      "rawHan": 669,
+      "inbound": 2,
+      "bodyInbound": 2,
+      "depth": 2
+    },
+    "/brands/lingdongyun/": {
+      "effectiveHan": 765,
+      "rawHan": 765,
+      "inbound": 2,
+      "bodyInbound": 2,
+      "depth": 2
+    },
+    "/brands/lingmaowangluo/": {
+      "effectiveHan": 623,
+      "rawHan": 623,
+      "inbound": 5,
+      "bodyInbound": 5,
+      "depth": 2
+    },
+    "/brands/liulianyun/": {
+      "effectiveHan": 555,
+      "rawHan": 555,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/muguangjiasu/": {
+      "effectiveHan": 489,
+      "rawHan": 489,
+      "inbound": 40,
+      "bodyInbound": 40,
+      "depth": 2
+    },
+    "/brands/quanqiuyun/": {
+      "effectiveHan": 554,
+      "rawHan": 554,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/brands/shandianshu/": {
+      "effectiveHan": 537,
+      "rawHan": 537,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/shanyue/": {
+      "effectiveHan": 541,
+      "rawHan": 541,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/brands/shenxingjiasu/": {
+      "effectiveHan": 538,
+      "rawHan": 538,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/sogoyun/": {
+      "effectiveHan": 565,
+      "rawHan": 565,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/brands/sujie/": {
+      "effectiveHan": 642,
+      "rawHan": 642,
+      "inbound": 14,
+      "bodyInbound": 14,
+      "depth": 2
+    },
+    "/brands/tiziyun/": {
+      "effectiveHan": 568,
+      "rawHan": 568,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/u1s1/": {
+      "effectiveHan": 543,
+      "rawHan": 543,
+      "inbound": 7,
+      "bodyInbound": 7,
+      "depth": 2
+    },
+    "/brands/weifengwangluo/": {
+      "effectiveHan": 561,
+      "rawHan": 561,
+      "inbound": 38,
+      "bodyInbound": 38,
+      "depth": 2
+    },
+    "/brands/weituyun/": {
+      "effectiveHan": 506,
+      "rawHan": 506,
+      "inbound": 7,
+      "bodyInbound": 7,
+      "depth": 2
+    },
+    "/brands/wuyoulianjie/": {
+      "effectiveHan": 544,
+      "rawHan": 544,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/brands/xiaoming-cloud/": {
+      "effectiveHan": 548,
+      "rawHan": 548,
+      "inbound": 14,
+      "bodyInbound": 14,
+      "depth": 2
+    },
+    "/brands/xingdaomeng/": {
+      "effectiveHan": 525,
+      "rawHan": 525,
+      "inbound": 6,
+      "bodyInbound": 6,
+      "depth": 2
+    },
+    "/brands/yifanyun/": {
+      "effectiveHan": 498,
+      "rawHan": 498,
+      "inbound": 5,
+      "bodyInbound": 5,
+      "depth": 2
+    },
+    "/brands/yinxingren/": {
+      "effectiveHan": 627,
+      "rawHan": 627,
+      "inbound": 6,
+      "bodyInbound": 6,
+      "depth": 2
+    },
+    "/brands/yunjiexian/": {
+      "effectiveHan": 546,
+      "rawHan": 546,
+      "inbound": 1,
+      "bodyInbound": 1,
+      "depth": 2
+    },
+    "/brands/yuzhouyun/": {
+      "effectiveHan": 752,
+      "rawHan": 752,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/clients/": {
+      "effectiveHan": 396,
+      "rawHan": 396,
+      "inbound": 66,
+      "bodyInbound": 51,
+      "depth": 1
+    },
+    "/clients/clash-verge-rev/": {
+      "effectiveHan": 513,
+      "rawHan": 513,
+      "inbound": 5,
+      "bodyInbound": 5,
+      "depth": 2
+    },
+    "/clients/flclash/": {
+      "effectiveHan": 511,
+      "rawHan": 511,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/clients/hiddify/": {
+      "effectiveHan": 525,
+      "rawHan": 525,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/clients/karing/": {
+      "effectiveHan": 511,
+      "rawHan": 511,
+      "inbound": 4,
+      "bodyInbound": 4,
+      "depth": 2
+    },
+    "/clients/openclash/": {
+      "effectiveHan": 553,
+      "rawHan": 553,
+      "inbound": 5,
+      "bodyInbound": 5,
+      "depth": 2
+    },
+    "/clients/shadowrocket/": {
+      "effectiveHan": 578,
+      "rawHan": 578,
+      "inbound": 5,
+      "bodyInbound": 5,
+      "depth": 2
+    },
+    "/clients/sing-box/": {
+      "effectiveHan": 529,
+      "rawHan": 529,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/clients/stash/": {
+      "effectiveHan": 537,
+      "rawHan": 537,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/clients/v2rayn/": {
+      "effectiveHan": 524,
+      "rawHan": 524,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/clients/v2rayng/": {
+      "effectiveHan": 522,
+      "rawHan": 522,
+      "inbound": 3,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/compare/": {
+      "effectiveHan": 268,
+      "rawHan": 268,
+      "inbound": 66,
+      "bodyInbound": 43,
+      "depth": 1
+    },
+    "/compare/gsy-vs-muguang/": {
+      "effectiveHan": 10711,
+      "rawHan": 10711,
+      "inbound": 2,
+      "bodyInbound": 2,
+      "depth": 2
+    },
+    "/guides/": {
+      "effectiveHan": 269,
+      "rawHan": 269,
+      "inbound": 66,
+      "bodyInbound": 0,
+      "depth": 1
+    },
+    "/guides/beginner-buying-guide/": {
+      "effectiveHan": 10156,
+      "rawHan": 10156,
+      "inbound": 4,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/guides/subscription-setup/": {
+      "effectiveHan": 357,
+      "rawHan": 357,
+      "inbound": 15,
+      "bodyInbound": 15,
+      "depth": 2
+    },
+    "/network/": {
+      "effectiveHan": 120,
+      "rawHan": 120,
+      "inbound": 66,
+      "bodyInbound": 14,
+      "depth": 1
+    },
+    "/pricing/": {
+      "effectiveHan": 10716,
+      "rawHan": 10716,
+      "inbound": 66,
+      "bodyInbound": 41,
+      "depth": 1
+    },
+    "/recommend/": {
+      "effectiveHan": 10932,
+      "rawHan": 10932,
+      "inbound": 66,
+      "bodyInbound": 6,
+      "depth": 1
+    },
+    "/reports/build-and-acceptance-report": {
+      "effectiveHan": 275,
+      "rawHan": 275,
+      "inbound": 0,
+      "bodyInbound": 0,
+      "depth": null
+    },
+    "/reports/data-audit-and-diff": {
+      "effectiveHan": 942,
+      "rawHan": 942,
+      "inbound": 66,
+      "bodyInbound": 2,
+      "depth": 1
+    },
+    "/reports/qa-report": {
+      "effectiveHan": 167,
+      "rawHan": 167,
+      "inbound": 0,
+      "bodyInbound": 0,
+      "depth": null
+    },
+    "/reports/seo-audit-report": {
+      "effectiveHan": 60,
+      "rawHan": 60,
+      "inbound": 0,
+      "bodyInbound": 0,
+      "depth": null
+    },
+    "/reviews/": {
+      "effectiveHan": 270,
+      "rawHan": 270,
+      "inbound": 66,
+      "bodyInbound": 0,
+      "depth": 1
+    },
+    "/reviews/gsy-99-vs-147/": {
+      "effectiveHan": 11881,
+      "rawHan": 11881,
+      "inbound": 5,
+      "bodyInbound": 3,
+      "depth": 2
+    },
+    "/reviews/guangsuyun-deep-review/": {
+      "effectiveHan": 10022,
+      "rawHan": 10022,
+      "inbound": 66,
+      "bodyInbound": 7,
+      "depth": 1
+    },
+    "/reviews/speedtest-batch-2026-08-11/": {
+      "effectiveHan": 287,
+      "rawHan": 287,
+      "inbound": 66,
+      "bodyInbound": 22,
+      "depth": 1
+    },
+    "/risk/": {
+      "effectiveHan": 343,
+      "rawHan": 343,
+      "inbound": 66,
+      "bodyInbound": 37,
+      "depth": 1
+    },
+    "/search/": {
+      "effectiveHan": 41,
+      "rawHan": 41,
+      "inbound": 66,
+      "bodyInbound": 0,
+      "depth": 1
+    },
+    "/tools/": {
+      "effectiveHan": 71,
+      "rawHan": 71,
+      "inbound": 66,
+      "bodyInbound": 6,
+      "depth": 1
+    },
+    "/troubleshooting/": {
+      "effectiveHan": 528,
+      "rawHan": 528,
+      "inbound": 66,
+      "bodyInbound": 14,
+      "depth": 1
+    }
+  }
+}

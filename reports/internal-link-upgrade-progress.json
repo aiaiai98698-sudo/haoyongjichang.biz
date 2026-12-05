@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.0",
+  "project": "GOOD AIRPORT V2.0 (haoyongjichang.biz)",
+  "phase": "Phase 4 — Full-Site Internal Linking, Keyword Cannibalization Governance & Content Protection (V5.0)",
+  "updatedAt": "2026-12-05T14:36:00+08:00",
+  "environmentScope": {
+    "sourceModified": true,
+    "localBuildPassed": true,
+    "browserVerified": true,
+    "productionDeployed": false,
+    "searchEngineSubmitted": false
+  },
+  "baselinePath": "reports/internal-link-baseline.json",
+  "auditCommand": "npm run audit:links",
+  "beforeVsAfter": {
+    "totalNon404Pages": { "before": 67, "after": 68 },
+    "totalLinkEdges": { "before": 3838, "after": 4305 },
+    "brokenInternalLinks": { "before": 4, "after": 0 },
+    "nonCanonicalInternalLinks": { "before": 0, "after": 0 },
+    "invalidFragmentLinks": { "before": 0, "after": 0 },
+    "orphanPages": { "before": 3, "after": 0 },
+    "unreachablePagesBFS": { "before": 3, "after": 0 },
+    "bodyOnlyZeroInboundPages": { "before": 6, "after": 0 },
+    "clickDepthMedian": { "before": 2, "after": 2 },
+    "clickDepthP90": { "before": 2, "after": 2 },
+    "missingAffiliateRel": { "before": 0, "after": 0 },
+    "protected10kPagesCount": 7,
+    "protected10kRegressions": 0
+  },
+  "tasks": [
+    {
+      "taskId": "link-01",
+      "priority": "S",
+      "title": "建立联合正文+内链审计工具并锁定全站升级前基线",
+      "files": ["scripts/audit-site-content-links.mjs", "package.json", "reports/internal-link-baseline.json"],
+      "status": "verified",
+      "check": "7/7 --self-test passed; --strict exit 0"
+    },
+    {
+      "taskId": "link-02",
+      "priority": "S",
+      "title": "修复 /reports/ 4 条面包屑 404 断链与 3 个不可达孤立报告页",
+      "files": ["docs/reports/index.md", "docs/.vitepress/config.mts"],
+      "status": "verified",
+      "check": "noindex, follow preserved; excluded from sitemap.xml (63 URLs); HTTP 200 in browser"
+    },
+    {
+      "taskId": "link-03",
+      "priority": "A",
+      "title": "构建确定性实体与多级专题关系图谱管道",
+      "files": ["scripts/build-relations.mjs", "scripts/build-all.mjs", "docs/data/site_relations.json", "reports/topic-entity-relations.json"],
+      "status": "verified",
+      "check": "61 canonical content/entity routes mapped without self-links or broken planned targets"
+    },
+    {
+      "taskId": "link-04",
+      "priority": "A",
+      "title": "实现 SSR 原生渲染 <RelatedArticles /> 组件与枢纽正文回链补齐",
+      "files": ["docs/.vitepress/theme/components/RelatedArticles.vue", "docs/.vitepress/theme/Layout.vue", "docs/.vitepress/theme/style.css", "docs/tools/index.md"],
+      "status": "verified",
+      "check": "Rendered cleanly on /compare/gsy-vs-muguang/ & /brands/guangsuyun/; hidden on /, /search/, /reports/; 0 overlap & 0 mobile overflow"
+    }
+  ],
+  "historicalContentBacklogSeparated": {
+    "level1PillarPending": 7,
+    "level2SecondaryPending": 12,
+    "level3TertiaryPlanned": 12
+  }
+}

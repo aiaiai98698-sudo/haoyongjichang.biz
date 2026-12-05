@@ -1,0 +1,1410 @@
+{
+  "auditedAt": "2026-12-05T07:52:49.164Z",
+  "minHanChars": 10000,
+  "countMethod": "HTML <div data-topic-content> -> strip script/style/table/pre/code/button/svg/nav/header/footer/h1-h6/.ga-observatory/.ga-card -> deduplicate <p>/<li>/<blockquote> -> Unicode Script=Han",
+  "totalTargets": 14,
+  "passedCount": 14,
+  "results": [
+    {
+      "id": "sec-01",
+      "url": "/reviews/guangsuyun-deep-review/",
+      "parent": "/reviews/",
+      "priority": "S",
+      "title": "光速云深度评测",
+      "keyword": "光速云深度评测",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10022,
+      "effectiveHan": 10022,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/guangsuyun-deep-review/index.html",
+      "sections": [
+        {
+          "heading": "导语与核心结论",
+          "rawHan": 279,
+          "effectiveHan": 279
+        },
+        {
+          "heading": "一、四重原始数据交叉核验边界与评测口径说明",
+          "rawHan": 709,
+          "effectiveHan": 709
+        },
+        {
+          "heading": "二、2020 年运营背景、支付体系与账号安全特征",
+          "rawHan": 606,
+          "effectiveHan": 606
+        },
+        {
+          "heading": "三、七档套餐微观单价、多周期折扣边界与消费曲线分析",
+          "rawHan": 794,
+          "effectiveHan": 794
+        },
+        {
+          "heading": "四、轻量版（¥99/年）vs 极速版（¥25/月）vs 致敬斯诺克147（¥147一次性）专项抉择",
+          "rawHan": 908,
+          "effectiveHan": 908
+        },
+        {
+          "heading": "五、节点地区分布与 Gomami / DMIT / NEBURST 上游线路声明解读",
+          "rawHan": 713,
+          "effectiveHan": 713
+        },
+        {
+          "heading": "六、2026-08-11 截图、2026-08-19 五图档案与 2026-10-19 非晚高峰文字表交叉对照",
+          "rawHan": 820,
+          "effectiveHan": 820
+        },
+        {
+          "heading": "七、AI 生产力（ChatGPT / Gemini 视节点而定 vs Claude）与流媒体实战分流策略",
+          "rawHan": 569,
+          "effectiveHan": 569
+        },
+        {
+          "heading": "八、自研客户端 vs Clash Verge Rev / Shadowrocket / OpenClash 双轨实操",
+          "rawHan": 617,
+          "effectiveHan": 617
+        },
+        {
+          "heading": "九、同价位竞品一对一深度对照（光速云 vs 5 家重点商业推荐品牌）",
+          "rawHan": 969,
+          "effectiveHan": 969
+        },
+        {
+          "heading": "十、定制版（¥680/月 500GB）跨境电商与 TikTok 直播前置沟通清单",
+          "rawHan": 470,
+          "effectiveHan": 470
+        },
+        {
+          "heading": "十一、适合人群、不适合人群、限制条件与首月验证五步法",
+          "rawHan": 691,
+          "effectiveHan": 691
+        },
+        {
+          "heading": "十二、光速云深度问答与下级三级专题延伸入口",
+          "rawHan": 461,
+          "effectiveHan": 461
+        },
+        {
+          "heading": "十三、三大运营商（电信 / 联通 / 移动 / 校园网）适配观察与节点切换实战",
+          "rawHan": 675,
+          "effectiveHan": 675
+        },
+        {
+          "heading": "十四、光速云“主备双保险配置范式”与长周期续费决策树",
+          "rawHan": 741,
+          "effectiveHan": 741
+        }
+      ]
+    },
+    {
+      "id": "sec-02",
+      "url": "/guides/beginner-buying-guide/",
+      "parent": "/guides/",
+      "priority": "S",
+      "title": "新手选购与防踩坑指南",
+      "keyword": "新手购买机场指南",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10156,
+      "effectiveHan": 10156,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/beginner-buying-guide/index.html",
+      "sections": [
+        {
+          "heading": "导语与核心结论",
+          "rawHan": 263,
+          "effectiveHan": 263
+        },
+        {
+          "heading": "一、第一次买机场到底在买什么：机场订阅、传统商业 VPN 与自建 VPS 的本质区别",
+          "rawHan": 783,
+          "effectiveHan": 783
+        },
+        {
+          "heading": "二、下单前先盘点自己的四项硬约束：设备清单、真实月流量、本地宽带与核心用途",
+          "rawHan": 962,
+          "effectiveHan": 962
+        },
+        {
+          "heading": "三、看懂价格话术背后的四类算术陷阱：折算月均、年总量、一次性包与倍率扣费",
+          "rawHan": 869,
+          "effectiveHan": 869
+        },
+        {
+          "heading": "四、客户端先行原则：纯专属端（登录即用）与第三方订阅生态的不可逆差异",
+          "rawHan": 740,
+          "effectiveHan": 740
+        },
+        {
+          "heading": "五、技术名词去魅指南：小白如何不被 IEPL / IPLC / 原生 IP 营销词误导",
+          "rawHan": 854,
+          "effectiveHan": 854
+        },
+        {
+          "heading": "六、新手首次下单的三档安全预算路线：月付试错、百元年付轻包与备用一次性流量",
+          "rawHan": 747,
+          "effectiveHan": 747
+        },
+        {
+          "heading": "七、注册安全、支付渠道选择与订阅链接隐私保护五条底线",
+          "rawHan": 809,
+          "effectiveHan": 809
+        },
+        {
+          "heading": "八、买完后的首周七天自我实测手册：什么时候测、怎么测、测什么指标才有效",
+          "rawHan": 748,
+          "effectiveHan": 748
+        },
+        {
+          "heading": "九、遇到节点超时、AI 报错与晚高峰卡顿时的冷静诊断与止损线",
+          "rawHan": 701,
+          "effectiveHan": 701
+        },
+        {
+          "heading": "十、什么时候该从月付升级长周期，什么时候必须配置第二家备用机场",
+          "rawHan": 716,
+          "effectiveHan": 716
+        },
+        {
+          "heading": "十一、结合本站 33 家数据库与 6 大决策工具的新手实操演练",
+          "rawHan": 536,
+          "effectiveHan": 536
+        },
+        {
+          "heading": "十二、新手购前高频追问深度解答与下一步学习路径",
+          "rawHan": 618,
+          "effectiveHan": 618
+        },
+        {
+          "heading": "十三、校园网、公司内网与多成员家庭共享场景的新手特殊注意",
+          "rawHan": 810,
+          "effectiveHan": 810
+        }
+      ]
+    },
+    {
+      "id": "sec-03",
+      "url": "/reviews/speedtest-batch-2026-08-11/",
+      "parent": "/reviews/",
+      "priority": "S",
+      "title": "2026-08-11 16家测速批次报告",
+      "keyword": "机场测速报告2026",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10640,
+      "effectiveHan": 10640,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/reviews/speedtest-batch-2026-08-11/index.html",
+      "sections": [
+        {
+          "heading": "一、为什么一份严格的测速批次报告首先必须先声明“不能用来做什么”",
+          "rawHan": 522,
+          "effectiveHan": 522
+        },
+        {
+          "heading": "二、6 项共同方法局限（源自 speedtest-manifest.json 底层审计）",
+          "rawHan": 1333,
+          "effectiveHan": 1333
+        },
+        {
+          "heading": "三、2026-08-11 时间线全样本分时段拆解（凌晨、午间与晚高峰矩阵）",
+          "rawHan": 890,
+          "effectiveHan": 890
+        },
+        {
+          "heading": "四、为何 MAI-TEST-BOT 与 miaosu 两条测试线不可混为一谈",
+          "rawHan": 720,
+          "effectiveHan": 720
+        },
+        {
+          "heading": "五、特殊审核事项详解：可信云日期推断与微风/无忧链接补充资产说明",
+          "rawHan": 831,
+          "effectiveHan": 831
+        },
+        {
+          "heading": "六、商业展示位与测速截图库覆盖现状的交叉对比（未纳入本批次的重点品牌提示）",
+          "rawHan": 537,
+          "effectiveHan": 537
+        },
+        {
+          "heading": "七、普通用户如何正确看懂单张测速长图中的 4 个核心信号",
+          "rawHan": 944,
+          "effectiveHan": 944
+        },
+        {
+          "heading": "八、与 2026-10-19 文字测速、2026-08-19 图集及后续测试计划的衔接",
+          "rawHan": 484,
+          "effectiveHan": 484
+        },
+        {
+          "heading": "九、如何把这份测速截图批次档案真正用于实际购前筛选（三步实操法）",
+          "rawHan": 969,
+          "effectiveHan": 969
+        },
+        {
+          "heading": "十、16 家与补充资产背后的品牌类型分布深度审计",
+          "rawHan": 914,
+          "effectiveHan": 914
+        },
+        {
+          "heading": "十一、数据缺失风险自查：关于 16 家测速图缺失平均速度与历史丢包曲线的原因解释",
+          "rawHan": 766,
+          "effectiveHan": 766
+        },
+        {
+          "heading": "十二、关联评测集群导览与延伸交叉验证建议",
+          "rawHan": 496,
+          "effectiveHan": 496
+        },
+        {
+          "heading": "十三、单家自测复现方法建议：如果用户自己想验证某家机场到底稳不稳该怎么做",
+          "rawHan": 670,
+          "effectiveHan": 670
+        },
+        {
+          "heading": "十四、关于测速截图审计透明度的常见消费者疑问统一答复",
+          "rawHan": 564,
+          "effectiveHan": 564
+        }
+      ]
+    },
+    {
+      "id": "sec-04",
+      "url": "/guides/subscription-setup/",
+      "parent": "/guides/",
+      "priority": "A",
+      "title": "订阅导入与客户端配置指南",
+      "keyword": "机场订阅导入教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 11840,
+      "effectiveHan": 11840,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/guides/subscription-setup/index.html",
+      "sections": [
+        {
+          "heading": "一、导入前的第一原则：分清专属客户端机场与开放订阅机场",
+          "rawHan": 776,
+          "effectiveHan": 776
+        },
+        {
+          "heading": "二、全面认识订阅格式：Clash YAML、通用 Base64 与 sing-box JSON 差异",
+          "rawHan": 923,
+          "effectiveHan": 923
+        },
+        {
+          "heading": "三、正版官方源核对与各操作系统安装防踩坑守则",
+          "rawHan": 1249,
+          "effectiveHan": 1249
+        },
+        {
+          "heading": "四、通用配置四步法标准流程：从复制订阅到首次联网检验",
+          "rawHan": 1197,
+          "effectiveHan": 1197
+        },
+        {
+          "heading": "五、分平台精细化操作指南：Windows / macOS / Android / iOS / OpenWrt",
+          "rawHan": 2059,
+          "effectiveHan": 2059
+        },
+        {
+          "heading": "六、常见“翻车”场景：为什么机场面板能打开，第三方客户端却刷不出订阅？",
+          "rawHan": 1258,
+          "effectiveHan": 1258
+        },
+        {
+          "heading": "七、分流模式的底层逻辑：Global、Rule 与 Direct 该如何抉择？",
+          "rawHan": 983,
+          "effectiveHan": 983
+        },
+        {
+          "heading": "八、面向 AI 与流媒体的高阶策略组调教（分流核心技巧）",
+          "rawHan": 1079,
+          "effectiveHan": 1079
+        },
+        {
+          "heading": "九、订阅 Token 安全保护与防泄露清单",
+          "rawHan": 1180,
+          "effectiveHan": 1180
+        },
+        {
+          "heading": "十、配置成功后的首周实测检查与故障分流排障总表",
+          "rawHan": 1136,
+          "effectiveHan": 1136
+        }
+      ]
+    },
+    {
+      "id": "sec-05",
+      "url": "/clients/clash-verge-rev/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "Clash Verge Rev 专题指南",
+      "keyword": "Clash Verge Rev下载与使用教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10642,
+      "effectiveHan": 10642,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/clash-verge-rev/index.html",
+      "sections": [
+        {
+          "heading": "一、Clash Verge Rev 的技术定位：为什么它彻底接替了 Clash for Windows",
+          "rawHan": 462,
+          "effectiveHan": 462
+        },
+        {
+          "heading": "二、正版 GitHub 官方源辨别与三大桌面系统架构下载精核指南",
+          "rawHan": 731,
+          "effectiveHan": 731
+        },
+        {
+          "heading": "三、从零导入 Clash YAML 订阅与策略组、测速功能全流程实战",
+          "rawHan": 826,
+          "effectiveHan": 826
+        },
+        {
+          "heading": "四、服务模式（Service Mode）与 TUN 虚拟网卡深度配置精要",
+          "rawHan": 607,
+          "effectiveHan": 607
+        },
+        {
+          "heading": "五、告别复制粘贴烦恼：用 Merge 与 JavaScript 覆写脚本（Override）实现自动化 AI 分流与去广告",
+          "rawHan": 653,
+          "effectiveHan": 653
+        },
+        {
+          "heading": "六、DNS 解析、Fake-IP 与局部端口共存调优实战",
+          "rawHan": 509,
+          "effectiveHan": 509
+        },
+        {
+          "heading": "七、系统托盘高频报错日志定位与迁移替代参考方案",
+          "rawHan": 472,
+          "effectiveHan": 472
+        },
+        {
+          "heading": "八、内核分支切换实战：Mihomo 正式版与 Mihomo Alpha 版怎么选才不出故障",
+          "rawHan": 389,
+          "effectiveHan": 389
+        },
+        {
+          "heading": "九、代理组（Proxy Groups）四种策略逻辑精讲：手动、自动测速、故障转移与负载均衡",
+          "rawHan": 771,
+          "effectiveHan": 771
+        },
+        {
+          "heading": "十、连接日志（Connections）与实时规则（Rules）面板实战审计技巧",
+          "rawHan": 493,
+          "effectiveHan": 493
+        },
+        {
+          "heading": "十一、WebDAV 云端配置备份与跨多台主机迁移规范（绝对严禁明文泄露 Token）",
+          "rawHan": 503,
+          "effectiveHan": 503
+        },
+        {
+          "heading": "十二、Clash Verge Rev 针对不同机场套餐生态的精细适配实操建议",
+          "rawHan": 506,
+          "effectiveHan": 506
+        },
+        {
+          "heading": "十三、桌面端高频疑难与深度调优十问快答（从内存管理到局域网共存）",
+          "rawHan": 444,
+          "effectiveHan": 444
+        },
+        {
+          "heading": "十四、全局快捷键、热重载配置与多版本平滑升级防失联技巧",
+          "rawHan": 387,
+          "effectiveHan": 387
+        },
+        {
+          "heading": "十五、桌面环境与双网卡、无线热点共享下的局域网高级玩法",
+          "rawHan": 511,
+          "effectiveHan": 511
+        },
+        {
+          "heading": "十六、Clash Verge Rev 日常运行与安全审计总结对照表",
+          "rawHan": 238,
+          "effectiveHan": 238
+        },
+        {
+          "heading": "十七、核心配置字段级进阶解读：理解配置文件内部的 Rule-Providers、GeoIP-Mode 与自定义流量统计",
+          "rawHan": 893,
+          "effectiveHan": 893
+        },
+        {
+          "heading": "十八、从旧版软件迁移上岸与多机场日常巡检防踩坑清单",
+          "rawHan": 250,
+          "effectiveHan": 250
+        },
+        {
+          "heading": "十九、桌面多用户账户、代理链 Relay 与特定进程微调边界补充说明",
+          "rawHan": 382,
+          "effectiveHan": 382
+        },
+        {
+          "heading": "二十、Clash Verge Rev 定期故障自测与购前预算联动建议",
+          "rawHan": 615,
+          "effectiveHan": 615
+        }
+      ]
+    },
+    {
+      "id": "sec-06",
+      "url": "/clients/shadowrocket/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "Shadowrocket 小火箭专题指南",
+      "keyword": "Shadowrocket小火箭使用教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10611,
+      "effectiveHan": 10611,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/shadowrocket/index.html",
+      "sections": [
+        {
+          "heading": "一、Shadowrocket（小火箭）的地位解析：为什么苹果生态依然以它为核心",
+          "rawHan": 439,
+          "effectiveHan": 439
+        },
+        {
+          "heading": "二、海区 Apple ID 安全购入铁律：严防共享账号“锁机勒索”陷阱",
+          "rawHan": 781,
+          "effectiveHan": 781
+        },
+        {
+          "heading": "三、订阅导入、多格式兼容与全局路由（Global Routing）防踩坑设置",
+          "rawHan": 720,
+          "effectiveHan": 720
+        },
+        {
+          "heading": "四、联通性测速与服务器列表分组折叠：看清“真延迟 TCP vs URL 测试”",
+          "rawHan": 539,
+          "effectiveHan": 539
+        },
+        {
+          "heading": "五、ChatGPT / Claude / Netflix 专属分流规则与模块插件（Module）用法进阶",
+          "rawHan": 665,
+          "effectiveHan": 665
+        },
+        {
+          "heading": "六、小火箭“按需连接（On Demand）”神级功能与省电防漏实战",
+          "rawHan": 479,
+          "effectiveHan": 479
+        },
+        {
+          "heading": "七、Apple Silicon Mac 上运行 Shadowrocket 与 Stash / Hiddify 替代选择对比",
+          "rawHan": 479,
+          "effectiveHan": 479
+        },
+        {
+          "heading": "八、深度解析 Shadowrocket 常用四项高级设置：DNS 覆写、UDP 转发、代理链与延迟测试参数",
+          "rawHan": 785,
+          "effectiveHan": 785
+        },
+        {
+          "heading": "九、iOS 多机场并发切换策略与“备用不限时一次包”在手机端的省心管理法",
+          "rawHan": 595,
+          "effectiveHan": 595
+        },
+        {
+          "heading": "十、解决 iOS 端独有常见困惑：后台保活、Widget 桌面小组件与系统弹窗冲突",
+          "rawHan": 853,
+          "effectiveHan": 853
+        },
+        {
+          "heading": "十一、Shadowrocket 新老机场选配协同要点与消费止损闭环",
+          "rawHan": 437,
+          "effectiveHan": 437
+        },
+        {
+          "heading": "十二、Shadowrocket 跨设备局域网共享与代理服务器（Proxy Server）实用场景",
+          "rawHan": 478,
+          "effectiveHan": 478
+        },
+        {
+          "heading": "十三、Shadowrocket 高频疑难快速定位词典（按错误症状 10 秒诊断）",
+          "rawHan": 644,
+          "effectiveHan": 644
+        },
+        {
+          "heading": "十四、深入梳理 Shadowrocket 本地自定义规则条目语法（DOMAIN-SUFFIX / IP-CIDR / FINAL）实战解析",
+          "rawHan": 831,
+          "effectiveHan": 831
+        },
+        {
+          "heading": "十五、应对海外软件地区风控（如 TikTok 与美区流媒体）在苹果端的三重环境卫生细节",
+          "rawHan": 625,
+          "effectiveHan": 625
+        },
+        {
+          "heading": "十六、Shadowrocket 配置文件备份、换机安全迁移与“按场景 Scene”智能切换用法",
+          "rawHan": 661,
+          "effectiveHan": 661
+        },
+        {
+          "heading": "十七、面向长期苹果重度用户的流量账务复盘与机场切换衔接规范",
+          "rawHan": 600,
+          "effectiveHan": 600
+        }
+      ]
+    },
+    {
+      "id": "sec-07",
+      "url": "/clients/v2rayn/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "v2rayN 专题指南",
+      "keyword": "v2rayN下载与配置教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10316,
+      "effectiveHan": 10316,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/v2rayn/index.html",
+      "sections": [
+        {
+          "heading": "一、v2rayN 的独特工程架构：为什么它是全能“多内核统一控制台”",
+          "rawHan": 463,
+          "effectiveHan": 463
+        },
+        {
+          "heading": "二、GitHub Release 安装包分类辨析：With-Core vs SelfContained 运行库避坑",
+          "rawHan": 721,
+          "effectiveHan": 721
+        },
+        {
+          "heading": "三、订阅分组设置、真连接测试（Ctrl+R）与单节点导入技巧全解",
+          "rawHan": 683,
+          "effectiveHan": 683
+        },
+        {
+          "heading": "四、深入控制 Core 核心切换逻辑：什么时候该用 Xray、何时切给 sing-box 或 Mihomo",
+          "rawHan": 465,
+          "effectiveHan": 465
+        },
+        {
+          "heading": "五、系统代理、路由规则（Routing）与管理员 TUN 模式全场景接管",
+          "rawHan": 685,
+          "effectiveHan": 685
+        },
+        {
+          "heading": "六、常见异常与跨平台生态衔接：什么时候选 v2rayN、何时配合其它工具",
+          "rawHan": 464,
+          "effectiveHan": 464
+        },
+        {
+          "heading": "七、自定义极简路由规则（Routing Rule）精讲：如何在 v2rayN 里精准锁定 AI 出口与直连白名单",
+          "rawHan": 620,
+          "effectiveHan": 620
+        },
+        {
+          "heading": "八、深度对比 Ctrl+R 真连接延迟、TCPing 与本地客户端端口架构细节",
+          "rawHan": 738,
+          "effectiveHan": 738
+        },
+        {
+          "heading": "九、v2rayN 订阅更新排雷、Fake-IP 选项取舍与本地安全配置备份",
+          "rawHan": 822,
+          "effectiveHan": 822
+        },
+        {
+          "heading": "十、高阶分流与系统代理规则白名单细节：v2rayN 的 Bypass 与全局自定义规则编辑器实战",
+          "rawHan": 499,
+          "effectiveHan": 499
+        },
+        {
+          "heading": "十一、利用 v2rayN 内置“预置分组多选”与负载均衡/备份规则打造多机场防掉线工程",
+          "rawHan": 618,
+          "effectiveHan": 618
+        },
+        {
+          "heading": "十二、v2rayN 故障高频报错与启动核心异常十大排雷实录",
+          "rawHan": 973,
+          "effectiveHan": 973
+        },
+        {
+          "heading": "十三、深入掌握 v2rayN 自定义“核心版本更新”与内建多核心混跑配置策略",
+          "rawHan": 555,
+          "effectiveHan": 555
+        },
+        {
+          "heading": "十四、为重度研发人员打造的“v2rayN 命令行共存、端口自定义与本地分流审计”技巧",
+          "rawHan": 652,
+          "effectiveHan": 652
+        },
+        {
+          "heading": "十五、v2rayN 在企业代理共存、双网卡切换与长期版本保养中的工程规范",
+          "rawHan": 344,
+          "effectiveHan": 344
+        },
+        {
+          "heading": "十六、关于 v2rayN 新旧大版本界面差异（6.x 传统 WinForms vs 7.x 跨平台版）与前置代理进阶玩法提示",
+          "rawHan": 383,
+          "effectiveHan": 383
+        },
+        {
+          "heading": "十七、利用 v2rayN 日志分析、流量实时面板与常见代理协议故障闭环实操",
+          "rawHan": 631,
+          "effectiveHan": 631
+        }
+      ]
+    },
+    {
+      "id": "sec-08",
+      "url": "/clients/v2rayng/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "v2rayNG 专题指南",
+      "keyword": "v2rayNG安卓配置教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10385,
+      "effectiveHan": 10385,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/v2rayng/index.html",
+      "sections": [
+        {
+          "heading": "一、v2rayNG 在安卓与鸿蒙生态的核心地位：极简轻量与 Xray 原厂驱动优势",
+          "rawHan": 325,
+          "effectiveHan": 325
+        },
+        {
+          "heading": "二、GitHub APK 架构辨析（arm64-v8a vs universal）与远离假冒商店包安全红线",
+          "rawHan": 488,
+          "effectiveHan": 488
+        },
+        {
+          "heading": "三、HarmonyOS 鸿蒙系统的真实兼容边界与安装权限授予说明",
+          "rawHan": 405,
+          "effectiveHan": 405
+        },
+        {
+          "heading": "四、Base64 通用订阅导入、一键分组更新与单节点扫描实战步骤",
+          "rawHan": 630,
+          "effectiveHan": 630
+        },
+        {
+          "heading": "五、手机端如何正确配置“绕过局域网及大陆地址”防止国内微信/视频烧光流量",
+          "rawHan": 493,
+          "effectiveHan": 493
+        },
+        {
+          "heading": "六、安卓自定义路由规则应对 AI 工具限区与解决国产系统“息屏杀后台”顽疾",
+          "rawHan": 691,
+          "effectiveHan": 691
+        },
+        {
+          "heading": "七、分片（Fragment）、Mux 多路复用与极端弱网环境疑难排查详解",
+          "rawHan": 554,
+          "effectiveHan": 554
+        },
+        {
+          "heading": "八、什么时候该坚守 v2rayNG，何时平滑换用 FlClash / Hiddify / Karing？",
+          "rawHan": 496,
+          "effectiveHan": 496
+        },
+        {
+          "heading": "九、v2rayNG 配置文件高级微调、自定义 Geo 资源替换与多订阅分类实战指南",
+          "rawHan": 663,
+          "effectiveHan": 663
+        },
+        {
+          "heading": "十、安卓平板横屏、安卓电视盒（Android TV）与车载系统适配边界解析",
+          "rawHan": 547,
+          "effectiveHan": 547
+        },
+        {
+          "heading": "十一、从实操防坑到选购闭环：安卓 v2rayNG 用户高频 6 问速查",
+          "rawHan": 980,
+          "effectiveHan": 980
+        },
+        {
+          "heading": "十二、v2rayNG 日志读法、Xray 协议参数（SNI / Reality PublicKey / ALPN）字段详解与真伪排查",
+          "rawHan": 607,
+          "effectiveHan": 607
+        },
+        {
+          "heading": "十三、多手机共享热点穿透与局域网代理（Allow LAN）实战限制说明",
+          "rawHan": 533,
+          "effectiveHan": 533
+        },
+        {
+          "heading": "十四、搭配 2026 年主流机场订阅与长期稳态日常保养建议",
+          "rawHan": 403,
+          "effectiveHan": 403
+        },
+        {
+          "heading": "十五、安卓端常见手机品牌（华为 / 小米 / OPPO / vivo）后台保活与安装拦截精确破解清单",
+          "rawHan": 579,
+          "effectiveHan": 579
+        },
+        {
+          "heading": "十六、v2rayNG 与流量消耗精算、AI 防误连以及多卡双待切换下的注意边界",
+          "rawHan": 379,
+          "effectiveHan": 379
+        },
+        {
+          "heading": "十七、安卓版 v2rayNG 进阶配置：本地路由规则备份、QR 二维码安全管理与多核心扩展支持",
+          "rawHan": 653,
+          "effectiveHan": 653
+        },
+        {
+          "heading": "十八、v2rayNG 日常极简使用习惯与购前验证黄金三角守则总结",
+          "rawHan": 226,
+          "effectiveHan": 226
+        },
+        {
+          "heading": "十九、安卓多运营商网络波动下协议选型及本地并发连接调试经验",
+          "rawHan": 432,
+          "effectiveHan": 432
+        },
+        {
+          "heading": "二十、关于安卓手机更换新机、双卡槽数据切换与本地分应用异常的精细收尾",
+          "rawHan": 301,
+          "effectiveHan": 301
+        }
+      ]
+    },
+    {
+      "id": "sec-09",
+      "url": "/clients/sing-box/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "sing-box 官方端专题指南",
+      "keyword": "sing-box配置与官方客户端",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10537,
+      "effectiveHan": 10537,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/sing-box/index.html",
+      "sections": [
+        {
+          "heading": "一、sing-box 到底是什么：新一代通用统一代理内核与官方原生三端矩阵",
+          "rawHan": 405,
+          "effectiveHan": 405
+        },
+        {
+          "heading": "二、SFA / SFI / SFM 与命令行版本全平台官方下载渠道核验",
+          "rawHan": 439,
+          "effectiveHan": 439
+        },
+        {
+          "heading": "三、看懂核心前置壁垒：为什么很多机场的链接无法直接贴进官方版 sing-box",
+          "rawHan": 657,
+          "effectiveHan": 657
+        },
+        {
+          "heading": "四、SFI / SFA / SFM 三大官方图形端“配置文件（Profiles）”导入与权限实操要点",
+          "rawHan": 495,
+          "effectiveHan": 495
+        },
+        {
+          "heading": "五、理解 sing-box 原生 JSON 四大核心架构块与新一代 Rule-Set（.srs）规则体系",
+          "rawHan": 597,
+          "effectiveHan": 597
+        },
+        {
+          "heading": "六、NAS（群晖/威联通/UnRAID）Docker 与 Linux 服务器极简守护部署优势",
+          "rawHan": 608,
+          "effectiveHan": 608
+        },
+        {
+          "heading": "七、配置常见报错诊断：格式版本变更弃用字段与 iOS 50MB 内存红线警示",
+          "rawHan": 612,
+          "effectiveHan": 612
+        },
+        {
+          "heading": "八、官方原版 sing-box vs Hiddify / Karing / Clash Verge Rev 怎么选不后悔",
+          "rawHan": 570,
+          "effectiveHan": 570
+        },
+        {
+          "heading": "九、sing-box 与老牌内核生态（Xray / Mihomo）在规则性能与传输安全上的深度对决",
+          "rawHan": 768,
+          "effectiveHan": 768
+        },
+        {
+          "heading": "十、手把手教你用官方 sing-box check 排查错误与构建安全的本地无泄密转换工作流",
+          "rawHan": 747,
+          "effectiveHan": 747
+        },
+        {
+          "heading": "十一、官方原版 sing-box 客户端日常调优与高频五问实战答疑",
+          "rawHan": 676,
+          "effectiveHan": 676
+        },
+        {
+          "heading": "十二、彻底解剖一份标准 sing-box 现代分流 JSON 配置文件的四段逻辑骨架",
+          "rawHan": 860,
+          "effectiveHan": 860
+        },
+        {
+          "heading": "十三、SFI / SFA / SFM 常见更新周期变化、跨端文件传传输与备用机场隔离思路",
+          "rawHan": 509,
+          "effectiveHan": 509
+        },
+        {
+          "heading": "十四、Linux 无头服务器（Ubuntu/Debian/CentOS）与 OpenWrt 原生部署完整工程实践",
+          "rawHan": 669,
+          "effectiveHan": 669
+        },
+        {
+          "heading": "十五、面向进阶用户的 sing-box 配置文件版本升级迁徙防坑清单",
+          "rawHan": 315,
+          "effectiveHan": 315
+        },
+        {
+          "heading": "十六、在 iOS 与 macOS 官方 SFI / SFM 中启用本地 DNS 规则防污染与自定义分流验证细节",
+          "rawHan": 558,
+          "effectiveHan": 558
+        },
+        {
+          "heading": "十七、官方版 sing-box 买机场配套核查快速清单（避免白下软件却导入报错）",
+          "rawHan": 222,
+          "effectiveHan": 222
+        },
+        {
+          "heading": "十八、全面对比 sing-box 多生态应用衍生版与开发者调试参数速览",
+          "rawHan": 554,
+          "effectiveHan": 554
+        },
+        {
+          "heading": "十九、针对开发者及极客家庭用户的 sing-box 多场景日志定位快速对照词典",
+          "rawHan": 276,
+          "effectiveHan": 276
+        }
+      ]
+    },
+    {
+      "id": "sec-10",
+      "url": "/clients/openclash/",
+      "parent": "/clients/",
+      "priority": "A",
+      "title": "OpenClash 软路由专题指南",
+      "keyword": "OpenClash软路由配置教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10754,
+      "effectiveHan": 10754,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/openclash/index.html",
+      "sections": [
+        {
+          "heading": "一、为什么家庭网关多设备场景需要 OpenClash（及其与桌面端软件的本质不同）",
+          "rawHan": 475,
+          "effectiveHan": 475
+        },
+        {
+          "heading": "二、安装前的四项生死前置核验：固件版本、防火墙 (fw4 vs iptables)、CPU 架构与闪存余量",
+          "rawHan": 815,
+          "effectiveHan": 815
+        },
+        {
+          "heading": "三、主路由直装 vs 旁路由网关（Side Router）拓扑抉择：保住家人不断网的黄金架构",
+          "rawHan": 718,
+          "effectiveHan": 718
+        },
+        {
+          "heading": "四、在 OpenClash 内核安装、订阅添加与“第三方订阅支持验证”完整流程",
+          "rawHan": 903,
+          "effectiveHan": 903
+        },
+        {
+          "heading": "五、深度剖析 OpenClash DNS 防泄露、劫持模式与 dnsmasq 协调逻辑",
+          "rawHan": 613,
+          "effectiveHan": 613
+        },
+        {
+          "heading": "六、Apple TV、Switch / PS5 游戏机与全屋 AI 工具在路由器端的定制策略",
+          "rawHan": 704,
+          "effectiveHan": 704
+        },
+        {
+          "heading": "七、OpenClash 覆写配置文件（开发者模式 / 覆写设置）防同步覆盖与低占用精简技巧",
+          "rawHan": 488,
+          "effectiveHan": 488
+        },
+        {
+          "heading": "八、软路由常见绝境自救：全屋断网回退、与 Nikki / PassWall2 / HomeProxy 抉择",
+          "rawHan": 696,
+          "effectiveHan": 696
+        },
+        {
+          "heading": "九、Docker 容器版与群晖/威联通 NAS 运行 OpenClash 或轻量代理网关实战对比",
+          "rawHan": 577,
+          "effectiveHan": 577
+        },
+        {
+          "heading": "十、OpenClash 常见高阶踩坑排查总录：GeoIP 下载超时、内存溢出与内核不匹配",
+          "rawHan": 1211,
+          "effectiveHan": 1211
+        },
+        {
+          "heading": "十一、OpenClash 软路由日常流量监控、端口防冲突与多机场混合高可用架构",
+          "rawHan": 939,
+          "effectiveHan": 939
+        },
+        {
+          "heading": "十二、OpenClash 高阶自定义策略组与“分端口分设备强制隔离”家居实战技巧",
+          "rawHan": 840,
+          "effectiveHan": 840
+        },
+        {
+          "heading": "十三、OpenClash 面板控制端（Metacubexd vs Yacd）操作习惯与日志排障细则补充",
+          "rawHan": 442,
+          "effectiveHan": 442
+        },
+        {
+          "heading": "十四、关于 OpenClash“防火墙兼容模式（Redir-Host / Fake-IP / TProxy 混合模式）”与低损耗日常维护深度解析",
+          "rawHan": 407,
+          "effectiveHan": 407
+        },
+        {
+          "heading": "十五、多机场价格与订阅边界协同：为何软路由长期挂机更需优选“支持标准订阅 ＋ 全节点一倍率”品牌",
+          "rawHan": 356,
+          "effectiveHan": 356
+        },
+        {
+          "heading": "十六、OpenWrt 核心升级前的零失联回滚清单与家庭全屋设备分权管理建议",
+          "rawHan": 570,
+          "effectiveHan": 570
+        }
+      ]
+    },
+    {
+      "id": "sec-11",
+      "url": "/clients/flclash/",
+      "parent": "/clients/",
+      "priority": "B",
+      "title": "FlClash 跨平台专题指南",
+      "keyword": "FlClash下载与订阅导入",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10554,
+      "effectiveHan": 10554,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/flclash/index.html",
+      "sections": [
+        {
+          "heading": "一、FlClash 的跨平台工程美学：为什么 Flutter + Mihomo 能一统电脑与安卓体验",
+          "rawHan": 457,
+          "effectiveHan": 457
+        },
+        {
+          "heading": "二、GitHub 官方仓库各平台包体精准识别与避坑校验指南",
+          "rawHan": 579,
+          "effectiveHan": 579
+        },
+        {
+          "heading": "三、四步丝滑导入 Clash YAML 订阅与策略组可视化切换教学",
+          "rawHan": 568,
+          "effectiveHan": 568
+        },
+        {
+          "heading": "四、桌面端与安卓手机端特色差异配置精讲：TUN 模式、系统代理与分应用绕过",
+          "rawHan": 564,
+          "effectiveHan": 564
+        },
+        {
+          "heading": "五、FlClash 进阶控制：定时自动更新订阅、GeoData 保鲜与覆盖模板功能应用",
+          "rawHan": 666,
+          "effectiveHan": 666
+        },
+        {
+          "heading": "六、FlClash vs Clash Verge Rev vs v2rayNG / Hiddify 横向抉择建议",
+          "rawHan": 406,
+          "effectiveHan": 406
+        },
+        {
+          "heading": "七、日常高频报错自检与买后合规试用十秒收尾",
+          "rawHan": 269,
+          "effectiveHan": 269
+        },
+        {
+          "heading": "八、深度解析 FlClash 的核心开关：快速切换模式（Quick Toggle）、虚拟网卡与局域网代理共享",
+          "rawHan": 562,
+          "effectiveHan": 562
+        },
+        {
+          "heading": "九、FlClash 进阶路由策略掌控：自定义覆写脚本（Scripts）、域名嗅探与外部资源同步",
+          "rawHan": 601,
+          "effectiveHan": 601
+        },
+        {
+          "heading": "十、FlClash 与手机/电脑双端配套策略及防踩坑十秒自检",
+          "rawHan": 698,
+          "effectiveHan": 698
+        },
+        {
+          "heading": "十一、FlClash 核心设置精细调优指南：Fake-IP vs Redir-Host、DNS 上游与网络接口排查",
+          "rawHan": 527,
+          "effectiveHan": 527
+        },
+        {
+          "heading": "十二、FlClash 在 Android 平板、Linux 桌面端及双机场策略中的延伸实战技巧",
+          "rawHan": 555,
+          "effectiveHan": 555
+        },
+        {
+          "heading": "十三、FlClash 使用终极五问精解：解决升级、白名单、AI 分流与断流疑惑",
+          "rawHan": 581,
+          "effectiveHan": 581
+        },
+        {
+          "heading": "十四、FlClash 与 macOS 系统权限、Windows 便携模式及手机端耗电曲线优化细节",
+          "rawHan": 942,
+          "effectiveHan": 942
+        },
+        {
+          "heading": "十五、从买机场到在 FlClash 落地：避开“伪跨端”与高倍暗坑的实操提醒",
+          "rawHan": 202,
+          "effectiveHan": 202
+        },
+        {
+          "heading": "十六、FlClash 深度体验：脚本覆写过滤无用提示行、多主题护眼排版与桌面/平板双端无缝协同工作流",
+          "rawHan": 682,
+          "effectiveHan": 682
+        },
+        {
+          "heading": "十七、FlClash 深度自定义：端口共存、外部规则更新、局域网共享及手机应用绕过完整排查清单",
+          "rawHan": 875,
+          "effectiveHan": 875
+        },
+        {
+          "heading": "十八、FlClash 跨平台配置同步细节、DNS 缓存调优与轻量低占用长期运行指南",
+          "rawHan": 820,
+          "effectiveHan": 820
+        }
+      ]
+    },
+    {
+      "id": "sec-12",
+      "url": "/clients/hiddify/",
+      "parent": "/clients/",
+      "priority": "B",
+      "title": "Hiddify 专题指南",
+      "keyword": "Hiddify全平台使用教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10534,
+      "effectiveHan": 10534,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/hiddify/index.html",
+      "sections": [
+        {
+          "heading": "一、Hiddify 解决了什么核心痛点：把难懂的 sing-box 变成人人都能一键启动的全端工具",
+          "rawHan": 436,
+          "effectiveHan": 436
+        },
+        {
+          "heading": "二、全五大平台（含 iOS 海外区免费下载与 Windows/macOS/Android）正版源核验指南",
+          "rawHan": 571,
+          "effectiveHan": 571
+        },
+        {
+          "heading": "三、Hiddify 首次使用必做设置：国家预设（Region: China）与四大工作模式深度解析",
+          "rawHan": 628,
+          "effectiveHan": 628
+        },
+        {
+          "heading": "四、极简五步导入开放机场订阅、测试节点组与连接调优实操",
+          "rawHan": 626,
+          "effectiveHan": 626
+        },
+        {
+          "heading": "五、高阶隐藏功能：DNS 分流配置、MTU 调优、IPv6 处理与自定义路由补丁",
+          "rawHan": 575,
+          "effectiveHan": 575
+        },
+        {
+          "heading": "六、Hiddify 在 iOS/安卓/桌面面对突发问题的 6 条实用自检对照",
+          "rawHan": 726,
+          "effectiveHan": 726
+        },
+        {
+          "heading": "七、深入拆解 Hiddify 的地区分流规则模板与 Clash/Base64 自动转换内部机理",
+          "rawHan": 691,
+          "effectiveHan": 691
+        },
+        {
+          "heading": "八、多机场管理、二维码分享与跨设备无缝迁移操作指南",
+          "rawHan": 656,
+          "effectiveHan": 656
+        },
+        {
+          "heading": "九、从零选购机场到长期跑稳 Hiddify 的完整闭环原则重申",
+          "rawHan": 427,
+          "effectiveHan": 427
+        },
+        {
+          "heading": "十、Hiddify 精细化分流补充教程：如何在内置自动化规则基础上进一步防错连、省流量",
+          "rawHan": 754,
+          "effectiveHan": 754
+        },
+        {
+          "heading": "十一、Hiddify 跨系统多端常见隐性细节（Mac 权限、Windows 端口与安卓保活）全面解答",
+          "rawHan": 700,
+          "effectiveHan": 700
+        },
+        {
+          "heading": "十二、Hiddify 桌面与手机端深入排障：TLS 分片、DNS 劫持与局域网共享实战",
+          "rawHan": 981,
+          "effectiveHan": 981
+        },
+        {
+          "heading": "十三、深入理解 Hiddify 高级分流模板（Region: China 与远程规则补丁）及其在不同使用场景的微调建议",
+          "rawHan": 761,
+          "effectiveHan": 761
+        },
+        {
+          "heading": "十四、Hiddify 跨平台实战细节深挖：系统代理端口共存、macOS 休眠重连与全库替代衔接说明",
+          "rawHan": 760,
+          "effectiveHan": 760
+        },
+        {
+          "heading": "十五、深入理解 Hiddify 开源仓库版本迭代、配置文件导入导出与社区故障应对常识",
+          "rawHan": 640,
+          "effectiveHan": 640
+        },
+        {
+          "heading": "十六、正确理解 Hiddify 高级配置选项边界与常见兼容性回退策略",
+          "rawHan": 602,
+          "effectiveHan": 602
+        }
+      ]
+    },
+    {
+      "id": "sec-13",
+      "url": "/clients/karing/",
+      "parent": "/clients/",
+      "priority": "B",
+      "title": "Karing 专题指南",
+      "keyword": "Karing客户端使用教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10149,
+      "effectiveHan": 10149,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/karing/index.html",
+      "sections": [
+        {
+          "heading": "一、Karing 的核心差异化优势：全格式通吃、新手一步向导与多机场分流神器",
+          "rawHan": 624,
+          "effectiveHan": 624
+        },
+        {
+          "heading": "二、五大平台正规安全获取方式与安装防呆细节",
+          "rawHan": 621,
+          "effectiveHan": 621
+        },
+        {
+          "heading": "三、新手向导初始化、添加机场配置与一键分流生效标准五步走",
+          "rawHan": 764,
+          "effectiveHan": 764
+        },
+        {
+          "heading": "四、玩转 Karing 王牌绝技：核心“分流（Diversion）”面板与多机场并线精准路由",
+          "rawHan": 667,
+          "effectiveHan": 667
+        },
+        {
+          "heading": "五、Karing 多端特性细节优化：Mac/Win TUN 权限、手机分应用绕过与规则更新",
+          "rawHan": 487,
+          "effectiveHan": 487
+        },
+        {
+          "heading": "六、Karing vs Hiddify vs Shadowrocket vs FlClash 终极对比选型参考",
+          "rawHan": 419,
+          "effectiveHan": 419
+        },
+        {
+          "heading": "七、深入 Karing“高级规则集（Rule-Set）、DNS 防泄露配置与自动故障切换（Fallback）”细节",
+          "rawHan": 748,
+          "effectiveHan": 748
+        },
+        {
+          "heading": "八、Karing 全五端高频故障十秒快查字典（针对导入失败、AI 拒签与局域网共用）",
+          "rawHan": 885,
+          "effectiveHan": 885
+        },
+        {
+          "heading": "九、从零用活 Karing 的场景化实战全套细节：校园网隔离、流媒体多区与低频备胎护航",
+          "rawHan": 564,
+          "effectiveHan": 564
+        },
+        {
+          "heading": "十、深入拆解 Karing 的本地备份迁移、局域网跨端同步与隐私保护准则",
+          "rawHan": 581,
+          "effectiveHan": 581
+        },
+        {
+          "heading": "十一、Karing 常见问题与购前闭环最终核对提示（十秒确认不踩坑）",
+          "rawHan": 481,
+          "effectiveHan": 481
+        },
+        {
+          "heading": "十二、Karing 在混合规则定制（自定义域直连/拦截）与跨设备日常维护中的实用深度补充",
+          "rawHan": 872,
+          "effectiveHan": 872
+        },
+        {
+          "heading": "十三、Karing 高级路由细节、端口监听与局域网跨设备共享实战指南",
+          "rawHan": 786,
+          "effectiveHan": 786
+        },
+        {
+          "heading": "十四、Karing 新手最常踩的五大配置误区与针对性纠偏清单",
+          "rawHan": 925,
+          "effectiveHan": 925
+        },
+        {
+          "heading": "十五、移动端（iOS / Android）续航管理、后台保活与长期预算配合建议",
+          "rawHan": 725,
+          "effectiveHan": 725
+        }
+      ]
+    },
+    {
+      "id": "sec-14",
+      "url": "/clients/stash/",
+      "parent": "/clients/",
+      "priority": "B",
+      "title": "Stash 专题指南",
+      "keyword": "Stash iOS Clash配置教程",
+      "exists": true,
+      "hasTopicMarker": true,
+      "contentSelector": "div[data-topic-content]",
+      "rawHan": 10472,
+      "effectiveHan": 10472,
+      "duplicateCount": 0,
+      "remainingHan": 0,
+      "passed": true,
+      "buildArtifact": "docs/.vitepress/dist/clients/stash/index.html",
+      "sections": [
+        {
+          "heading": "一、Stash 的生态定位：专为苹果全家桶打造的 Clash 规则兼容旗舰",
+          "rawHan": 553,
+          "effectiveHan": 553
+        },
+        {
+          "heading": "二、海外区 Apple ID 购买与 iPhone / iPad / Mac 多设备授权注意要点",
+          "rawHan": 560,
+          "effectiveHan": 560
+        },
+        {
+          "heading": "三、标准导入 Clash YAML 订阅、策略组测试及“规则模式”避坑指南",
+          "rawHan": 583,
+          "effectiveHan": 583
+        },
+        {
+          "heading": "四、玩转 Stash 硬核优势：“覆写（Overrides）”与“策略规则增删不丢更新”",
+          "rawHan": 724,
+          "effectiveHan": 724
+        },
+        {
+          "heading": "五、Stash 与 Apple 全生态融合亮点：iCloud 自动同步、Wi-Fi 按需切换（On-Demand）与快捷指令联动",
+          "rawHan": 568,
+          "effectiveHan": 568
+        },
+        {
+          "heading": "六、常见异常排查（含 iOS 50MB 扩展内存闪断警钟）与和 Shadowrocket / Karing 横向选型对比",
+          "rawHan": 818,
+          "effectiveHan": 818
+        },
+        {
+          "heading": "七、深度解析 Stash 的 DNS 机制、请求分析器（Requests）与脚本性能调优细节",
+          "rawHan": 842,
+          "effectiveHan": 842
+        },
+        {
+          "heading": "八、Stash 在苹果多生态场景下的高级实用协同方案（含 M 系 Mac 与双机场容灾）",
+          "rawHan": 740,
+          "effectiveHan": 740
+        },
+        {
+          "heading": "九、Stash 在 iPad 大屏、Apple TV 联动与 M 系列 Mac 上的进阶生产力用法",
+          "rawHan": 699,
+          "effectiveHan": 699
+        },
+        {
+          "heading": "十、Stash 苹果用户核心操作与排错问答六条速览",
+          "rawHan": 519,
+          "effectiveHan": 519
+        },
+        {
+          "heading": "十一、Stash 常见深度定制技巧：用“策略图标、快捷子面板与分区域脚本”优化日常高频体感",
+          "rawHan": 608,
+          "effectiveHan": 608
+        },
+        {
+          "heading": "十二、购买搭配机场与苹果正版 Stash 的安全长期维护终极清单",
+          "rawHan": 382,
+          "effectiveHan": 382
+        },
+        {
+          "heading": "十三、深入掌握 Stash 在“局域网代理共享”与“高精度的精细化分流策略排查”中的隐藏本领",
+          "rawHan": 765,
+          "effectiveHan": 765
+        },
+        {
+          "heading": "十四、Stash 核心工作流完整查缺补漏：从安全买号、配置文件校验到多版本迁移对比",
+          "rawHan": 720,
+          "effectiveHan": 720
+        },
+        {
+          "heading": "十五、关于 Stash 多订阅外部策略源整合与苹果生态长期运维的补充核心实操建议",
+          "rawHan": 543,
+          "effectiveHan": 543
+        },
+        {
+          "heading": "十六、Stash 在苹果系统 HTTPS 解密与脚本覆写上的安全边界、iCloud 同步卫生与休眠故障兜底",
+          "rawHan": 848,
+          "effectiveHan": 848
+        }
+      ]
+    }
+  ]
+}

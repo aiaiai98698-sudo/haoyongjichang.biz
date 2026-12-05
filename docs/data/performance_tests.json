@@ -1,0 +1,1313 @@
+[
+  {
+    "brandId": "brand-01",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T14:32:56+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/guangsuyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "latencyRaw": "22ms",
+          "downloadMbps": 529,
+          "downloadRaw": "529Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "latencyRaw": "41ms",
+          "downloadMbps": 114,
+          "downloadRaw": "114Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "latencyRaw": "46ms",
+          "downloadMbps": 387,
+          "downloadRaw": "387Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 135,
+          "downloadRaw": "135Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "latencyRaw": "143ms",
+          "downloadMbps": 18,
+          "downloadRaw": "18Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-02",
+    "brandSlug": "muguangjiasu",
+    "brandName": "暮光加速",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 26,
+          "latencyRaw": "26ms",
+          "downloadMbps": 509,
+          "downloadRaw": "509Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "latencyRaw": "40ms",
+          "downloadMbps": 107,
+          "downloadRaw": "107Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "latencyRaw": "43ms",
+          "downloadMbps": 419,
+          "downloadRaw": "419Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "latencyRaw": "53ms",
+          "downloadMbps": 150,
+          "downloadRaw": "150Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 160,
+          "latencyRaw": "160ms",
+          "downloadMbps": 19,
+          "downloadRaw": "19Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-03",
+    "brandSlug": "feimaoyun",
+    "brandName": "飞猫云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T08:52:30+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/feimaoyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 21,
+          "latencyRaw": "21ms",
+          "downloadMbps": 526,
+          "downloadRaw": "526Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "latencyRaw": "41ms",
+          "downloadMbps": 116,
+          "downloadRaw": "116Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 45,
+          "latencyRaw": "45ms",
+          "downloadMbps": 413,
+          "downloadRaw": "413Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 54,
+          "latencyRaw": "54ms",
+          "downloadMbps": 138,
+          "downloadRaw": "138Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 178,
+          "latencyRaw": "178ms",
+          "downloadMbps": 14,
+          "downloadRaw": "14Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandName": "微风网络",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11（资料包补充图片，未列入 manifest 16条明细）",
+      "protocolDisplayed": "详见截图原文",
+      "toolFamily": "详见截图原文",
+      "dateConfidence": "supplemental-zip-asset",
+      "reviewNote": "压缩包附带原图，未包含在 speedtest-manifest.json 明细中，发布前需单独核查时间戳。",
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/weifengwangluo-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 25,
+          "latencyRaw": "25ms",
+          "downloadMbps": 546,
+          "downloadRaw": "546Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "latencyRaw": "40ms",
+          "downloadMbps": 115,
+          "downloadRaw": "115Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "latencyRaw": "43ms",
+          "downloadMbps": 384,
+          "downloadRaw": "384Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 54,
+          "latencyRaw": "54ms",
+          "downloadMbps": 131,
+          "downloadRaw": "131Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 167,
+          "latencyRaw": "167ms",
+          "downloadMbps": 17,
+          "downloadRaw": "17Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-05",
+    "brandSlug": "dalaoyun",
+    "brandName": "大佬云",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-06",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T01:48:13+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "latencyRaw": "27ms",
+          "downloadMbps": 504,
+          "downloadRaw": "504Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "latencyRaw": "41ms",
+          "downloadMbps": 103,
+          "downloadRaw": "103Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "latencyRaw": "44ms",
+          "downloadMbps": 411,
+          "downloadRaw": "411Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 136,
+          "downloadRaw": "136Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 177,
+          "latencyRaw": "177ms",
+          "downloadMbps": 18,
+          "downloadRaw": "18Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-07",
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T15:39:36+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/sujie-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T22:33:29+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/u1s1-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 24,
+          "latencyRaw": "24ms",
+          "downloadMbps": 538,
+          "downloadRaw": "538Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "latencyRaw": "39ms",
+          "downloadMbps": 107,
+          "downloadRaw": "107Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "latencyRaw": "46ms",
+          "downloadMbps": 414,
+          "downloadRaw": "414Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 133,
+          "downloadRaw": "133Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 134,
+          "latencyRaw": "134ms",
+          "downloadMbps": 20,
+          "downloadRaw": "20Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-10",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T13:55:08+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/weituyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "latencyRaw": "27ms",
+          "downloadMbps": 500,
+          "downloadRaw": "500Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 37,
+          "latencyRaw": "37ms",
+          "downloadMbps": 100,
+          "downloadRaw": "100Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "latencyRaw": "44ms",
+          "downloadMbps": 414,
+          "downloadRaw": "414Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 56,
+          "latencyRaw": "56ms",
+          "downloadMbps": 147,
+          "downloadRaw": "147Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 179,
+          "latencyRaw": "179ms",
+          "downloadMbps": 17,
+          "downloadRaw": "17Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-11",
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 25,
+          "latencyRaw": "25ms",
+          "downloadMbps": 429,
+          "downloadRaw": "429Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 31,
+          "latencyRaw": "31ms",
+          "downloadMbps": 104,
+          "downloadRaw": "104Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 36,
+          "latencyRaw": "36ms",
+          "downloadMbps": 287,
+          "downloadRaw": "287Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 67,
+          "latencyRaw": "67ms",
+          "downloadMbps": 105,
+          "downloadRaw": "105Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 123,
+          "latencyRaw": "123ms",
+          "downloadMbps": 12,
+          "downloadRaw": "12Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-12",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T10:45:27+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/ermaoyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "latencyRaw": "22ms",
+          "downloadMbps": 481,
+          "downloadRaw": "481Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "latencyRaw": "41ms",
+          "downloadMbps": 118,
+          "downloadRaw": "118Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "latencyRaw": "46ms",
+          "downloadMbps": 407,
+          "downloadRaw": "407Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "latencyRaw": "53ms",
+          "downloadMbps": 143,
+          "downloadRaw": "143Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 134,
+          "latencyRaw": "134ms",
+          "downloadMbps": 17,
+          "downloadRaw": "17Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-13",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T19:52:22+08:00",
+      "protocolDisplayed": "VLESS",
+      "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/kuaili-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-14",
+    "brandSlug": "wuyoulianjie",
+    "brandName": "无忧链接",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11（资料包补充图片，未列入 manifest 16条明细）",
+      "protocolDisplayed": "详见截图原文",
+      "toolFamily": "详见截图原文",
+      "dateConfidence": "supplemental-zip-asset",
+      "reviewNote": "压缩包附带原图，未包含在 speedtest-manifest.json 明细中，发布前需单独核查时间戳。",
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/wuyoulianjie-1.jpg",
+        "/evidence/speedtest/wuyoulianjie-2.jpg"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "latencyRaw": "23ms",
+          "downloadMbps": 531,
+          "downloadRaw": "531Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 41,
+          "latencyRaw": "41ms",
+          "downloadMbps": 107,
+          "downloadRaw": "107Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "latencyRaw": "42ms",
+          "downloadMbps": 418,
+          "downloadRaw": "418Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 55,
+          "latencyRaw": "55ms",
+          "downloadMbps": 147,
+          "downloadRaw": "147Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 145,
+          "latencyRaw": "145ms",
+          "downloadMbps": 17,
+          "downloadRaw": "17Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 27,
+          "latencyRaw": "27ms",
+          "downloadMbps": 547,
+          "downloadRaw": "547Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "latencyRaw": "39ms",
+          "downloadMbps": 135,
+          "downloadRaw": "135Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "latencyRaw": "42ms",
+          "downloadMbps": 445,
+          "downloadRaw": "445Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 147,
+          "downloadRaw": "147Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "latencyRaw": "143ms",
+          "downloadMbps": 30,
+          "downloadRaw": "30Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T21:04:24+08:00",
+      "protocolDisplayed": "VLESS",
+      "toolFamily": "main 4.3.3 (696) / miaosu 4.7.0 (A11-32)",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/yuzhouyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandName": "灵猫网络",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T18:45:40+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/lingmaowangluo-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 22,
+          "latencyRaw": "22ms",
+          "downloadMbps": 492,
+          "downloadRaw": "492Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "latencyRaw": "40ms",
+          "downloadMbps": 109,
+          "downloadRaw": "109Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 46,
+          "latencyRaw": "46ms",
+          "downloadMbps": 409,
+          "downloadRaw": "409Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 147,
+          "downloadRaw": "147Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 164,
+          "latencyRaw": "164ms",
+          "downloadMbps": 19,
+          "downloadRaw": "19Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-18",
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T22:46:50+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-19",
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T14:38:04+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/guangnianti-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-20",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T00:21:30+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/yifanyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "latencyRaw": "23ms",
+          "downloadMbps": 477,
+          "downloadRaw": "477Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 40,
+          "latencyRaw": "40ms",
+          "downloadMbps": 117,
+          "downloadRaw": "117Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 42,
+          "latencyRaw": "42ms",
+          "downloadMbps": 390,
+          "downloadRaw": "390Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "latencyRaw": "53ms",
+          "downloadMbps": 136,
+          "downloadRaw": "136Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 180,
+          "latencyRaw": "180ms",
+          "downloadMbps": 20,
+          "downloadRaw": "20Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-21",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T18:57:59+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/sogoyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 26,
+          "latencyRaw": "26ms",
+          "downloadMbps": 488,
+          "downloadRaw": "488Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 39,
+          "latencyRaw": "39ms",
+          "downloadMbps": 118,
+          "downloadRaw": "118Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 43,
+          "latencyRaw": "43ms",
+          "downloadMbps": 401,
+          "downloadRaw": "401Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 57,
+          "latencyRaw": "57ms",
+          "downloadMbps": 137,
+          "downloadRaw": "137Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 140,
+          "latencyRaw": "140ms",
+          "downloadMbps": 17,
+          "downloadRaw": "17Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-22",
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T15:32:35+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "date-inferred-from-batch-time-visible-in-image",
+      "reviewNote": "Full calendar date should be checked against the original test record before publication.",
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/kexinyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-23",
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 23,
+          "latencyRaw": "23ms",
+          "downloadMbps": 548,
+          "downloadRaw": "548Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 38,
+          "latencyRaw": "38ms",
+          "downloadMbps": 110,
+          "downloadRaw": "110Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 44,
+          "latencyRaw": "44ms",
+          "downloadMbps": 383,
+          "downloadRaw": "383Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 53,
+          "latencyRaw": "53ms",
+          "downloadMbps": 144,
+          "downloadRaw": "144Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 143,
+          "latencyRaw": "143ms",
+          "downloadMbps": 18,
+          "downloadRaw": "18Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-24",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "hasMeasuredScreenshot": true,
+    "measuredBatch": {
+      "batchId": "speedtest-2026-08-11-cst",
+      "measurementDate": "2026-08-11",
+      "testedAt": "2026-08-11T15:50:43+08:00",
+      "protocolDisplayed": "Shadowsocks",
+      "toolFamily": "MAI-TEST-BOT 2.0.0-dev",
+      "dateConfidence": "visible-in-image",
+      "reviewNote": null,
+      "dataStatus": "Measured",
+      "reviewStatus": "review-required",
+      "images": [
+        "/evidence/speedtest/quanqiuyun-speedtest.png"
+      ],
+      "limitations": [
+        "single-day snapshot",
+        "brands tested at different times",
+        "not a controlled cross-brand ranking",
+        "does not test AI or streaming unlock",
+        "does not prove long-term stability",
+        "raw machine-readable measurements were not included"
+      ]
+    },
+    "userProvidedTextRecord": {
+      "recordedDate": "2026-10-19",
+      "timeWindow": "非晚高峰（原文标注）",
+      "dataStatus": "User Provided",
+      "note": "用户提供的文字记录，未获原始机器测速文件，不作独立实测排名。",
+      "rows": [
+        {
+          "region": "香港",
+          "latencyMs": 25,
+          "latencyRaw": "25ms",
+          "downloadMbps": 489,
+          "downloadRaw": "489Mbps"
+        },
+        {
+          "region": "台湾",
+          "latencyMs": 37,
+          "latencyRaw": "37ms",
+          "downloadMbps": 117,
+          "downloadRaw": "117Mbps"
+        },
+        {
+          "region": "新加坡",
+          "latencyMs": 45,
+          "latencyRaw": "45ms",
+          "downloadMbps": 430,
+          "downloadRaw": "430Mbps"
+        },
+        {
+          "region": "日本",
+          "latencyMs": 55,
+          "latencyRaw": "55ms",
+          "downloadMbps": 133,
+          "downloadRaw": "133Mbps"
+        },
+        {
+          "region": "美国",
+          "latencyMs": 138,
+          "latencyRaw": "138ms",
+          "downloadMbps": 18,
+          "downloadRaw": "18Mbps"
+        }
+      ]
+    }
+  },
+  {
+    "brandId": "brand-25",
+    "brandSlug": "shandianshu",
+    "brandName": "闪电鼠",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-26",
+    "brandSlug": "yunjiexian",
+    "brandName": "云界线",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-27",
+    "brandSlug": "liulianyun",
+    "brandName": "榴莲云",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-28",
+    "brandSlug": "shenxingjiasu",
+    "brandName": "神行加速",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-29",
+    "brandSlug": "huanqiuti",
+    "brandName": "环球梯",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-30",
+    "brandSlug": "tiziyun",
+    "brandName": "梯子云",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  },
+  {
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "hasMeasuredScreenshot": false,
+    "measuredBatch": null,
+    "userProvidedTextRecord": null
+  }
+]

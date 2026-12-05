@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-05T07:51:40.579Z",
+  "totalBrands": 33,
+  "commercialSlotsCount": 14,
+  "historicalBrandsCount": 4,
+  "activeBrandsCount": 29,
+  "missingPackageTableBrands": [
+    "大佬云",
+    "速界",
+    "宇宙云",
+    "极连云",
+    "光年梯",
+    "可信云",
+    "闪电鼠",
+    "云界线",
+    "榴莲云",
+    "神行加速",
+    "环球梯",
+    "梯子云"
+  ],
+  "commercialHeaderDiscrepancy": {
+    "status": "pending-confirmation",
+    "note": "推广机场品牌清单.txt 顶部标题写为「第一主推＋12家重点推荐」（13家），但编号列表实际列出14个商业展示位（含11.光年梯、12.快狸、13.二猫云、14.小明 Cloud）。工程暂按明确14个编号位建立 commercialOrder。"
+  }
+}

@@ -1,0 +1,3477 @@
+{
+  "/recommend/": {
+    "url": "/recommend/",
+    "title": "机场推荐专题（2026 商业推荐与客观分离）",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/guides/beginner-buying-guide/",
+      "/reviews/guangsuyun-deep-review/",
+      "/compare/gsy-vs-muguang/"
+    ],
+    "related": [
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "新手购买前先过一遍 13 条防踩坑清单与首月试错法",
+        "relationType": "子专题指南"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "查看商业第一主推光速云的万字级完整核验报告",
+        "relationType": "主推深度评测"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "使用实际付款成本计算器避免被年付折算误导",
+        "relationType": "同级价格专题"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "20-25元主推梯队：光速云与暮光加速实测/条款正面对照",
+        "relationType": "三级对照专篇"
+      },
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "进入全站深度评测与 2026-08-11 测速批次中心",
+        "relationType": "同级评测专题"
+      },
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "浏览新手指引、订阅导入与风险防雷专题体系",
+        "relationType": "同级指南专题"
+      }
+    ]
+  },
+  "/brands/": {
+    "url": "/brands/",
+    "title": "33家品牌实体数据库枢纽",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/brands/guangsuyun/",
+      "/brands/muguangjiasu/",
+      "/brands/feimaoyun/",
+      "/brands/weifengwangluo/",
+      "/brands/dalaoyun/",
+      "/brands/xingdaomeng/",
+      "/brands/sujie/",
+      "/brands/yinxingren/",
+      "/brands/u1s1/",
+      "/brands/weituyun/",
+      "/brands/xiaoming-cloud/",
+      "/brands/ermaoyun/",
+      "/brands/kuaili/",
+      "/brands/wuyoulianjie/",
+      "/brands/firefly/",
+      "/brands/yuzhouyun/",
+      "/brands/lingmaowangluo/",
+      "/brands/jilianyun/",
+      "/brands/guangnianti/",
+      "/brands/yifanyun/",
+      "/brands/sogoyun/",
+      "/brands/kexinyun/",
+      "/brands/shanyue/",
+      "/brands/quanqiuyun/",
+      "/brands/shandianshu/",
+      "/brands/yunjiexian/",
+      "/brands/liulianyun/",
+      "/brands/shenxingjiasu/",
+      "/brands/huanqiuti/",
+      "/brands/tiziyun/",
+      "/brands/lingdongyun/",
+      "/brands/langwang/",
+      "/brands/edgenova/"
+    ],
+    "related": [
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "了解 14 个商业推荐位与 33 家客观档案的分离规则",
+        "relationType": "同级推荐专题"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "启动机场横向比较器进行 2–4 家字段级并排筛选",
+        "relationType": "决策比较工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查看 #01 光速云完整档案与 7 档套餐清单",
+        "relationType": "重点品牌档案"
+      },
+      {
+        "url": "/brands/muguangjiasu/",
+        "title": "暮光加速 品牌档案与套餐数据",
+        "reason": "查看 #02 暮光加速完整档案与 9 档套餐清单",
+        "relationType": "重点品牌档案"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核查 4 家历史归档品牌与资料冲突审计记录",
+        "relationType": "风险与历史档案"
+      }
+    ]
+  },
+  "/pricing/": {
+    "url": "/pricing/",
+    "title": "套餐价格体系与每GB成本计算器",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/reviews/gsy-99-vs-147/"
+    ],
+    "related": [
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "精算拆解：光速云 99 元轻量版与 147 元一次包三维现金流",
+        "relationType": "下属三级精算"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "对比光速云与暮光加速各档月付、年付与一次性每GB成本",
+        "relationType": "竞品价格对照"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "结合预算分层与实测透明度筛选适配机场",
+        "relationType": "同级推荐专题"
+      },
+      {
+        "url": "/tools/",
+        "title": "6大消费决策与数据探索工具中心",
+        "reason": "打开交互式筛选助手与多品牌对比工作台",
+        "relationType": "消费决策工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "核对光速云全部 7 档官方套餐原始条款",
+        "relationType": "核心品牌档案"
+      }
+    ]
+  },
+  "/clients/": {
+    "url": "/clients/",
+    "title": "全平台代理客户端兼容性知识库",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/clients/clash-verge-rev/",
+      "/clients/flclash/",
+      "/clients/hiddify/",
+      "/clients/karing/",
+      "/clients/openclash/",
+      "/clients/shadowrocket/",
+      "/clients/sing-box/",
+      "/clients/stash/",
+      "/clients/v2rayn/",
+      "/clients/v2rayng/"
+    ],
+    "related": [
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "全平台订阅导入步骤与第三方订阅切换边界总览",
+        "relationType": "配套操作指南"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "Windows / macOS / Linux 桌面端主力 Clash Verge Rev 专题",
+        "relationType": "核心客户端专题"
+      },
+      {
+        "url": "/clients/shadowrocket/",
+        "title": "Shadowrocket（小火箭） 客户端深度专题与兼容说明",
+        "reason": "iOS 端 Shadowrocket 小火箭订阅与分流设置专题",
+        "relationType": "核心客户端专题"
+      },
+      {
+        "url": "/clients/openclash/",
+        "title": "OpenClash 客户端深度专题与兼容说明",
+        "reason": "OpenWrt 软路由 OpenClash 网关级部署专题",
+        "relationType": "软路由客户端"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "遇到订阅拉取失败、端口冲突或证书异常时的排障路径",
+        "relationType": "故障排查手册"
+      }
+    ]
+  },
+  "/reviews/": {
+    "url": "/reviews/",
+    "title": "深度评测与实测报告枢纽",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/reviews/guangsuyun-deep-review/",
+      "/reviews/speedtest-batch-2026-08-11/",
+      "/reviews/gsy-99-vs-147/"
+    ],
+    "related": [
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "第一主推品牌光速云万字级背景、线路与测速档案",
+        "relationType": "S级二级评测"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "低频与备用用户精算：99 元轻量版 vs 147 元永久包",
+        "relationType": "三级长尾专篇"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "2026-08-11 16家原始测速截图档案与 6 项共同局限说明",
+        "relationType": "同批次测速报告"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "光速云 vs 暮光加速横向对比（20-25元专线与订阅策略）",
+        "relationType": "三级对照专篇"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "深入理解 IEPL、IPLC、VLESS 与 BGP 底层架构差异",
+        "relationType": "同级网络百科"
+      }
+    ]
+  },
+  "/guides/": {
+    "url": "/guides/",
+    "title": "使用指南与新手防踩坑专题",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "related": [
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "万字级新手避坑手册：首月试错、看懂倍率与协议兼容",
+        "relationType": "S级二级指南"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "各系统导入订阅链接、更新节点与分流模式入门流程",
+        "relationType": "二级实操指南"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "看完入门规范后直接对比筛选当前在售机场方案",
+        "relationType": "同级推荐专题"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "检索 23 款代理客户端的系统兼容与内核属性",
+        "relationType": "同级客户端专题"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "使用过程中出现断连、AI 地区拦截或 DNS 异常的解法",
+        "relationType": "同级排障手册"
+      }
+    ]
+  },
+  "/network/": {
+    "url": "/network/",
+    "title": "网络线路与代理协议百科",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "对照真实 16 家测速批次图中的延迟、协议与节点限制",
+        "relationType": "实测证据档案"
+      },
+      {
+        "url": "/ai/",
+        "title": "AI工具（ChatGPT/Claude/Gemini）与流媒体指南",
+        "reason": "理解出口 IP 归属、原生度与 ChatGPT/Claude 风控的联系",
+        "relationType": "同级AI场景专题"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "核对 VLESS Reality、Shadowsocks 与 Hysteria2 在客户端的支持度",
+        "relationType": "同级客户端专题"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "晚高峰丢包、RTT 飙升与跨省路由绕行的排查手段",
+        "relationType": "同级排障手册"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云 VLESS 与 IEPL 专线档案记录",
+        "relationType": "重点品牌档案"
+      }
+    ]
+  },
+  "/ai/": {
+    "url": "/ai/",
+    "title": "AI工具（ChatGPT/Claude/Gemini）与流媒体指南",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "核验光速云 ChatGPT / Gemini（Partial）与各区域节点记录",
+        "relationType": "AI场景参考品牌"
+      },
+      {
+        "url": "/brands/sujie/",
+        "title": "速界 品牌档案与套餐数据",
+        "reason": "查阅速界品牌资料中的 AI 与多协议支持声明",
+        "relationType": "AI场景参考品牌"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "配置客户端 Rule 分流策略避免香港等受限区误连 AI",
+        "relationType": "二级购买指南"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "触发 Access Denied 或 403/429 风控时的节点与指纹排查",
+        "relationType": "同级排障手册"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "查看出口 IP 纯净度与原生/广播属性的技术边界说明",
+        "relationType": "同级网络百科"
+      }
+    ]
+  },
+  "/risk/": {
+    "url": "/risk/",
+    "title": "风险预警与历史归档品牌数据库",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "浏览全部 33 家实体档案与明确标注 Unknown 的缺失项说明",
+        "relationType": "同级品牌数据库"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "掌握小额月付试错与防大额长周期跑路风险规则",
+        "relationType": "二级避坑指南"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "辨识年付折算月均与不限时流量包的真实资金风险",
+        "relationType": "同级价格专题"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "区分上游跑路停摆、域名变更与本地代理配置失误",
+        "relationType": "同级排障手册"
+      },
+      {
+        "url": "/brands/yuzhouyun/",
+        "title": "宇宙云 品牌档案与套餐数据",
+        "reason": "示例历史归档：宇宙云停运/非在售历史状态记录",
+        "relationType": "历史品牌样本"
+      }
+    ]
+  },
+  "/troubleshooting/": {
+    "url": "/troubleshooting/",
+    "title": "常见连不上与订阅报错排查手册",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "复核各端导入订阅链接、开启 TUN 模式与系统代理端口步奏",
+        "relationType": "二级操作指南"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "排查特定客户端内核（Mihomo / sing-box / Xray）与协议不匹配",
+        "relationType": "同级客户端专题"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "判断 DNS 泄露、Fake-IP 冲突及运营商 QoS 限速特征",
+        "relationType": "同级网络百科"
+      },
+      {
+        "url": "/ai/",
+        "title": "AI工具（ChatGPT/Claude/Gemini）与流媒体指南",
+        "reason": "处理 ChatGPT/Claude 提示地区不支持或频繁验证的问题",
+        "relationType": "同级AI场景专题"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "若节点全灭超过 48 小时，对照跑路前兆与备用应急切换",
+        "relationType": "同级风控专题"
+      }
+    ]
+  },
+  "/tools/": {
+    "url": "/tools/",
+    "title": "6大消费决策与数据探索工具中心",
+    "level": "tool-hub",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "打开多品牌字段级横向比较器与差距高亮台",
+        "relationType": "核心决策工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入套餐成本计算器核算月付、年付与一次包单价",
+        "relationType": "核心价格专题"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "查看全站推荐结构与商业位序隔离说明",
+        "relationType": "一级推荐专题"
+      },
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "浏览新人购买必读与客户端订阅教程中心",
+        "relationType": "一级指南专题"
+      },
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "阅读光速云万字深度评测与 2026 测速证据档案",
+        "relationType": "一级评测专题"
+      },
+      {
+        "url": "/search/",
+        "title": "全站关键词与实体检索",
+        "reason": "通过 Pagefind 站内全文搜索引擎精准查找词条与品牌",
+        "relationType": "站内检索工具"
+      }
+    ]
+  },
+  "/compare/": {
+    "url": "/compare/",
+    "title": "多品牌机场横向比较器",
+    "level": "tool-hub",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [
+      "/compare/gsy-vs-muguang/"
+    ],
+    "related": [
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "深度专篇：光速云 vs 暮光加速 20–25 元档与一次包对比",
+        "relationType": "下属对比专篇"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "同品牌对照：光速云 99 元轻量版与 147 元一次包精算",
+        "relationType": "同主题精算篇"
+      },
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "浏览 33 家完整实体索引（含未知字段透明标记）",
+        "relationType": "一级品牌数据库"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "在成本计算器中按月均流量测算各档位真实 ¥/GB",
+        "relationType": "一级价格专题"
+      },
+      {
+        "url": "/tools/",
+        "title": "6大消费决策与数据探索工具中心",
+        "reason": "返回 6 大消费决策与性能探索工具集合中心",
+        "relationType": "工具总览中心"
+      }
+    ]
+  },
+  "/reviews/guangsuyun-deep-review/": {
+    "url": "/reviews/guangsuyun-deep-review/",
+    "title": "光速云（第一主推）深度评测报告",
+    "level": "secondary",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/",
+    "children": [
+      "/reviews/gsy-99-vs-147/",
+      "/compare/gsy-vs-muguang/"
+    ],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与测速报告一级专题枢纽",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "直达光速云标准数据库实体卡片与实时套餐表",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "延伸精算：99 元年付轻量版 vs 147 元永久一次包怎么选",
+        "relationType": "集群三级文章"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "横向实战：光速云 vs 暮光加速多维度实录对比",
+        "relationType": "集群三级文章"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "核对 2026-08-11 16 家测速同批次原始截图与局限",
+        "relationType": "同级实测报告"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "带入实际消费流计算各档光速云套餐盈亏点",
+        "relationType": "价格决策工具"
+      }
+    ]
+  },
+  "/guides/beginner-buying-guide/": {
+    "url": "/guides/beginner-buying-guide/",
+    "title": "2026新手选购与防踩坑指南",
+    "level": "secondary",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南与知识百科一级专题",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "带着 13 条防踩坑准绳进入机场推荐列表筛选",
+        "relationType": "关联推荐专题"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "用成本计算器检验“低价年付”和“月重置规则”陷阱",
+        "relationType": "关联价格专题"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "低频买年付还是买永久包？以光速云为例做真实算账",
+        "relationType": "实操算账案例"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "下单后第二步：在各类主流客户端导入订阅并启用分流",
+        "relationType": "紧邻实操指南"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "了解大额长周期预付风险与 4 家历史归档品牌警示",
+        "relationType": "风控必读档案"
+      }
+    ]
+  },
+  "/reviews/speedtest-batch-2026-08-11/": {
+    "url": "/reviews/speedtest-batch-2026-08-11/",
+    "title": "2026-08-11 16家机场测速批次报告",
+    "level": "secondary",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/",
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与实测证据一级专题",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "结合光速云 08-11、08-19 截图与 10-19 文字测速交叉阅读",
+        "relationType": "同集群主评测"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "读懂 Shadowsocks / VLESS 测试参数、延迟与丢包的含义",
+        "relationType": "技术原理支撑"
+      },
+      {
+        "url": "/tools/",
+        "title": "6大消费决策与数据探索工具中心",
+        "reason": "进入工具中心使用网络性能报告浏览器交互筛选 16 家证据",
+        "relationType": "性能工具入口"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "核验光速云 2026-08-11T14:32:56+08:00 测试节点档案",
+        "relationType": "核心实测品牌"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "把有测速截图品牌与无截图品牌并排放入比较器",
+        "relationType": "对比工具入口"
+      }
+    ]
+  },
+  "/guides/subscription-setup/": {
+    "url": "/guides/subscription-setup/",
+    "title": "全平台订阅导入与客户端配置指南",
+    "level": "secondary",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题目录",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "先确认所用软件所属内核及系统支持列表",
+        "relationType": "配套客户端库"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "桌面端主力 Clash Verge Rev 导入订阅与 TUN 配置详解",
+        "relationType": "高频客户端专题"
+      },
+      {
+        "url": "/clients/shadowrocket/",
+        "title": "Shadowrocket（小火箭） 客户端深度专题与兼容说明",
+        "reason": "iOS 端 Shadowrocket 小火箭添加订阅与分流设置",
+        "relationType": "高频客户端专题"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "导入报错、节点超时或网页局部打不开的逐项排错",
+        "relationType": "下一步排障"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "还没下单？先核验第三方订阅开放策略避免买后无法导入",
+        "relationType": "前置选购指南"
+      }
+    ]
+  },
+  "/clients/clash-verge-rev/": {
+    "url": "/clients/clash-verge-rev/",
+    "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/hiddify/",
+        "title": "Hiddify 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/flclash/": {
+    "url": "/clients/flclash/",
+    "title": "FlClash 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/hiddify/",
+        "title": "Hiddify 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/hiddify/": {
+    "url": "/clients/hiddify/",
+    "title": "Hiddify 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/karing/": {
+    "url": "/clients/karing/",
+    "title": "Karing 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/openclash/": {
+    "url": "/clients/openclash/",
+    "title": "OpenClash 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/shadowrocket/": {
+    "url": "/clients/shadowrocket/",
+    "title": "Shadowrocket（小火箭） 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/sing-box/": {
+    "url": "/clients/sing-box/",
+    "title": "sing-box（官方 SFI / SFA / SFM） 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/stash/": {
+    "url": "/clients/stash/",
+    "title": "Stash 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/v2rayn/": {
+    "url": "/clients/v2rayn/",
+    "title": "v2rayN 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/clients/v2rayng/": {
+    "url": "/clients/v2rayng/",
+    "title": "v2rayNG 客户端深度专题与兼容说明",
+    "level": "secondary",
+    "parentPillar": "/clients/",
+    "parentTopic": "/clients/",
+    "children": [],
+    "related": [
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "返回 23 款代理客户端全平台兼容总表",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "查看各端通用的订阅导入流程与防坑检查表",
+        "relationType": "实操配置指南"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "核对 VLESS / Shadowsocks / Trojan / Hysteria2 协议原理",
+        "relationType": "底层协议百科"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "客户端闪退、Tun 权限冲突或规则失效排查指南",
+        "relationType": "排障延伸路径"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      },
+      {
+        "url": "/clients/flclash/",
+        "title": "FlClash 客户端深度专题与兼容说明",
+        "reason": "对比同类或跨平台替代客户端特性",
+        "relationType": "同级客户端参照"
+      }
+    ]
+  },
+  "/compare/gsy-vs-muguang/": {
+    "url": "/compare/gsy-vs-muguang/",
+    "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+    "level": "third-level",
+    "parentPillar": "/compare/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "返回多品牌横向比较器继续增选对比对象",
+        "relationType": "所属比较工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云 #01 完整实体档案与 7 档实时套餐",
+        "relationType": "对比主体 A"
+      },
+      {
+        "url": "/brands/muguangjiasu/",
+        "title": "暮光加速 品牌档案与套餐数据",
+        "reason": "查阅暮光加速 #02 完整实体档案与 9 档实时套餐",
+        "relationType": "对比主体 B"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "进一步精细拆解光速云 99 元轻量版与 147 元一次包",
+        "relationType": "姊妹三级专篇"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "回到光速云万字深度评测查验完整线路与截图证据",
+        "relationType": "上级深度评测"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入套餐成本计算器自定义月耗测算两家真实单价",
+        "relationType": "成本计算工具"
+      }
+    ]
+  },
+  "/reviews/gsy-99-vs-147/": {
+    "url": "/reviews/gsy-99-vs-147/",
+    "title": "光速云99元轻量版 vs 147元永久一次包精算",
+    "level": "third-level",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与实测报告一级专题枢纽",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "阅读光速云主推万字评测（全 7 档方案与线路证据总览）",
+        "relationType": "所属二级评测"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "核对光速云官方套餐详情及优惠码 AMM 适用规则",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "把光速云 147 元一次包对比暮光加速 219 元一次包",
+        "relationType": "姊妹三级对照"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "使用动态计算器校验年付月均与一次性流量盈亏线",
+        "relationType": "成本精算工具"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "新手建议先试 25 元极速版 30 天再定档防踩坑流程",
+        "relationType": "防踩坑指南"
+      }
+    ]
+  },
+  "/reviews/gsy-jisu-vs-liuguang/": {
+    "url": "/reviews/gsy-jisu-vs-liuguang/",
+    "title": "光速云极速版25元月付 vs 流光版34元套餐对比实算",
+    "level": "third-level",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与实测报告一级专题枢纽",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "查阅光速云完整 7 档方案与历史测速证据总览",
+        "relationType": "所属二级评测"
+      },
+      {
+        "url": "/reviews/gsy-coupon-amm-guide/",
+        "title": "光速云新人优惠码 AMM 适用范围与不打折套餐核对",
+        "reason": "了解极速版与流光版使用新人码 AMM 及周期折扣规则",
+        "relationType": "关联优惠攻略"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "月耗用不到 65GB？转看 99 元轻量版 vs 147 元一次包精算",
+        "relationType": "低频精算对比"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "直达光速云官方档案核对极速版全节点一倍率条款",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "打开套餐成本计算器核算年付八折后月均效率",
+        "relationType": "成本精算工具"
+      }
+    ]
+  },
+  "/reviews/gsy-coupon-amm-guide/": {
+    "url": "/reviews/gsy-coupon-amm-guide/",
+    "title": "光速云新人优惠码 AMM 适用范围与不打折套餐核对",
+    "level": "third-level",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与实测报告一级专题枢纽",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云官网引导入口与全部 7 档实时价格条款",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/reviews/gsy-jisu-vs-liuguang/",
+        "title": "光速云极速版25元月付 vs 流光版34元套餐对比实算",
+        "reason": "首月优先用 AMM 试水极速版（¥25）再评估升级流光版",
+        "relationType": "配套套餐精算"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "核对轻量版 ¥99 与 147 一次包“明确不打折”后的实际划算线",
+        "relationType": "特供档位精算"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "回到光速云主评测查验历史实测图与客户端政策",
+        "relationType": "所属二级评测"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "遵循新人首月低额试错原则防盲锁长期周期",
+        "relationType": "防踩坑指南"
+      }
+    ]
+  },
+  "/compare/gsy-vs-xingdaomeng/": {
+    "url": "/compare/gsy-vs-xingdaomeng/",
+    "title": "光速云 vs 星岛梦：2020年老牌25元档位与一次包对照",
+    "level": "third-level",
+    "parentPillar": "/compare/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "打开多品牌横向比较器同步勾选更多 2020 年代老牌",
+        "relationType": "所属比较工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云 #01 档案与明确支持的第三方订阅说明",
+        "relationType": "对比主体 A"
+      },
+      {
+        "url": "/brands/xingdaomeng/",
+        "title": "星岛梦 品牌档案与套餐数据",
+        "reason": "查阅星岛梦 #06 档案（含 9 档套餐及待核实字段标示）",
+        "relationType": "对比主体 B"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "继续对照光速云 vs 暮光加速（20–25 元主力专线对比）",
+        "relationType": "姊妹竞品对比"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "交叉查阅 2026-08-11 批次与 10-19 文字测速档案",
+        "relationType": "历史实测档案"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入计算器对比两家永久不限时 100GB/247GB/1TB 单价",
+        "relationType": "成本计算工具"
+      }
+    ]
+  },
+  "/guides/gsy-ai-split-rules/": {
+    "url": "/guides/gsy-ai-split-rules/",
+    "title": "光速云配置 Clash Verge Rev 与小火箭分流 ChatGPT/Claude",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/subscription-setup/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南与知识百科一级专题目录",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "重温各平台第三方标准订阅安全导入通用流程",
+        "relationType": "所属二级指南"
+      },
+      {
+        "url": "/clients/clash-verge-rev/",
+        "title": "Clash Verge Rev 客户端深度专题与兼容说明",
+        "reason": "掌握 Clash Verge Rev 全局扩展脚本与 TUN 网卡排错",
+        "relationType": "桌面核心工具"
+      },
+      {
+        "url": "/clients/shadowrocket/",
+        "title": "Shadowrocket（小火箭） 客户端深度专题与兼容说明",
+        "reason": "掌握 iOS Shadowrocket 小火箭规则置顶绑定节点配置",
+        "relationType": "移动核心工具"
+      },
+      {
+        "url": "/guides/gsy-client-vs-sub/",
+        "title": "光速云自研客户端与第三方订阅切换边界及设备限制",
+        "reason": "区分光速云自研客户端与第三方开放订阅的规则权限边界",
+        "relationType": "配套客户端指南"
+      },
+      {
+        "url": "/ai/",
+        "title": "AI工具（ChatGPT/Claude/Gemini）与流媒体指南",
+        "reason": "进入全站 AI（ChatGPT/Claude/Gemini）与风控隔离专页",
+        "relationType": "一级AI专题"
+      }
+    ]
+  },
+  "/guides/gsy-client-vs-sub/": {
+    "url": "/guides/gsy-client-vs-sub/",
+    "title": "光速云自研客户端与第三方订阅切换边界及设备限制",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/subscription-setup/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南与知识百科一级专题目录",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "对照全端导入订阅与关闭冲突代理的操作标准步骤",
+        "relationType": "所属二级指南"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "检索全部 23 款代理客户端系统兼容性与内核档案",
+        "relationType": "一级客户端库"
+      },
+      {
+        "url": "/guides/gsy-ai-split-rules/",
+        "title": "光速云配置 Clash Verge Rev 与小火箭分流 ChatGPT/Claude",
+        "reason": "导入第三方订阅后继续完成 AI 固定节点精细分流脚本",
+        "relationType": "延伸实战配置"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "核查光速云 7 档套餐中明确写明不限设备与未统一注明清单",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/reviews/gsy-jisu-vs-liuguang/",
+        "title": "光速云极速版25元月付 vs 流光版34元套餐对比实算",
+        "reason": "比较明文不限设备的极速版与流光版条款差异",
+        "relationType": "关联套餐对比"
+      }
+    ]
+  },
+  "/reviews/gsy-custom-680/": {
+    "url": "/reviews/gsy-custom-680/",
+    "title": "光速云680元定制版500GB独享原生IP跨境沟通前置清单",
+    "level": "third-level",
+    "parentPillar": "/reviews/",
+    "parentTopic": "/reviews/guangsuyun-deep-review/",
+    "children": [],
+    "related": [
+      {
+        "url": "/reviews/",
+        "title": "深度评测与实测报告枢纽",
+        "reason": "返回深度评测与实测报告一级专题枢纽",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "回到光速云主评测对照常规 25–138 元共享池档位",
+        "relationType": "所属二级评测"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云官网入口与定制套餐档案原始描述",
+        "relationType": "关联品牌实体"
+      },
+      {
+        "url": "/guides/gsy-client-vs-sub/",
+        "title": "光速云自研客户端与第三方订阅切换边界及设备限制",
+        "reason": "核对定制版不限客户端多端并发接入及软路由导入支持",
+        "relationType": "配套客户端边界"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "横向对照星岛梦 680 元与飞猫云 550 元定制档档案公开度",
+        "relationType": "多品牌比较器"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "遵守高客单价商务采购先月付验证、防长周期资金风险准则",
+        "relationType": "风控防雷档案"
+      }
+    ]
+  },
+  "/guides/annual-vs-monthly-trap/": {
+    "url": "/guides/annual-vs-monthly-trap/",
+    "title": "2026年买机场防踩坑：年付折算与全年总流量包陷阱拆解",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/beginner-buying-guide/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题总览",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "重温 13 条新手买前防踩坑核对清单",
+        "relationType": "所属二级指南"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入套餐成本计算器验证各档实际付款与折算差距",
+        "relationType": "配套计算工具"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "实战对比：99 元年付轻量版 vs 147 元不限时一次包",
+        "relationType": "案例精算专篇"
+      },
+      {
+        "url": "/guides/first-week-testing/",
+        "title": "买完机场第一周晚高峰五步测速验证法与7天打分表",
+        "reason": "首月买低额月付后如何在第一周晚高峰实地压测验真",
+        "relationType": "紧邻实测步骤"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "了解高风险超长低价年付大单与历史停运品牌警钟",
+        "relationType": "风控防雷档案"
+      }
+    ]
+  },
+  "/guides/exclusive-vs-thirdparty/": {
+    "url": "/guides/exclusive-vs-thirdparty/",
+    "title": "专属客户端 vs 开放 Clash 第三方订阅：新手怎么选",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/beginner-buying-guide/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题总览",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "回到新手购前全流程指南确认其它防坑点",
+        "relationType": "所属二级指南"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "检索全部 23 款代理客户端软件所属内核及下载渠道",
+        "relationType": "配套客户端库"
+      },
+      {
+        "url": "/guides/gsy-client-vs-sub/",
+        "title": "光速云自研客户端与第三方订阅切换边界及设备限制",
+        "reason": "以光速云为例看懂自研端与第三方开放订阅自由切换细节",
+        "relationType": "实战典型案例"
+      },
+      {
+        "url": "/guides/subscription-setup/",
+        "title": "全平台订阅导入与客户端配置指南",
+        "reason": "选定开放订阅机场后如何三步把链接导入 Clash 与小火箭",
+        "relationType": "后续配置流程"
+      },
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "在 33 家数据库核对各品牌支持的客户端开放政策属性",
+        "relationType": "品牌总库筛查"
+      }
+    ]
+  },
+  "/guides/isp-route-matching/": {
+    "url": "/guides/isp-route-matching/",
+    "title": "校园网、移动宽带与电信联通选机场线路真实差异分析",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/beginner-buying-guide/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题总览",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/network/",
+        "title": "网络线路与代理协议百科",
+        "reason": "深入拆解 IEPL、IPLC、BGP 与 VLESS 底层传输概念",
+        "relationType": "底层技术百科"
+      },
+      {
+        "url": "/guides/first-week-testing/",
+        "title": "买完机场第一周晚高峰五步测速验证法与7天打分表",
+        "reason": "用连续三晚高峰压测检验本地宽带到机房实际契合度",
+        "relationType": "紧邻实测指南"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "查阅 16 家测速档案里的跨时段局限性核对样本",
+        "relationType": "实测历史档案"
+      },
+      {
+        "url": "/guides/backup-onetime-airport/",
+        "title": "备用一次性不过期机场主备切换与防失联气囊预算指南",
+        "reason": "移动网与校园网波动高发人群如何配齐防失联一次包气囊",
+        "relationType": "容灾备份策略"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "针对 DNS 污染、端口限速与切 Wi-Fi 掉线的即时排查方案",
+        "relationType": "故障排查手册"
+      }
+    ]
+  },
+  "/guides/first-week-testing/": {
+    "url": "/guides/first-week-testing/",
+    "title": "买完机场第一周晚高峰五步测速验证法与7天打分表",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/beginner-buying-guide/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题总览",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "回到新手全维度买前避坑与试错原则指导页",
+        "relationType": "所属二级指南"
+      },
+      {
+        "url": "/guides/isp-route-matching/",
+        "title": "校园网、移动宽带与电信联通选机场线路真实差异分析",
+        "reason": "对照你所处的电信、联通、移动或校园网特征调优测试节点",
+        "relationType": "相关线路指南"
+      },
+      {
+        "url": "/guides/gsy-ai-split-rules/",
+        "title": "光速云配置 Clash Verge Rev 与小火箭分流 ChatGPT/Claude",
+        "reason": "实测第五关发现 AI 弹窗时如何配置固定美日分流脚本",
+        "relationType": "AI分流配套"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "比照光速云深度评测记录的多时点测速留痕方式",
+        "relationType": "评测方法对照"
+      },
+      {
+        "url": "/guides/backup-onetime-airport/",
+        "title": "备用一次性不过期机场主备切换与防失联气囊预算指南",
+        "reason": "第一周体验达标后，顺手补齐防单点断网一次包安全垫",
+        "relationType": "容灾完善步骤"
+      }
+    ]
+  },
+  "/guides/backup-onetime-airport/": {
+    "url": "/guides/backup-onetime-airport/",
+    "title": "备用一次性不过期机场主备切换与防失联气囊预算指南",
+    "level": "third-level",
+    "parentPillar": "/guides/",
+    "parentTopic": "/guides/beginner-buying-guide/",
+    "children": [],
+    "related": [
+      {
+        "url": "/guides/",
+        "title": "使用指南与新手防踩坑专题",
+        "reason": "返回使用指南一级专题总览",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "重点拆解光速云 147 元永久一次包性价比与使用寿命",
+        "relationType": "标杆一次包精算"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "查阅光速云致敬斯诺克 147 原始档案（247GB/不限设备）",
+        "relationType": "核心推荐实体"
+      },
+      {
+        "url": "/clients/karing/",
+        "title": "Karing 客户端深度专题与兼容说明",
+        "reason": "使用支持多源聚合分流的 Karing 零代码管理双机场订阅",
+        "relationType": "最佳实践工具"
+      },
+      {
+        "url": "/risk/airport-exit-signals/",
+        "title": "机场疑跑路与连不上时的鉴别定责、留证与快速迁移指南",
+        "reason": "一旦主机场突遇疑似跑路失联，如何 30 秒切去备用气囊",
+        "relationType": "风险应急联动"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "在横向比较器内对比全部在售永久不限时方案与客户端政策",
+        "relationType": "比较器筛选"
+      }
+    ]
+  },
+  "/risk/airport-exit-signals/": {
+    "url": "/risk/airport-exit-signals/",
+    "title": "机场疑跑路与连不上时的鉴别定责、留证与快速迁移指南",
+    "level": "third-level",
+    "parentPillar": "/risk/",
+    "parentTopic": "/risk/",
+    "children": [],
+    "related": [
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "返回风险预警总览与 4 家历史归档品牌明细检索台",
+        "relationType": "所属一级专题"
+      },
+      {
+        "url": "/troubleshooting/",
+        "title": "常见连不上与订阅报错排查手册",
+        "reason": "先排除本机时钟、流量耗尽与局部域名污染造成的假跑路",
+        "relationType": "前哨排除排障"
+      },
+      {
+        "url": "/guides/backup-onetime-airport/",
+        "title": "备用一次性不过期机场主备切换与防失联气囊预算指南",
+        "reason": "提前用百元档不限时一次包建好主线失联应急安全气囊",
+        "relationType": "配套防失联架构"
+      },
+      {
+        "url": "/guides/annual-vs-monthly-trap/",
+        "title": "2026年买机场防踩坑：年付折算与全年总流量包陷阱拆解",
+        "reason": "回顾为什么新站前 90 天严禁买超长期大包防资金沉没",
+        "relationType": "防坑原则复盘"
+      },
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "去 33 家在售数据库重新挑选信息透明的开放替代品牌",
+        "relationType": "替代品牌库"
+      },
+      {
+        "url": "/guides/isp-route-matching/",
+        "title": "校园网、移动宽带与电信联通选机场线路真实差异分析",
+        "reason": "鉴别是否是局部移动/校园网临时阻断导致老域名失联",
+        "relationType": "域名屏蔽排查"
+      }
+    ]
+  },
+  "/about/": {
+    "url": "/about/",
+    "title": "关于好用机场｜研究定位、5级证据体系与商业利益披露",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/disclaimer/",
+        "title": "隐私保护与免责声明｜全站零追踪政策与风险边界",
+        "reason": "查阅本站全站零追踪代码声明与第三方服务免责条款",
+        "relationType": "配套信任文件"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "了解商业位序（1–14）与客观数据分离在推荐页的应用",
+        "relationType": "推荐专题原则"
+      },
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "进入 33 家机场实体数据库检验字段完整度与缺失标记",
+        "relationType": "数据底座实证"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "查看 Measured 原始测速切片分级与 6 项局限实录",
+        "relationType": "测速证据规范"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "查看 4 家 Historical 历史归档品牌与风险隔离示例",
+        "relationType": "风险档案核验"
+      }
+    ]
+  },
+  "/disclaimer/": {
+    "url": "/disclaimer/",
+    "title": "隐私保护与免责声明｜全站零追踪政策与风险边界",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/about/",
+        "title": "关于好用机场｜研究定位、5级证据体系与商业利益披露",
+        "reason": "了解好用机场研究组方法论、5 级证据标准与利益披露",
+        "relationType": "配套信任文件"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "系统排查机场停摆跑路风险与历史停运品牌对照",
+        "relationType": "风控防雷档案"
+      },
+      {
+        "url": "/guides/beginner-buying-guide/",
+        "title": "2026新手选购与防踩坑指南",
+        "reason": "贯彻首月小额月付验证与不盲锁长周期消费准则",
+        "relationType": "防踩坑指南"
+      },
+      {
+        "url": "/guides/backup-onetime-airport/",
+        "title": "备用一次性不过期机场主备切换与防失联气囊预算指南",
+        "reason": "用不过期异构一次包建立防失联容灾备份气囊",
+        "relationType": "高可用方案"
+      },
+      {
+        "url": "/tools/",
+        "title": "6大消费决策与数据探索工具中心",
+        "reason": "在本地浏览器零追踪运行成本计算器与横向比较器",
+        "relationType": "本地决策工具"
+      }
+    ]
+  },
+  "/sitemap/": {
+    "url": "/sitemap/",
+    "title": "全站 HTML 网站地图（栏目、万字专题、客户端与 33 家品牌总表）",
+    "level": "pillar",
+    "parentPillar": "/",
+    "parentTopic": null,
+    "children": [],
+    "related": [
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "进入机场推荐核心支柱专题与 14 家商业展示位说明",
+        "relationType": "一级核心专题"
+      },
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "浏览并筛选全部 33 家机场品牌实体数据库",
+        "relationType": "品牌实体库"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "检索全平台 23 款代理客户端系统兼容性列表",
+        "relationType": "客户端知识库"
+      },
+      {
+        "url": "/tools/",
+        "title": "6大消费决策与数据探索工具中心",
+        "reason": "进入 6 大消费决策与性能证据交互工具中心",
+        "relationType": "工具总览入口"
+      },
+      {
+        "url": "/about/",
+        "title": "关于好用机场｜研究定位、5级证据体系与商业利益披露",
+        "reason": "查阅好用机场研究组定位、证据分级与商业披露政策",
+        "relationType": "编辑立场声明"
+      }
+    ]
+  },
+  "/brands/guangsuyun/": {
+    "url": "/brands/guangsuyun/",
+    "title": "光速云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/reviews/guangsuyun-deep-review/",
+        "title": "光速云（第一主推）深度评测报告",
+        "reason": "阅读万字级光速云全维度深度评测与测速原图集",
+        "relationType": "专属万字评测"
+      },
+      {
+        "url": "/reviews/gsy-99-vs-147/",
+        "title": "光速云99元轻量版 vs 147元永久一次包精算",
+        "reason": "精算 99 元轻量版 vs 147 元致敬斯诺克147 一次包",
+        "relationType": "套餐精算专篇"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "正面对比商业 #01 光速云与 #02 暮光加速差异",
+        "relationType": "竞品横向对比"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "了解第一主推定位与客观数据分离披露标准",
+        "relationType": "商业推荐枢纽"
+      },
+      {
+        "url": "/clients/",
+        "title": "全平台代理客户端兼容性知识库",
+        "reason": "核对自研客户端与 Clash / Shadowrocket 订阅配置",
+        "relationType": "配套客户端库"
+      }
+    ]
+  },
+  "/brands/muguangjiasu/": {
+    "url": "/brands/muguangjiasu/",
+    "title": "暮光加速 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/gsy-vs-muguang/",
+        "title": "光速云 vs 暮光加速：20-25元专线与一次包对比",
+        "reason": "阅读暮光加速 vs 光速云万字横向对比专篇",
+        "relationType": "专属横向对比"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "对照商业位 #01 光速云参数、价格与证据透明度",
+        "relationType": "主推标杆对照"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "打开横向比较器自行勾选多品牌同表对照",
+        "relationType": "横向比较工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "利用计算器对比 20 元基础版与多档不限时包每GB单价",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/recommend/",
+        "title": "机场推荐专题（2026 商业推荐与客观分离）",
+        "reason": "查看全站 14 个商业位展示顺序说明",
+        "relationType": "商业推荐枢纽"
+      }
+    ]
+  },
+  "/brands/feimaoyun/": {
+    "url": "/brands/feimaoyun/",
+    "title": "飞猫云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/weifengwangluo/",
+        "title": "微风网络 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 微风网络 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/weifengwangluo/": {
+    "url": "/brands/weifengwangluo/",
+    "title": "微风网络 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/dalaoyun/",
+        "title": "大佬云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 大佬云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/dalaoyun/": {
+    "url": "/brands/dalaoyun/",
+    "title": "大佬云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/xingdaomeng/",
+        "title": "星岛梦 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 星岛梦 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/xingdaomeng/": {
+    "url": "/brands/xingdaomeng/",
+    "title": "星岛梦 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/sujie/",
+        "title": "速界 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 速界 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/sujie/": {
+    "url": "/brands/sujie/",
+    "title": "速界 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/yinxingren/",
+        "title": "隐形人 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 隐形人 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/yinxingren/": {
+    "url": "/brands/yinxingren/",
+    "title": "隐形人 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/u1s1/",
+        "title": "U1S1 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 U1S1 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/u1s1/": {
+    "url": "/brands/u1s1/",
+    "title": "U1S1 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/weituyun/",
+        "title": "唯兔云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 唯兔云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/weituyun/": {
+    "url": "/brands/weituyun/",
+    "title": "唯兔云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/xiaoming-cloud/",
+        "title": "小明 Cloud 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 小明 Cloud 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/xiaoming-cloud/": {
+    "url": "/brands/xiaoming-cloud/",
+    "title": "小明 Cloud 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/ermaoyun/",
+        "title": "二猫云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 二猫云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/ermaoyun/": {
+    "url": "/brands/ermaoyun/",
+    "title": "二猫云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/kuaili/",
+        "title": "快狸 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 快狸 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/kuaili/": {
+    "url": "/brands/kuaili/",
+    "title": "快狸 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/wuyoulianjie/",
+        "title": "无忧链接 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 无忧链接 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/wuyoulianjie/": {
+    "url": "/brands/wuyoulianjie/",
+    "title": "无忧链接 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/firefly/",
+        "title": "Firefly 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 Firefly 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/firefly/": {
+    "url": "/brands/firefly/",
+    "title": "Firefly 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/yuzhouyun/",
+        "title": "宇宙云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 宇宙云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/yuzhouyun/": {
+    "url": "/brands/yuzhouyun/",
+    "title": "宇宙云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/lingmaowangluo/",
+        "title": "灵猫网络 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 灵猫网络 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/lingmaowangluo/": {
+    "url": "/brands/lingmaowangluo/",
+    "title": "灵猫网络 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/jilianyun/",
+        "title": "极连云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 极连云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/jilianyun/": {
+    "url": "/brands/jilianyun/",
+    "title": "极连云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/guangnianti/",
+        "title": "光年梯 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 光年梯 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/guangnianti/": {
+    "url": "/brands/guangnianti/",
+    "title": "光年梯 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/yifanyun/",
+        "title": "一翻云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 一翻云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/yifanyun/": {
+    "url": "/brands/yifanyun/",
+    "title": "一翻云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/sogoyun/",
+        "title": "SOGO云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 SOGO云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/sogoyun/": {
+    "url": "/brands/sogoyun/",
+    "title": "SOGO云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/kexinyun/",
+        "title": "可信云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 可信云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/kexinyun/": {
+    "url": "/brands/kexinyun/",
+    "title": "可信云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/shanyue/",
+        "title": "闪跃 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 闪跃 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/shanyue/": {
+    "url": "/brands/shanyue/",
+    "title": "闪跃 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/quanqiuyun/",
+        "title": "全球云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 全球云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/quanqiuyun/": {
+    "url": "/brands/quanqiuyun/",
+    "title": "全球云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/shandianshu/",
+        "title": "闪电鼠 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 闪电鼠 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/shandianshu/": {
+    "url": "/brands/shandianshu/",
+    "title": "闪电鼠 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/yunjiexian/",
+        "title": "云界线 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 云界线 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/yunjiexian/": {
+    "url": "/brands/yunjiexian/",
+    "title": "云界线 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/liulianyun/",
+        "title": "榴莲云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 榴莲云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/liulianyun/": {
+    "url": "/brands/liulianyun/",
+    "title": "榴莲云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/shenxingjiasu/",
+        "title": "神行加速 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 神行加速 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/shenxingjiasu/": {
+    "url": "/brands/shenxingjiasu/",
+    "title": "神行加速 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/huanqiuti/",
+        "title": "环球梯 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 环球梯 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/huanqiuti/": {
+    "url": "/brands/huanqiuti/",
+    "title": "环球梯 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/tiziyun/",
+        "title": "梯子云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 梯子云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/tiziyun/": {
+    "url": "/brands/tiziyun/",
+    "title": "梯子云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/lingdongyun/",
+        "title": "灵动云 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 灵动云 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/risk/",
+        "title": "风险预警与历史归档品牌数据库",
+        "reason": "核实缺表/未完全公开价格品牌的购前核验风控建议",
+        "relationType": "风控核验指南"
+      }
+    ]
+  },
+  "/brands/lingdongyun/": {
+    "url": "/brands/lingdongyun/",
+    "title": "灵动云 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/langwang/",
+        "title": "浪网 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 浪网 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/langwang/": {
+    "url": "/brands/langwang/",
+    "title": "浪网 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/brands/edgenova/",
+        "title": "边缘节点 EdgeNova 品牌档案与套餐数据",
+        "reason": "对照邻近顺位品牌 边缘节点 EdgeNova 的公开档案",
+        "relationType": "同库相邻品牌"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  },
+  "/brands/edgenova/": {
+    "url": "/brands/edgenova/",
+    "title": "边缘节点 EdgeNova 品牌档案与套餐数据",
+    "level": "brand-entity",
+    "parentPillar": "/brands/",
+    "parentTopic": "/brands/",
+    "children": [],
+    "related": [
+      {
+        "url": "/brands/",
+        "title": "33家品牌实体数据库枢纽",
+        "reason": "返回 33 家完整品牌数据库筛选视图",
+        "relationType": "所属品牌总库"
+      },
+      {
+        "url": "/compare/",
+        "title": "多品牌机场横向比较器",
+        "reason": "将该品牌与其余候选品牌一起放入对比器逐字段核验",
+        "relationType": "横向对比工具"
+      },
+      {
+        "url": "/pricing/",
+        "title": "套餐价格体系与每GB成本计算器",
+        "reason": "进入成本计算器对比实付周期与单位流量开销",
+        "relationType": "价格精算工具"
+      },
+      {
+        "url": "/brands/guangsuyun/",
+        "title": "光速云 品牌档案与套餐数据",
+        "reason": "与第一主推光速云做套餐及证据透明度横向参照",
+        "relationType": "核心基准参照"
+      },
+      {
+        "url": "/reviews/speedtest-batch-2026-08-11/",
+        "title": "2026-08-11 16家机场测速批次报告",
+        "reason": "检索 2026-08-11 16 家测速批次图库与局限说明",
+        "relationType": "历史测速档案"
+      }
+    ]
+  }
+}

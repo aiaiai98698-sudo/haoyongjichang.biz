@@ -1,0 +1,7 @@
+# GOOD AIRPORT (haoyongjichang.biz) Cloudflare Pages Redirect Rules
+# Note: Only canonicalize www/http to bare HTTPS domain while preserving paths and queries.
+# Do NOT add a wildcard SPA fallback to /index.html so Cloudflare serves HTTP 404 via /404.html.
+
+http://haoyongjichang.biz/* https://haoyongjichang.biz/:splat 301
+http://www.haoyongjichang.biz/* https://haoyongjichang.biz/:splat 301
+https://www.haoyongjichang.biz/* https://haoyongjichang.biz/:splat 301

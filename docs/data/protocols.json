@@ -1,0 +1,42 @@
+[
+  {
+    "id": "proto-vless",
+    "name": "VLESS (+ Reality / TLS)",
+    "category": "Protocol",
+    "characteristics": "轻量无多余加密头、支持 XTLS/Reality 抗特征探测",
+    "usedByCount": 19,
+    "note": "当前本站品牌库中最常见的新一代主流协议（如光速云、大佬云、速界、一翻云等均有记录）。"
+  },
+  {
+    "id": "proto-ss",
+    "name": "Shadowsocks (AEAD / 2022)",
+    "category": "Protocol",
+    "characteristics": "结构简洁、路由器与嵌入式设备硬件开销低、广泛配合专线中转使用",
+    "usedByCount": 2,
+    "note": "在 2026-08-11 测速截图中共有 15 家显示 Shadowsocks 传输表现。"
+  },
+  {
+    "id": "proto-trojan",
+    "name": "Trojan",
+    "category": "Protocol",
+    "characteristics": "伪装标准 HTTPS/TLS 流量形态，兼容性广",
+    "usedByCount": 3,
+    "note": "在唯兔云、全球云等品牌资料中有记录。"
+  },
+  {
+    "id": "proto-hysteria2",
+    "name": "Hysteria 2",
+    "category": "Protocol",
+    "characteristics": "基于 QUIC 的暴力拥塞控制协议，在弱网与高丢包环境下吞吐优势明显（需注意部分运营商 UDP QoS）",
+    "usedByCount": 1,
+    "note": "在一翻云等品牌资料中有记录。"
+  },
+  {
+    "id": "proto-vmess",
+    "name": "VMess",
+    "category": "Protocol",
+    "characteristics": "V2Ray 早期经典协议，支持 AEAD 加密",
+    "usedByCount": 0,
+    "note": "新开机场正逐步被 VLESS 与 Trojan 替代，但主流客户端均保持兼容。"
+  }
+]

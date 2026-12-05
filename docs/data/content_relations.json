@@ -1,0 +1,564 @@
+[
+  {
+    "brandId": "brand-01",
+    "brandSlug": "guangsuyun",
+    "brandUrl": "/brands/guangsuyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/guangsuyun-deep-review/",
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-02",
+    "brandSlug": "muguangjiasu",
+    "brandUrl": "/brands/muguangjiasu/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-03",
+    "brandSlug": "feimaoyun",
+    "brandUrl": "/brands/feimaoyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandUrl": "/brands/weifengwangluo/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-05",
+    "brandSlug": "dalaoyun",
+    "brandUrl": "/brands/dalaoyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-06",
+    "brandSlug": "xingdaomeng",
+    "brandUrl": "/brands/xingdaomeng/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-07",
+    "brandSlug": "sujie",
+    "brandUrl": "/brands/sujie/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandUrl": "/brands/yinxingren/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandUrl": "/brands/u1s1/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-10",
+    "brandSlug": "weituyun",
+    "brandUrl": "/brands/weituyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-11",
+    "brandSlug": "xiaoming-cloud",
+    "brandUrl": "/brands/xiaoming-cloud/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-12",
+    "brandSlug": "ermaoyun",
+    "brandUrl": "/brands/ermaoyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-13",
+    "brandSlug": "kuaili",
+    "brandUrl": "/brands/kuaili/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-14",
+    "brandSlug": "wuyoulianjie",
+    "brandUrl": "/brands/wuyoulianjie/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandUrl": "/brands/firefly/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandUrl": "/brands/yuzhouyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandUrl": "/brands/lingmaowangluo/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-18",
+    "brandSlug": "jilianyun",
+    "brandUrl": "/brands/jilianyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-19",
+    "brandSlug": "guangnianti",
+    "brandUrl": "/brands/guangnianti/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-20",
+    "brandSlug": "yifanyun",
+    "brandUrl": "/brands/yifanyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-21",
+    "brandSlug": "sogoyun",
+    "brandUrl": "/brands/sogoyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-22",
+    "brandSlug": "kexinyun",
+    "brandUrl": "/brands/kexinyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-23",
+    "brandSlug": "shanyue",
+    "brandUrl": "/brands/shanyue/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-24",
+    "brandSlug": "quanqiuyun",
+    "brandUrl": "/brands/quanqiuyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/speedtest-batch-2026-08-11/"
+    ]
+  },
+  {
+    "brandId": "brand-25",
+    "brandSlug": "shandianshu",
+    "brandUrl": "/brands/shandianshu/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-26",
+    "brandSlug": "yunjiexian",
+    "brandUrl": "/brands/yunjiexian/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-27",
+    "brandSlug": "liulianyun",
+    "brandUrl": "/brands/liulianyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-28",
+    "brandSlug": "shenxingjiasu",
+    "brandUrl": "/brands/shenxingjiasu/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-29",
+    "brandSlug": "huanqiuti",
+    "brandUrl": "/brands/huanqiuti/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-30",
+    "brandSlug": "tiziyun",
+    "brandUrl": "/brands/tiziyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandUrl": "/brands/lingdongyun/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandUrl": "/brands/langwang/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  },
+  {
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandUrl": "/brands/edgenova/",
+    "relatedGuides": [
+      "/guides/beginner-buying-guide/",
+      "/guides/subscription-setup/"
+    ],
+    "relatedTools": [
+      "/compare/",
+      "/pricing/",
+      "/tools/"
+    ],
+    "relatedReviews": [
+      "/reviews/"
+    ]
+  }
+]

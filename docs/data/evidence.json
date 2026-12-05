@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ev-speedtest-2026-08-11",
+    "title": "16个机场测速实测资料包（2026-08-11）",
+    "type": "Measured",
+    "reviewStatus": "review-required",
+    "recordedAt": "2026-08-11",
+    "source": "机场测速实测资料包_2026-08-11_发布整理版_V2.zip",
+    "limitations": [
+      "single-day snapshot",
+      "brands tested at different times",
+      "not a controlled cross-brand ranking",
+      "does not test AI or streaming unlock",
+      "does not prove long-term stability",
+      "raw machine-readable measurements were not included"
+    ]
+  },
+  {
+    "id": "ev-gsy-2026-08-19",
+    "title": "光速云测试图与解锁原图（5张）",
+    "type": "User Provided",
+    "reviewStatus": "review-required",
+    "recordedAt": "2026-08-19",
+    "source": "光速云测试图解锁图/*.jpg",
+    "files": [
+      "/evidence/guangsuyun/photo_2026-08-19_12-13-01.jpg",
+      "/evidence/guangsuyun/photo_2026-08-19_12-13-50.jpg",
+      "/evidence/guangsuyun/photo_2026-08-19_12-13-58.jpg",
+      "/evidence/guangsuyun/photo_2026-08-19_12-18-40.jpg",
+      "/evidence/guangsuyun/photo_2026-08-19_12-20-10.jpg"
+    ],
+    "limitations": [
+      "单次截图证据，需结合测试时间、地区和具体节点评估，不代表所有时段稳定。"
+    ]
+  },
+  {
+    "id": "ev-text-speed-2026-10-19",
+    "title": "品牌档案历史测速文字表（2026-10-19 原文标注，非晚高峰）",
+    "type": "User Provided",
+    "reviewStatus": "verified-text-record",
+    "recordedAt": "2026-10-19",
+    "source": "推广机场品牌清单.txt",
+    "limitations": [
+      "用户提供文字记录，原始测速机器日志未随文档附带，不作为独立客观排名依据。"
+    ]
+  }
+]

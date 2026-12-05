@@ -1,0 +1,628 @@
+{
+  "auditedAt": "2026-12-05T07:52:50.986Z",
+  "formalDomain": "https://haoyongjichang.biz",
+  "hostingTarget": "Cloudflare Pages",
+  "totalHtmlScanned": 83,
+  "sitemapUrlCount": 77,
+  "gates": {
+    "A_contentDepth": "pass",
+    "B_technicalSeoGeo": "pass",
+    "C_internalLinksAffiliate": "pass",
+    "D_deploymentPlatformReadiness": "local-ready (awaiting-deployment)"
+  },
+  "metrics": {
+    "pillar10kPass": "10/10",
+    "secondary10kPass": "14/14",
+    "thirdLevel10kPass": "14/14",
+    "thinBrandPagesUnder2000": 0,
+    "hiddenFaqSchemas": 0,
+    "missingRelAffiliate": 0,
+    "placeholderMetaHits": 0,
+    "leakHits": 0
+  },
+  "artifactPresence": {
+    "index.html": true,
+    "404.html": true,
+    "robots.txt": true,
+    "sitemap.xml": true,
+    "sitemap/index.html": true,
+    "about/index.html": true,
+    "disclaimer/index.html": true,
+    "pagefind/pagefind.js": true,
+    "_redirects": true,
+    "_headers": true,
+    ".htaccess": true
+  },
+  "platformVerificationEnv": {
+    "google": "not-configured (awaiting-user-token)",
+    "bing": "not-configured (awaiting-user-token)",
+    "baidu": "not-configured (awaiting-user-token)",
+    "shenma": "not-configured (awaiting-user-token)"
+  },
+  "sBlockers": [],
+  "aBlockers": [],
+  "bWarnings": [],
+  "urlValidation": [
+    {
+      "url": "/about/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2109
+    },
+    {
+      "url": "/ai/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11106
+    },
+    {
+      "url": "/brands/dalaoyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2743
+    },
+    {
+      "url": "/brands/edgenova/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3888
+    },
+    {
+      "url": "/brands/ermaoyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3147
+    },
+    {
+      "url": "/brands/feimaoyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3206
+    },
+    {
+      "url": "/brands/firefly/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3097
+    },
+    {
+      "url": "/brands/guangnianti/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2762
+    },
+    {
+      "url": "/brands/guangsuyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3579
+    },
+    {
+      "url": "/brands/huanqiuti/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2676
+    },
+    {
+      "url": "/brands/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 13226
+    },
+    {
+      "url": "/brands/jilianyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2733
+    },
+    {
+      "url": "/brands/kexinyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2742
+    },
+    {
+      "url": "/brands/kuaili/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3064
+    },
+    {
+      "url": "/brands/langwang/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 4535
+    },
+    {
+      "url": "/brands/lingdongyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 4776
+    },
+    {
+      "url": "/brands/lingmaowangluo/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3394
+    },
+    {
+      "url": "/brands/liulianyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2711
+    },
+    {
+      "url": "/brands/muguangjiasu/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3246
+    },
+    {
+      "url": "/brands/quanqiuyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3535
+    },
+    {
+      "url": "/brands/shandianshu/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2681
+    },
+    {
+      "url": "/brands/shanyue/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3073
+    },
+    {
+      "url": "/brands/shenxingjiasu/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2707
+    },
+    {
+      "url": "/brands/sogoyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3407
+    },
+    {
+      "url": "/brands/sujie/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2795
+    },
+    {
+      "url": "/brands/tiziyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2712
+    },
+    {
+      "url": "/brands/u1s1/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3028
+    },
+    {
+      "url": "/brands/weifengwangluo/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3263
+    },
+    {
+      "url": "/brands/weituyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3415
+    },
+    {
+      "url": "/brands/wuyoulianjie/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3307
+    },
+    {
+      "url": "/brands/xiaoming-cloud/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2934
+    },
+    {
+      "url": "/brands/xingdaomeng/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3346
+    },
+    {
+      "url": "/brands/yifanyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3168
+    },
+    {
+      "url": "/brands/yinxingren/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 3526
+    },
+    {
+      "url": "/brands/yunjiexian/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2690
+    },
+    {
+      "url": "/brands/yuzhouyun/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2948
+    },
+    {
+      "url": "/clients/clash-verge-rev/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11750
+    },
+    {
+      "url": "/clients/flclash/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11703
+    },
+    {
+      "url": "/clients/hiddify/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11671
+    },
+    {
+      "url": "/clients/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12843
+    },
+    {
+      "url": "/clients/karing/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11314
+    },
+    {
+      "url": "/clients/openclash/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12035
+    },
+    {
+      "url": "/clients/shadowrocket/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11807
+    },
+    {
+      "url": "/clients/sing-box/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11671
+    },
+    {
+      "url": "/clients/stash/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11662
+    },
+    {
+      "url": "/clients/v2rayn/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11706
+    },
+    {
+      "url": "/clients/v2rayng/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11745
+    },
+    {
+      "url": "/compare/gsy-vs-muguang/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12357
+    },
+    {
+      "url": "/compare/gsy-vs-xingdaomeng/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10764
+    },
+    {
+      "url": "/compare/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 694
+    },
+    {
+      "url": "/disclaimer/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 1822
+    },
+    {
+      "url": "/guides/annual-vs-monthly-trap/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10893
+    },
+    {
+      "url": "/guides/backup-onetime-airport/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11010
+    },
+    {
+      "url": "/guides/beginner-buying-guide/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10530
+    },
+    {
+      "url": "/guides/exclusive-vs-thirdparty/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10922
+    },
+    {
+      "url": "/guides/first-week-testing/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11031
+    },
+    {
+      "url": "/guides/gsy-ai-split-rules/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10963
+    },
+    {
+      "url": "/guides/gsy-client-vs-sub/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10961
+    },
+    {
+      "url": "/guides/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11441
+    },
+    {
+      "url": "/guides/isp-route-matching/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11014
+    },
+    {
+      "url": "/guides/subscription-setup/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12395
+    },
+    {
+      "url": "/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 2969
+    },
+    {
+      "url": "/network/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11648
+    },
+    {
+      "url": "/pricing/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12923
+    },
+    {
+      "url": "/recommend/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 12182
+    },
+    {
+      "url": "/reports/build-and-acceptance-report",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 406
+    },
+    {
+      "url": "/reports/data-audit-and-diff",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 1509
+    },
+    {
+      "url": "/reports/",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 318
+    },
+    {
+      "url": "/reports/qa-report",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 442
+    },
+    {
+      "url": "/reports/seo-audit-report",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 72
+    },
+    {
+      "url": "/reviews/gsy-99-vs-147/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 13218
+    },
+    {
+      "url": "/reviews/gsy-coupon-amm-guide/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10876
+    },
+    {
+      "url": "/reviews/gsy-custom-680/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10917
+    },
+    {
+      "url": "/reviews/gsy-jisu-vs-liuguang/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10933
+    },
+    {
+      "url": "/reviews/guangsuyun-deep-review/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11953
+    },
+    {
+      "url": "/reviews/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11324
+    },
+    {
+      "url": "/reviews/speedtest-batch-2026-08-11/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11721
+    },
+    {
+      "url": "/risk/airport-exit-signals/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10953
+    },
+    {
+      "url": "/risk/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 11479
+    },
+    {
+      "url": "/search/",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "indexPolicy": "noindex, follow",
+      "mainHan": 51
+    },
+    {
+      "url": "/sitemap/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 1293
+    },
+    {
+      "url": "/tools/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 1944
+    },
+    {
+      "url": "/troubleshooting/",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "indexPolicy": "index, follow",
+      "mainHan": 10915
+    }
+  ]
+}

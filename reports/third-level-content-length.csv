@@ -1,0 +1,15 @@
+id,priority,url,parent,keyword,hasContentBody,rawHan,effectiveHan,duplicateCount,remainingHan,passed
+art-gsy-04,S,/compare/gsy-vs-muguang/,/compare/,光速云和暮光加速哪个好,true,10711,10711,0,0,true
+art-gsy-01,S,/reviews/gsy-99-vs-147/,/reviews/,光速云99元轻量版值得买吗,true,11881,11881,0,0,true
+art-gsy-02,P1,/reviews/gsy-jisu-vs-liuguang/,/reviews/,光速云极速版和流光版区别,true,10303,10303,0,0,true
+art-gsy-03,P1,/reviews/gsy-coupon-amm-guide/,/reviews/,光速云优惠码AMM怎么用,true,10256,10256,0,0,true
+art-gsy-05,P2,/compare/gsy-vs-xingdaomeng/,/compare/,光速云对比星岛梦,true,10034,10034,0,0,true
+art-gsy-06,P1,/guides/gsy-ai-split-rules/,/guides/,光速云怎么用ChatGPT,true,10073,10073,0,0,true
+art-gsy-07,P2,/guides/gsy-client-vs-sub/,/guides/,光速云自研客户端怎么样,true,10120,10120,0,0,true
+art-gsy-08,P2,/reviews/gsy-custom-680/,/reviews/,光速云定制版适合什么业务,true,10123,10123,0,0,true
+art-beg-01,P1,/guides/annual-vs-monthly-trap/,/guides/,年付机场和月付机场区别,true,10236,10236,0,0,true
+art-beg-02,P1,/guides/exclusive-vs-thirdparty/,/guides/,专属客户端机场好用吗,true,10039,10039,0,0,true
+art-beg-03,P2,/guides/isp-route-matching/,/guides/,移动宽带用什么机场线路,true,10133,10133,0,0,true
+art-beg-04,P1,/guides/first-week-testing/,/guides/,机场买回来怎么测试好坏,true,10063,10063,0,0,true
+art-beg-05,P1,/guides/backup-onetime-airport/,/guides/,备用机场买什么合适,true,10035,10035,0,0,true
+art-beg-06,P2,/risk/airport-exit-signals/,/risk/,机场跑路前兆有哪些,true,10048,10048,0,0,true

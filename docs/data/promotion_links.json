@@ -1,0 +1,565 @@
+[
+  {
+    "brandId": "brand-01",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "url": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+    "candidateUrls": [
+      "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y"
+    ],
+    "couponCode": "AMM",
+    "couponNote": "新人优惠码（具体折扣与适用套餐以实际活动为准）",
+    "isPrimaryRecommended": true,
+    "commercialOrder": 1,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-02",
+    "brandSlug": "muguangjiasu",
+    "brandName": "暮光加速",
+    "url": "https://varnexa.twilightaff.com/#/?code=D1LHglg3",
+    "candidateUrls": [
+      "https://varnexa.twilightaff.com/#/?code=D1LHglg3"
+    ],
+    "couponCode": "muguang5555",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 2,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-03",
+    "brandSlug": "feimaoyun",
+    "brandName": "飞猫云",
+    "url": "https://guangs.flycataff.com/#/?code=6uq0Xe9y",
+    "candidateUrls": [
+      "https://guangs.flycataff.com/#/?code=6uq0Xe9y"
+    ],
+    "couponCode": "flycat888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 3,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandName": "微风网络",
+    "url": "https://edp01.breezenetaff.com/#/?code=t3huofyI",
+    "candidateUrls": [
+      "https://edp01.breezenetaff.com/#/?code=t3huofyI"
+    ],
+    "couponCode": "flat888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 4,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-05",
+    "brandSlug": "dalaoyun",
+    "brandName": "大佬云",
+    "url": "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN",
+    "candidateUrls": [
+      "https://qwerty.dalaoyunaff.com/#/?code=jCPLmoWN"
+    ],
+    "couponCode": "dly888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 5,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-06",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "url": "https://guangs.xingdaomeng.com/#/?code=1TynBYnR",
+    "candidateUrls": [
+      "https://guangs.xingdaomeng.com/#/?code=1TynBYnR"
+    ],
+    "couponCode": "nmw888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 6,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-07",
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "url": "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB",
+    "candidateUrls": [
+      "https://guangs.speedworldaff.cc/#/register?code=xgXzEfZB"
+    ],
+    "couponCode": "sss1111",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 7,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "url": "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT",
+    "candidateUrls": [
+      "https://yinxingren1.invisibleaff.com/#/?code=kcyEeoJT"
+    ],
+    "couponCode": "yxr888、moon80（后者资料称8折，适用范围未标注）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 8,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "url": "https://guangs.vipaff.cc/#/?code=xhX5X22f",
+    "candidateUrls": [
+      "https://guangs.vipaff.cc/#/?code=xhX5X22f"
+    ],
+    "couponCode": "akaka",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 9,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-10",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "url": "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA",
+    "candidateUrls": [
+      "https://guangs.v2yunvipaff.com/#/?code=xIutqOBA"
+    ],
+    "couponCode": "weitu666",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 10,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-11",
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "url": "https://gs.xiaomingtg.com",
+    "candidateUrls": [
+      "https://gs.xiaomingtg.com"
+    ],
+    "couponCode": "xm688",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 14,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-12",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "url": "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW",
+    "candidateUrls": [
+      "https://guangs.2maoyunaff.cc/#/?code=7mjvgGbW"
+    ],
+    "couponCode": "ermao5555",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 13,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-13",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "url": "https://work.kuailicloud.cc/#/?code=AiqyM8oG",
+    "candidateUrls": [
+      "https://work.kuailicloud.cc/#/?code=AiqyM8oG"
+    ],
+    "couponCode": "kl888 八折折扣，三年付六折优惠码kuaili101",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 12,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-14",
+    "brandSlug": "wuyoulianjie",
+    "brandName": "无忧链接",
+    "url": "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL",
+    "candidateUrls": [
+      "https://wep01.worryfreeaff.com/#/?code=4ZoSbLdL"
+    ],
+    "couponCode": "wuyou666",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "url": "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+    "candidateUrls": [
+      "https://vip02.fireflyaff.com/#/?code=2n7VURre",
+      "https://vip02.fireflyaff.com/#/?code=jTp9wSgZ；另一个入口见上文。"
+    ],
+    "couponCode": "firefly；折扣：8折；限制：（年付版不适用）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "url": "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1",
+    "candidateUrls": [
+      "https://wzjc.yuzoucloud.cc/#/?code=yrThwMP1"
+    ],
+    "couponCode": "YUZHOU553（历史资料称新用户8折）",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Historical",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandName": "灵猫网络",
+    "url": "https://vip01.civetnet.com/#/?code=Xn87CtPJ",
+    "candidateUrls": [
+      "https://vip01.civetnet.com/#/?code=Xn87CtPJ"
+    ],
+    "couponCode": "lmao888、lingmao（后者资料称8折、年付小包不适用）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-18",
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "url": "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu",
+    "candidateUrls": [
+      "https://guangs.jlyvipaff.com/#/?code=VM1rKGUu"
+    ],
+    "couponCode": "ji8888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-19",
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "url": "https://guangs.gntaff.com/#/?code=X1FoxjGE",
+    "candidateUrls": [
+      "https://guangs.gntaff.com/#/?code=X1FoxjGE"
+    ],
+    "couponCode": "gnt6666",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": 11,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-20",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "url": "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r",
+    "candidateUrls": [
+      "https://guangs.1flyunaff.cc/#/register?code=Yr7FhB7r"
+    ],
+    "couponCode": null,
+    "couponNote": "待核实",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-21",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "url": "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7",
+    "candidateUrls": [
+      "https://guangs.sogoyunaff.cc/#/?code=327Vs0w7"
+    ],
+    "couponCode": "SOGO10000、sss777（前者资料称9折、限制未标注）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-22",
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "url": "https://guangs.kosingaff.com/#/register?code=UYDtNlCY",
+    "candidateUrls": [
+      "https://guangs.kosingaff.com/#/register?code=UYDtNlCY"
+    ],
+    "couponCode": "kkk333",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-23",
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "url": "https://vip02.flashleapaff.com/#/?code=3lgzm9mm",
+    "candidateUrls": [
+      "https://vip02.flashleapaff.com/#/?code=3lgzm9mm"
+    ],
+    "couponCode": "shanyue；折扣：8折；限制：（仅限闪动 / 飞跃 / 瞬移 / 跃迁，年付版不适用）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-24",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "url": "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C",
+    "candidateUrls": [
+      "https://guangs.gcvipaff.com/#/?code=Ov2nvU9C"
+    ],
+    "couponCode": "qq88、qqy7777（前者资料称8折、限制未标注）。",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-25",
+    "brandSlug": "shandianshu",
+    "brandName": "闪电鼠",
+    "url": "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh",
+    "candidateUrls": [
+      "https://qwerty.shandianshuaff.com/#/?code=rUE75iYh"
+    ],
+    "couponCode": "sd88",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-26",
+    "brandSlug": "yunjiexian",
+    "brandName": "云界线",
+    "url": "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+    "candidateUrls": [
+      "https://qwerty.yunjiexianaff.com/?code=aycnwNUi",
+      "https://qwerty.yunjiexianaff.com/?code=HBaZ91c6"
+    ],
+    "couponCode": "yjx888",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-27",
+    "brandSlug": "liulianyun",
+    "brandName": "榴莲云",
+    "url": "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE",
+    "candidateUrls": [
+      "https://qwerty.liulianyunaff.com#/?code=hS5pvbfE"
+    ],
+    "couponCode": "ll88",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-28",
+    "brandSlug": "shenxingjiasu",
+    "brandName": "神行加速",
+    "url": "https://qwerty.shenxingaff.com/#/?code=gawDQqVE",
+    "candidateUrls": [
+      "https://qwerty.shenxingaff.com/#/?code=gawDQqVE"
+    ],
+    "couponCode": "xs0077",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-29",
+    "brandSlug": "huanqiuti",
+    "brandName": "环球梯",
+    "url": "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH",
+    "candidateUrls": [
+      "https://qwerty.huanqiutiaff.com/?code=9I4KRNPH"
+    ],
+    "couponCode": "HQ66",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-30",
+    "brandSlug": "tiziyun",
+    "brandName": "梯子云",
+    "url": "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0",
+    "candidateUrls": [
+      "https://tiziyun3.ladderaff.com/#/?code=7EmnpHs0"
+    ],
+    "couponCode": "tiziyun",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Commercial",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "url": "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI",
+    "candidateUrls": [
+      "https://varnexa.lingdongaff.com/#/?code=wZvEhEoI"
+    ],
+    "couponCode": null,
+    "couponNote": "未提供",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Historical",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "url": "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd",
+    "candidateUrls": [
+      "https://varnexa.wavenetaff.com/#/?code=xwAM4tTd"
+    ],
+    "couponCode": null,
+    "couponNote": "未提供",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Historical",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  },
+  {
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "url": "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG",
+    "candidateUrls": [
+      "https://work.edgenovaaff.cc/#/register?code=cl3iB5YG"
+    ],
+    "couponCode": "TH888（8 折）",
+    "couponNote": "来源档案记录",
+    "isPrimaryRecommended": false,
+    "commercialOrder": null,
+    "status": "Historical",
+    "rel": "nofollow sponsored noopener",
+    "target": "_blank",
+    "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。商业展示顺序不代表客观性能或安全排名。"
+  }
+]

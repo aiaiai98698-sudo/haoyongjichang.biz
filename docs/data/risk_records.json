@@ -1,0 +1,324 @@
+[
+  {
+    "brandId": "brand-01",
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-02",
+    "brandSlug": "muguangjiasu",
+    "brandName": "暮光加速",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-03",
+    "brandSlug": "feimaoyun",
+    "brandName": "飞猫云",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-04",
+    "brandSlug": "weifengwangluo",
+    "brandName": "微风网络",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-05",
+    "brandSlug": "dalaoyun",
+    "brandName": "大佬云",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-06",
+    "brandSlug": "xingdaomeng",
+    "brandName": "星岛梦",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-07",
+    "brandSlug": "sujie",
+    "brandName": "速界",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "资料明确提示 AI 可用性受 IP、地区与平台规则影响，不承诺永久稳定支持。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-08",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-09",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-10",
+    "brandSlug": "weituyun",
+    "brandName": "唯兔云",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-11",
+    "brandSlug": "xiaoming-cloud",
+    "brandName": "小明 Cloud",
+    "status": "active",
+    "notes": [
+      "365天-600G 与 365天-2000G 为 1 年总流量，而非每月重置。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-12",
+    "brandSlug": "ermaoyun",
+    "brandName": "二猫云",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-13",
+    "brandSlug": "kuaili",
+    "brandName": "快狸",
+    "status": "active",
+    "notes": [
+      "Clash/Shadowrocket 仅限一次性订阅；年付 30GB 档原文未注明流量重置周期。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-14",
+    "brandSlug": "wuyoulianjie",
+    "brandName": "无忧链接",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-15",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-16",
+    "brandSlug": "yuzhouyun",
+    "brandName": "宇宙云",
+    "status": "historical",
+    "notes": [
+      "历史归档品牌（2026-08-09），不默认作为当前在售服务推荐，历史入口与价格不得直接视为当前有效。",
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-17",
+    "brandSlug": "lingmaowangluo",
+    "brandName": "灵猫网络",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-18",
+    "brandSlug": "jilianyun",
+    "brandName": "极连云",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-19",
+    "brandSlug": "guangnianti",
+    "brandName": "光年梯",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-20",
+    "brandSlug": "yifanyun",
+    "brandName": "一翻云",
+    "status": "active",
+    "notes": [
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-21",
+    "brandSlug": "sogoyun",
+    "brandName": "SOGO云",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-22",
+    "brandSlug": "kexinyun",
+    "brandName": "可信云",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-23",
+    "brandSlug": "shanyue",
+    "brandName": "闪跃",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-24",
+    "brandSlug": "quanqiuyun",
+    "brandName": "全球云",
+    "status": "active",
+    "notes": [
+      "仅提供专属客户端登录使用，不提供第三方订阅链接（无法直接导入 Clash/Shadowrocket）。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-25",
+    "brandSlug": "shandianshu",
+    "brandName": "闪电鼠",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-26",
+    "brandSlug": "yunjiexian",
+    "brandName": "云界线",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-27",
+    "brandSlug": "liulianyun",
+    "brandName": "榴莲云",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-28",
+    "brandSlug": "shenxingjiasu",
+    "brandName": "神行加速",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-29",
+    "brandSlug": "huanqiuti",
+    "brandName": "环球梯",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-30",
+    "brandSlug": "tiziyun",
+    "brandName": "梯子云",
+    "status": "active",
+    "notes": [
+      "当前档案未提供完整套餐表，仅记录入门折算或单档规格，不能自动推算实际付款金额。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-31",
+    "brandSlug": "lingdongyun",
+    "brandName": "灵动云",
+    "status": "historical",
+    "notes": [
+      "历史归档品牌（2026-08-09），不默认作为当前在售服务推荐，历史入口与价格不得直接视为当前有效。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-32",
+    "brandSlug": "langwang",
+    "brandName": "浪网",
+    "status": "historical",
+    "notes": [
+      "历史归档品牌（2026-08-09），不默认作为当前在售服务推荐，历史入口与价格不得直接视为当前有效。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  },
+  {
+    "brandId": "brand-33",
+    "brandSlug": "edgenova",
+    "brandName": "边缘节点 EdgeNova",
+    "status": "historical",
+    "notes": [
+      "历史归档品牌（2026-08-09），不默认作为当前在售服务推荐，历史入口与价格不得直接视为当前有效。",
+      "机场服务存在线路波动、域名更换或运营中断风险，首次选购建议优先验证短周期小额方案。"
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F3F0E8" />
+  <rect x="48" y="48" width="1104" height="534" rx="16" fill="#FAF8F3" stroke="#D4CEC1" stroke-width="2" />
+  <rect x="88" y="96" width="56" height="56" rx="12" fill="#252B28" />
+  <circle cx="116" cy="116" r="6" fill="#D66B48" />
+  <path d="M100 134 C108 118, 124 118, 132 134" fill="none" stroke="#F3F0E8" stroke-width="3" stroke-linecap="round" />
+  <text x="164" y="122" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#D66B48" letter-spacing="2">GOOD AIRPORT · 机场选择与数据研究所</text>
+  <text x="164" y="150" font-family="monospace" font-size="16" fill="#535C57">https://haoyongjichang.biz</text>
+  <text x="88" y="258" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#252B28">好用机场｜GOOD AIRPORT</text>
+  <text x="88" y="334" font-family="sans-serif" font-size="28" fill="#535C57">好不好用，不只看宣传。看套餐、看线路、看兼容性，也看真实使用证据。</text>
+  <rect x="88" y="410" width="240" height="110" rx="10" fill="#252B28" />
+  <text x="112" y="454" font-family="monospace" font-size="16" fill="#D4CEC1">BRAND DATABASE</text>
+  <text x="112" y="496" font-family="monospace" font-size="34" font-weight="700" fill="#F3F0E8">33 家品牌</text>
+  <rect x="352" y="410" width="260" height="110" rx="10" fill="#F3F0E8" stroke="#D4CEC1" stroke-width="1.5" />
+  <text x="376" y="454" font-family="monospace" font-size="16" fill="#535C57">COMMERCIAL SLOTS</text>
+  <text x="376" y="496" font-family="monospace" font-size="34" font-weight="700" fill="#D66B48">14 个展示位</text>
+  <rect x="636" y="410" width="260" height="110" rx="10" fill="#F3F0E8" stroke="#D4CEC1" stroke-width="1.5" />
+  <text x="660" y="454" font-family="monospace" font-size="16" fill="#535C57">DECISION TOOLS</text>
+  <text x="660" y="496" font-family="monospace" font-size="34" font-weight="700" fill="#252B28">6 大交互工具</text>
+</svg>

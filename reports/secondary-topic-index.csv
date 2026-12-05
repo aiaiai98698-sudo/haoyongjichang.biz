@@ -1,0 +1,15 @@
+topicId,parentPillar,title,primaryKeyword,priority,url,baselineEffectiveHan,currentEffectiveHan,targetMinHan,tripleClustersPlanned,relatedBrandEntities,status
+sec-01,/reviews/,光速云深度评测,光速云深度评测,S,/reviews/guangsuyun-deep-review/,1807,10022,10000,3,"光速云|暮光加速|星岛梦|唯兔云|飞猫云",已通过验收
+sec-02,/guides/,新手选购与防踩坑指南,新手购买机场指南,S,/guides/beginner-buying-guide/,492,10156,10000,3,"光速云|暮光加速|飞猫云|小明 Cloud|快狸",已通过验收
+sec-03,/reviews/,2026-08-11 16家测速批次报告,机场测速报告2026,S,/reviews/speedtest-batch-2026-08-11/,287,287,10000,2,"光速云|飞猫云|星岛梦|一翻云|快狸|可信云",待建设
+sec-04,/guides/,订阅导入与客户端配置指南,机场订阅导入教程,A,/guides/subscription-setup/,357,357,10000,3,"光速云|速界|小明 Cloud|快狸",待建设
+sec-05,/clients/,Clash Verge Rev 专题指南,Clash Verge Rev下载与使用教程,A,/clients/clash-verge-rev/,513,513,10000,3,"支持Clash订阅品牌",待建设
+sec-06,/clients/,Shadowrocket 小火箭专题指南,Shadowrocket小火箭使用教程,A,/clients/shadowrocket/,578,578,10000,3,"支持Shadowrocket订阅品牌",待建设
+sec-07,/clients/,v2rayN 专题指南,v2rayN下载与配置教程,A,/clients/v2rayn/,524,524,10000,2,"支持VLESS/多协议品牌",待建设
+sec-08,/clients/,v2rayNG 专题指南,v2rayNG安卓配置教程,A,/clients/v2rayng/,522,522,10000,2,"支持通用订阅品牌",待建设
+sec-09,/clients/,sing-box 官方端专题指南,sing-box配置与官方客户端,A,/clients/sing-box/,529,529,10000,2,"支持VLESS/Hysteria2品牌",待建设
+sec-10,/clients/,OpenClash 软路由专题指南,OpenClash软路由配置教程,A,/clients/openclash/,553,553,10000,3,"支持Clash YAML订阅品牌",待建设
+sec-11,/clients/,FlClash 跨平台专题指南,FlClash下载与订阅导入,B,/clients/flclash/,511,511,10000,2,"支持Clash订阅品牌",待建设
+sec-12,/clients/,Hiddify 专题指南,Hiddify全平台使用教程,B,/clients/hiddify/,525,525,10000,2,"支持通用订阅品牌",待建设
+sec-13,/clients/,Karing 专题指南,Karing客户端使用教程,B,/clients/karing/,511,511,10000,2,"支持通用订阅品牌",待建设
+sec-14,/clients/,Stash 专题指南,Stash iOS Clash配置教程,B,/clients/stash/,537,537,10000,2,"支持Clash YAML品牌",待建设

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 40" width="180" height="40" role="img" aria-label="好用机场 GOOD AIRPORT Logo">
+  <rect x="2" y="4" width="32" height="32" rx="7" fill="#252B28" />
+  <path d="M10 24 C14 14, 22 14, 26 24" fill="none" stroke="#F3F0E8" stroke-width="2" stroke-linecap="round" />
+  <line x1="10" y1="26" x2="26" y2="26" stroke="#829481" stroke-width="1.5" stroke-linecap="round" />
+  <circle cx="18" cy="15" r="3" fill="#D66B48" />
+  <circle cx="11" cy="24" r="1.8" fill="#F3F0E8" />
+  <circle cx="25" cy="24" r="1.8" fill="#F3F0E8" />
+  <text x="42" y="19" font-family="'Noto Serif SC', 'Source Han Serif SC', Georgia, serif" font-size="14" font-weight="700" fill="#252B28" letter-spacing="0.5">好用机场</text>
+  <text x="42" y="32" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, monospace" font-size="8.5" font-weight="600" fill="#D66B48" letter-spacing="1.2">GOOD AIRPORT · LAB</text>
+</svg>

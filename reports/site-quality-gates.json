@@ -1,0 +1,39 @@
+{
+  "auditedAt": "2026-12-05T07:52:50.411Z",
+  "gates": {
+    "A_contentIntegrity": {
+      "status": "pass",
+      "protectedCount": 7,
+      "regressionsCount": 0
+    },
+    "B_knowledgeAndIntent": {
+      "status": "pass",
+      "duplicateTitles": 0,
+      "duplicateH1s": 0,
+      "highSimilarityPairs": 0
+    },
+    "C_internalLinksAndGraph": {
+      "status": "pass",
+      "brokenInternalLinks": 0,
+      "nonCanonicalLinks": 0,
+      "invalidFragmentLinks": 0,
+      "orphanPages": 0,
+      "unreachablePages": 0,
+      "bodyOrphanPages": 0,
+      "medianDepth": 2,
+      "p90Depth": 2
+    },
+    "D_technicalAndCommercial": {
+      "status": "pass",
+      "missingAffiliateRel": 0,
+      "totalNon404Pages": 83
+    }
+  },
+  "recheckCommands": [
+    "npm run build",
+    "node scripts/audit-site-content-links.mjs --strict",
+    "node scripts/audit-pillar-content.mjs",
+    "node scripts/audit-secondary-content.mjs",
+    "node scripts/audit-third-level-content.mjs --strict"
+  ]
+}
